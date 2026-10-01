@@ -1192,8 +1192,8 @@ export default function Content() {
         &sect; 1281.9 and the 15-day automatic disqualification window of &sect; 1281.91 apply{' '}
         <strong>only to the neutral umpire</strong>, not to party-selected appraisers. Earlier
         authority that had extended &sect; 1281.9 broadly to all appraisers (e.g., <em>Michael
-        v. Aetna Life &amp; Casualty Ins. Co.</em>) is no longer good law on that specific
-        point after the 2001 amendments.
+        v. Aetna Life &amp; Casualty Ins. Co.</em>) was superseded on that specific point by
+        the 2001 amendments.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         Party-selected appraisers, however, are not unregulated. &sect; 2071 itself requires
