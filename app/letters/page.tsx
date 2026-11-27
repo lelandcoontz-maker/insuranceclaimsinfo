@@ -252,9 +252,9 @@ It should be customized to your specific claim. This is not legal advice.
   {
     id: 'claim-file-request',
     title: 'Complete Claim File Request',
-    regulation: '§2695.3',
+    regulation: 'Ins. Code §2071',
     description:
-      'Requests the insurer produce your complete claim file — all documents, notes, internal correspondence, adjuster reports, estimate versions, and supervisor communications. The file often reveals what the insurer knew and when.',
+      'Requests your claim-related documents under California Insurance Code §2071, the state law that requires the insurance company to send copies within 15 calendar days, plus the rest of your claim file: notes, internal correspondence, adjuster reports, estimate versions, and supervisor communications. The file often reveals what the insurance company knew and when.',
     letterContent: `[Your Name]
 [Your Address]
 [City, State ZIP]
@@ -268,11 +268,13 @@ It should be customized to your specific claim. This is not legal advice.
 Re: Claim Number: [Your Claim Number]
     Policy Number: [Your Policy Number]
     Date of Loss: [Date of Loss]
-    Request for Complete Claim File Pursuant to 10 CCR §2695.3
+    Request for Claim-Related Documents Pursuant to Insurance Code §2071 and Complete Claim File
 
 Dear [Adjuster Name / Claims Department]:
 
-Pursuant to Title 10, California Code of Regulations, Section 2695.3, I am requesting a complete copy of my claim file, including but not limited to:
+Pursuant to California Insurance Code Section 2071, I am requesting copies of all claim-related documents for this claim. Section 2071 requires you to provide them within fifteen (15) calendar days after receiving my request. Claim-related documents include all documents that relate to the evaluation of damages, including repair and replacement estimates and bids, appraisals, scopes of loss, drawings, plans, reports, third-party findings on the amount of loss, covered damages and costs of repairs, and all other valuation, measurement, and loss adjustment calculations. The California Department of Insurance has stated that this includes all estimates, reports, findings, and calculations, whether preliminary or final.
+
+I am also requesting a complete copy of the rest of my claim file, including but not limited to:
 
   1. All adjuster reports and field notes
   2. All estimates and scopes of loss (all versions, including drafts and revisions)
@@ -285,9 +287,9 @@ Pursuant to Title 10, California Code of Regulations, Section 2695.3, I am reque
   9. Activity logs showing all claim file activity with dates
   10. Any recorded statements or transcripts
 
-Section 2695.3 requires that claim files contain "all documents, notes and work papers (including copies of all correspondence) which reasonably pertain to each claim in such detail that pertinent events and the dates of the events can be reconstructed and the licensee's actions pertaining to the claim can be determined."
+Title 10, California Code of Regulations, Section 2695.3 requires that claim files contain "all documents, notes and work papers (including copies of all correspondence) which reasonably pertain to each claim in such detail that pertinent events and the dates of the events can be reconstructed and the licensee's actions pertaining to the claim can be determined."
 
-Please produce the complete file within fifteen (15) calendar days as required by 10 CCR §2695.5(b). Please send the file to me at the address above [or to the email address: (your email)].
+Please send the claim-related documents within fifteen (15) calendar days, as Insurance Code Section 2071 requires, and the rest of the claim file at the same time. Please send them to me at the address above [or to the email address: (your email)].
 
 Sincerely,
 
