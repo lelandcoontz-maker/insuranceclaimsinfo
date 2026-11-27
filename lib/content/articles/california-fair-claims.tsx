@@ -477,10 +477,13 @@ export default function Content() {
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">How to Use This</h3>
       <p className="text-gray-700 leading-relaxed mb-6">
-        <strong>Request your complete claim file in writing.</strong> Cite &sect; 2695.3 and
-        request all documents, notes, work papers, correspondence, internal emails, adjuster
-        reports, supervisor notes, estimates (all versions), and photographs. The insurer must
-        respond within 15 days under &sect; 2695.5(b). If they produce an incomplete file —
+        <strong>Request your complete claim file in writing.</strong> Cite California
+        Insurance Code &sect; 2071, the state law that requires the insurance company to give
+        you copies of all claim-related documents within 15 calendar days of your request.
+        That covers estimates (all versions), scopes, reports, and everything else used to
+        evaluate your damages. Also ask for the rest of the file &sect; 2695.3 requires them to
+        keep: notes, work papers, correspondence, internal emails, adjuster reports, supervisor
+        notes, and photographs. If they produce an incomplete file —
         missing internal notes or supervisor communications — that itself may be a violation.
         The claim file is the single most valuable discovery tool available to a policyholder
         short of litigation.

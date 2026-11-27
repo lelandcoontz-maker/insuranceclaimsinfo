@@ -426,7 +426,9 @@ export default function Content() {
           is based on. The insurer&apos;s claim file must also document the materials it relied
           upon under 10 CCR &sect; 2695.3. Request all photos, measurements, field notes, the
           assignment letter, and any pre-inspection communications &mdash; not just the summary
-          letter.
+          letter. In California, Insurance Code &sect; 2071 requires the insurance company to
+          give you copies of claim-related documents, including expert and engineering reports,
+          within 15 calendar days of your request.
         </li>
         <li>
           <strong>Hire your own independent expert.</strong> This is the most important step. Get
