@@ -157,7 +157,11 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Nevada wrote insurance company liability into the statute itself. Nevada also recognizes a
         separate bad-faith claim under its case law. Whether a particular dispute supports either
-        claim is a question for a Nevada attorney.
+        claim is a question for a Nevada attorney. See{' '}
+        <Link href="/resources/nevada-insurance-bad-faith" className="text-[#2E74B5] hover:underline">
+          Insurance Bad Faith in Nevada
+        </Link>
+        .
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4 mt-8">
