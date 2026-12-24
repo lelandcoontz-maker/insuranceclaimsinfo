@@ -249,41 +249,11 @@ export default function Content() {
         company was notified of the loss until it formally denied the claim.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Partial denials.</strong> Later cases show how this works when part of a claim is
-        paid and part is denied:
-      </p>
-      <ul className="list-disc pl-6 mb-4 space-y-2 text-gray-700">
-        <li>
-          In <em>Walker</em> (1992), the insurance company paid the dwelling and living expenses,
-          then wrote that it was closing its file without paying personal property. The court held:
-          &ldquo;These statements constitute a formal denial of liability.&rdquo; But the insurance
-          company then reconsidered and reopened its file. The court held that &ldquo;the parties
-          continued to negotiate&rdquo; until the insurance company filed its own lawsuit asking the
-          court to decide coverage, and that the one-year period was tolled until that date.
-        </li>
-        <li>
-          In <em>Davenport v. Republic Insurance Co.</em> (Nev. 1981), the insurance company had
-          never formally denied liability, and the court held the suit was not barred.
-        </li>
-        <li>
-          In <em>Saronic Investments v. Navigators Group</em> (D. Nev. 2026), a Reno motel fire, a
-          federal trial court ruled at an early stage, taking the policyholder&apos;s allegations as
-          true. The insurance company had made a payment it called partial, pending resolution of the
-          amount, and talks continued. The court found no formal denial alleged and wrote: &ldquo;If
-          there was never a formal denial, the time limitation in the insurance contract never began
-          to run.&rdquo;
-        </li>
-        <li>
-          In the other direction, the federal appeals court in <em>Williams v. Travelers</em> (9th
-          Cir. 2018, unpublished) treated a letter saying the insurance company was closing its file
-          as a formal denial. It said &ldquo;No magic words are necessary.&rdquo;
-        </li>
-      </ul>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        Courts decide these questions on the facts. A letter denying part of a claim, or saying the
-        file is closed, may start the clock for that part. How that works on a particular claim
-        depends on the policy wording, the letters and the dates. A Nevada attorney can look at the
-        dates and documents on a specific claim. See{' '}
+        Later cases show that a letter denying part of a claim, or saying the file is closed, may
+        start the clock for that part, and that reopening or continuing to discuss the claim may
+        pause it again. Courts decide this letter by letter, and a Nevada attorney can look at the
+        dates and documents on a specific claim. The cases, and the three different time limits that
+        can apply, are in{' '}
         <Link href="/resources/nevada-insurance-suit-deadline" className="text-[#2E74B5] hover:underline">
           How Long to Sue an Insurance Company in Nevada
         </Link>
