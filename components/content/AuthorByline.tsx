@@ -5,7 +5,7 @@ import Link from 'next/link'
  * below the content and above the bottom CTA. A quiet E-E-A-T authority
  * signal — not a sales pitch.
  */
-export function AuthorByline() {
+export function AuthorByline({ jurisdiction = 'california' }: { jurisdiction?: 'california' | 'nevada' }) {
   return (
     <aside
       aria-label="About the author"
@@ -14,7 +14,11 @@ export function AuthorByline() {
       <p className="text-sm text-gray-700">
         <span className="font-semibold text-[#1F3964]">Written by Leland Coontz III</span>
         <br />
-        California Licensed Public Adjuster &middot; Lic. #2B53445
+        {jurisdiction === 'nevada' ? (
+          <>Licensed Public Adjuster &middot; Nevada Lic. #4289694 &middot; California Lic. #2B53445</>
+        ) : (
+          <>California Licensed Public Adjuster &middot; Lic. #2B53445</>
+        )}
         <br />
         Over 20 years of insurance claims handling experience.{' '}
         <Link href="/about" className="text-[#2E74B5] underline hover:text-[#1F3964]">

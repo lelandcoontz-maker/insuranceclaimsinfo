@@ -101,6 +101,7 @@ export default async function ResourceArticlePage({ params }: Props) {
   const title = meta?.title ?? 'Resource Article'
   const category = getCategoryForArticle(slug)
   const ctaVariant = getCtaVariantForArticle(slug)
+  const jurisdiction = slug.startsWith('nevada-') ? 'nevada' : 'california'
   const dates = (articleDates as Record<string, { published: string; modified: string }>)[slug]
 
   const subcategorySlug = tagData[slug]?.subcategory
@@ -141,14 +142,20 @@ export default async function ResourceArticlePage({ params }: Props) {
             name: 'Leland Coontz III',
             jobTitle: 'Licensed Public Adjuster',
             image: 'https://insuranceclaimsinfo.com/images/leland-coontz-headshot.jpg',
-            identifier: {
-              '@type': 'PropertyValue',
-              propertyID: 'California Department of Insurance License',
-              value: '2B53445',
-            },
+            identifier: jurisdiction === 'nevada'
+              ? [
+                  { '@type': 'PropertyValue', propertyID: 'Nevada Division of Insurance License', value: '4289694' },
+                  { '@type': 'PropertyValue', propertyID: 'California Department of Insurance License', value: '2B53445' },
+                ]
+              : {
+                  '@type': 'PropertyValue',
+                  propertyID: 'California Department of Insurance License',
+                  value: '2B53445',
+                },
             url: 'https://insuranceclaimsinfo.com/about',
             sameAs: 'https://insuranceclaimsinfo.com/about',
             knowsAbout: [
+              ...(jurisdiction === 'nevada' ? ['Nevada Insurance Claims'] : []),
               'California Insurance Claims',
               'Public Adjusting',
               'Wildfire Insurance Claims',
@@ -187,6 +194,7 @@ export default async function ResourceArticlePage({ params }: Props) {
           ctaVariant={ctaVariant}
           publishedDate={dates?.published}
           modifiedDate={dates?.modified}
+          jurisdiction={jurisdiction}
           afterContent={<><ExploreBlock currentSlug={slug} /><NewsletterSignup source={slug} /><RelatedArticles currentSlug={slug} /></>}
         >
           <Content />

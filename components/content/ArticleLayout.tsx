@@ -66,6 +66,7 @@ interface ArticleLayoutProps {
   afterContent?: React.ReactNode
   publishedDate?: string
   modifiedDate?: string
+  jurisdiction?: 'california' | 'nevada'
   children: React.ReactNode
 }
 
@@ -75,7 +76,7 @@ function formatDate(dateStr: string): string {
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
 }
 
-export function ArticleLayout({ title, description, summary, backLink, breadcrumbs, ctaVariant = 'general', toc, afterContent, publishedDate, modifiedDate, children }: ArticleLayoutProps) {
+export function ArticleLayout({ title, description, summary, backLink, breadcrumbs, ctaVariant = 'general', toc, afterContent, publishedDate, modifiedDate, jurisdiction = 'california', children }: ArticleLayoutProps) {
   const cta = CTA_CONTENT[ctaVariant]
   const showModified = modifiedDate && publishedDate && modifiedDate !== publishedDate
 
@@ -110,8 +111,17 @@ export function ArticleLayout({ title, description, summary, backLink, breadcrum
       {/* Geographic scope notice */}
       <div className="bg-blue-50 border-b border-blue-100 py-2 px-4">
         <p className="max-w-4xl mx-auto text-xs text-blue-900">
-          <strong>California-specific:</strong> This article discusses California law,
-          regulations, and claim practice unless noted otherwise. Rules in other states differ.
+          {jurisdiction === 'nevada' ? (
+            <>
+              <strong>Nevada-specific:</strong> This article discusses Nevada law,
+              regulations, and claim practice unless noted otherwise. Rules in other states differ.
+            </>
+          ) : (
+            <>
+              <strong>California-specific:</strong> This article discusses California law,
+              regulations, and claim practice unless noted otherwise. Rules in other states differ.
+            </>
+          )}
         </p>
       </div>
 
@@ -151,7 +161,7 @@ export function ArticleLayout({ title, description, summary, backLink, breadcrum
           </div>
         )}
         {afterContent}
-        <AuthorByline />
+        <AuthorByline jurisdiction={jurisdiction} />
       </div>
 
       <ScrollCta />
