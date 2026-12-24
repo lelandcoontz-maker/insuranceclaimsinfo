@@ -283,7 +283,11 @@ export default function Content() {
         Courts decide these questions on the facts. A letter denying part of a claim, or saying the
         file is closed, may start the clock for that part. How that works on a particular claim
         depends on the policy wording, the letters and the dates. A Nevada attorney can look at the
-        dates and documents on a specific claim.
+        dates and documents on a specific claim. See{' '}
+        <Link href="/resources/nevada-insurance-suit-deadline" className="text-[#2E74B5] hover:underline">
+          How Long to Sue an Insurance Company in Nevada
+        </Link>
+        .
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4 mt-8">
