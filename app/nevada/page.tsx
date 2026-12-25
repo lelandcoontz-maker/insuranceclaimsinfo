@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { LetterDownloadCard } from '@/components/letters/LetterDownloadCard'
+import { NEVADA_LETTERS } from '@/lib/content/nevada-letters'
 
 export const metadata: Metadata = {
   title: 'Nevada Insurance Claims: What Nevada Law Provides',
@@ -172,6 +174,20 @@ export default function NevadaHubPage() {
                 <h3 className="font-bold text-[#1F3964] leading-tight mb-2">{pg.title}</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">{pg.blurb}</p>
               </Link>
+            ))}
+          </div>
+        </section>
+
+        <section id="letters">
+          <h2 className="text-2xl font-bold text-[#1F3964] mb-2">Sample letters for Nevada claims</h2>
+          <p className="text-gray-600 mb-6 leading-relaxed">
+            Free sample letters Nevada policyholders can adapt for their own claims. Each quotes the
+            Nevada rule it relies on. They are general examples: check the policy wording and the
+            facts of the claim before sending.
+          </p>
+          <div className="grid grid-cols-1 gap-5">
+            {NEVADA_LETTERS.map((letter) => (
+              <LetterDownloadCard key={letter.id} {...letter} />
             ))}
           </div>
         </section>
