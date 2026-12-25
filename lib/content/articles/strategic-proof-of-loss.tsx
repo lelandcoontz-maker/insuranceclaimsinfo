@@ -14,9 +14,8 @@ export default function Content() {
     <>
       <p className="text-gray-700 leading-relaxed mb-4">
         Most California policyholders never file a proof of loss. That is because most California
-        insurers never ask for one. Under California law, the insurer must actually demand a proof
-        of loss before the policyholder has any obligation to submit it &mdash; and the majority of
-        carriers simply skip this step, relying instead on their own estimates and settlement offers
+        insurers never ask for one. Many homeowner policies call for a proof of loss only after the
+        insurer requests it &mdash; and the majority of carriers simply skip this step, relying instead on their own estimates and settlement offers
         to control the claim. As a result, one of the strongest tools available to a policyholder
         sits unused in nearly every California property claim.
       </p>
@@ -42,15 +41,22 @@ export default function Content() {
         California Law on Proof of Loss
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The California Standard Fire Policy, codified at Insurance Code &sect; 2071, permits
-        the insurer to require a signed, sworn proof of loss within 60 days after the insurer
-        provides a blank proof-of-loss form to the insured. The statutory clock runs from the
-        insurer&rsquo;s delivery of the form, not from the date of the loss itself. This is a
-        conditional requirement &mdash; the insurer <em>can</em> require it, but it is not
-        automatic.
-        California courts have consistently held that the insurer must actually demand the proof of
-        loss before any obligation to submit one arises. If the insurer does not demand it, the
-        policyholder is under no obligation to provide one.
+        The California Standard Fire Policy, codified at Insurance Code &sect; 2071, calls for a
+        signed and sworn proof of loss &ldquo;within 60 days after the loss, unless the time is
+        extended in writing by this company.&rdquo; Many homeowner policies are more favorable to the
+        insured and start the 60 days only when the insurer requests the proof of loss. The actual
+        policy language controls which one applies.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        When an insurer never asks, California law gives the insured real protection. Delay in
+        providing a proof of loss is waived if the insurer &ldquo;omits to make objection promptly and
+        specifically upon that ground.&rdquo; Insurance Code &sect; 554. In{' '}
+        <em>Elliano v. Assurance Co. of America</em>{' '}(1970) 3 Cal.App.3d 446, the adjuster accepted a
+        homeowner&rsquo;s handwritten estimate and inventory, negotiated the claim, and never asked for
+        a formal proof of loss. The court held that the requirement had been waived. And in{' '}
+        <em>Henderson v. Farmers Group, Inc.</em>{' '}(2012) 210 Cal.App.4th 459, where the insurer did
+        ask, the court held that it still had to show substantial prejudice before relying on the
+        missing proof of loss.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         In practice, this means that most California homeowner claims proceed without
@@ -169,12 +175,12 @@ export default function Content() {
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
           <strong>&ldquo;We will pay you within 30 days after we receive your proof of loss and
-          reach agreement with you on the amount of loss.&rdquo;</strong> &mdash; This is standard
+          reach agreement with you on the amount of loss.&rdquo;</strong>{' '}&mdash; This is standard
           ISO HO-3 language and is extremely common in California homeowner policies.
         </li>
         <li>
           <strong>&ldquo;We will pay within 60 days after we receive your proof of loss and
-          the amount of loss is finally determined.&rdquo;</strong> &mdash; Some policies use a
+          the amount of loss is finally determined.&rdquo;</strong>{' '}&mdash; Some policies use a
           longer timeframe or slightly different triggering conditions.
         </li>
         <li>
@@ -185,7 +191,7 @@ export default function Content() {
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
         Pay close attention to the exact wording. Some policies require both a proof of loss
-        <em> and</em> agreement on the amount before the payment clock starts. Others tie the
+        <em> and</em>{' '}agreement on the amount before the payment clock starts. Others tie the
         clock solely to receipt of the proof of loss. The difference matters: if your policy
         requires agreement on the amount, the insurer may argue that the clock has not started
         because no agreement has been reached. Even in that case, however, the proof of loss
@@ -205,30 +211,30 @@ export default function Content() {
       </p>
       <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-6">
         <li>
-          <strong>Prepare a thorough, documented proof of loss.</strong> Include the full amount
+          <strong>Prepare a thorough, documented proof of loss.</strong>{' '}Include the full amount
           you are claiming, broken down by coverage category (dwelling, other structures, personal
           property, additional living expenses). Attach supporting documentation: your contractor&rsquo;s
           estimate, your contents inventory, receipts for living expenses, and any other evidence
           supporting your claimed amounts.
         </li>
         <li>
-          <strong>Have it notarized.</strong> A proof of loss is a sworn statement. The notarization
+          <strong>Have it notarized.</strong>{' '}A proof of loss is a sworn statement. The notarization
           makes it a formal, legal document. Most banks, UPS stores, and shipping centers offer
           notary services.
         </li>
         <li>
-          <strong>Submit it formally via certified mail with return receipt requested.</strong> You
+          <strong>Submit it formally via certified mail with return receipt requested.</strong>{' '}You
           want proof of when the insurer received it. The return receipt (green card) creates an
           undeniable record of the delivery date. You may also send a copy via email for
           convenience, but the certified mail is your proof.
         </li>
         <li>
-          <strong>Document everything.</strong> Keep copies of the proof of loss, the certified mail
+          <strong>Document everything.</strong>{' '}Keep copies of the proof of loss, the certified mail
           receipt, the return receipt, and any email confirmation. Note the date it was mailed and
           the date it was received.
         </li>
         <li>
-          <strong>Monitor the clock.</strong> Once the insurer receives your proof of loss, the
+          <strong>Monitor the clock.</strong>{' '}Once the insurer receives your proof of loss, the
           policy&rsquo;s payment deadline begins. If the insurer does not respond or pay within the
           stated timeframe, you now have a clear, documented basis for a follow-up{' '}
           <Link href="/resources/claim-negotiation-letters" className="text-blue-700 underline hover:text-blue-900">
@@ -263,9 +269,9 @@ export default function Content() {
         role in certain policy forms.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        California&rsquo;s approach is different. Because California courts have held that the
-        insurer must demand a proof of loss before the policyholder is obligated to file one, the
-        entire mechanism tends to go unused. Insurers do not demand it because they prefer to
+        California&rsquo;s practice is different. Because many policies call for a proof of loss only
+        on request, and because an insurer that wants to rely on a missing one must show substantial
+        prejudice, the entire mechanism tends to go unused. Insurers do not demand it because they prefer to
         control the process through their own estimates. Policyholders do not file it because no
         one told them they could. The result is that the contractual payment deadline language
         sitting in the policy&rsquo;s conditions section &mdash; language that exists in nearly
@@ -285,14 +291,14 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-3 text-gray-700 mb-6">
         <li>
-          <strong>It is a sworn statement.</strong> A proof of loss is signed under penalty of
+          <strong>It is a sworn statement.</strong>{' '}A proof of loss is signed under penalty of
           perjury. The amounts you claim must be accurate and supportable. Overstating your claim
           on a sworn document can create serious problems, including potential claim denial for
           fraud or misrepresentation. Be thorough, be accurate, and be prepared to support every
           number.
         </li>
         <li>
-          <strong>Filing too early can lock you in.</strong> If you file a proof of loss before you
+          <strong>Filing too early can lock you in.</strong>{' '}If you file a proof of loss before you
           fully understand the scope of the damage, you risk committing to a number that is too low.
           Once you have sworn to a specific amount, the insurer may argue that you are bound by it.
           You can file supplemental proofs of loss as additional damage is discovered, but it is far
@@ -302,20 +308,20 @@ export default function Content() {
           <strong>The insurer may use it as a basis for an{' '}
           <Link href="/resources/examination-under-oath" className="text-blue-700 underline hover:text-blue-900">
             Examination Under Oath
-          </Link>.</strong> When you submit a formal proof of loss, the insurer may respond by
+          </Link>.</strong>{' '}When you submit a formal proof of loss, the insurer may respond by
           requesting a formal examination of the amounts you claimed. This is within their
           contractual rights. An EUO is not inherently problematic, but it does escalate the
           formality of the process and should be handled with legal counsel.
         </li>
         <li>
-          <strong>Timing matters.</strong> The strategic proof of loss is most effective when you
+          <strong>Timing matters.</strong>{' '}The strategic proof of loss is most effective when you
           have a complete, well-documented estimate and are ready to demand payment. Filing it
           during the early investigation phase &mdash; before the damage has been fully assessed &mdash;
           undermines its purpose. The goal is to present a final number and start the payment clock,
           not to open a negotiation.
         </li>
         <li>
-          <strong>Supplemental proofs of loss are available.</strong> If you discover additional
+          <strong>Supplemental proofs of loss are available.</strong>{' '}If you discover additional
           damage after filing your initial proof of loss, you can and should file a supplemental
           proof of loss covering the newly discovered items. This is standard practice and does
           not undermine your original filing.
@@ -435,7 +441,7 @@ export default function Content() {
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        It is generally <em>not</em> the right move when you are still in the early stages of the
+        It is generally <em>not</em>{' '}the right move when you are still in the early stages of the
         claim, when you do not yet have a reliable estimate of the damage, or when you are
         actively negotiating in good faith and making progress. The strategic proof of loss is a
         tool for claims that have stalled, been unreasonably delayed, or where the insurer is

@@ -1291,6 +1291,14 @@ export const CATEGORIES: Category[] = [
         tagColor: 'bg-green-100 text-green-700',
       },
       {
+        icon: '📨',
+        title: 'Who Should Send the Contractor\'s Estimate?',
+        desc: 'A contractor can send an estimate straight to the adjuster. What changes under California rules when the homeowner or Public Adjuster sends the same document.',
+        href: '/resources/who-should-submit-contractor-estimate',
+        tag: 'Process',
+        tagColor: 'bg-green-100 text-green-700',
+      },
+      {
         icon: '✍️',
         title: 'The Proof of Loss: What You Are Really Signing',
         desc: 'How to use partial proofs of loss, modify the carrier\'s pre-filled form, and avoid locking in the wrong number under oath. Includes NFIP flood policy rules.',

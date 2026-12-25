@@ -55,21 +55,25 @@ export default function Content() {
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
         The proof of loss deadline depends on your specific policy language and the applicable
-        law. Under the California Standard Fire Policy (Insurance Code &sect; 2071), the
-        statutory clock for the sworn proof of loss runs from when the insurer provides the
-        form, not from the date of the loss itself. The standard form language requires the
-        insured to submit a signed and sworn proof of loss &ldquo;within 60 days after we
-        provide you with a blank proof of loss form.&rdquo; Individual policies may specify a
-        different deadline &mdash; and some policies provide more time than the statute
-        requires. Always check your specific policy language, which controls unless it
-        conflicts with California law.
+        law. The California Standard Fire Policy (Insurance Code &sect; 2071) calls for a signed
+        and sworn proof of loss &ldquo;within 60 days after the loss, unless the time is extended
+        in writing by this company.&rdquo; Many homeowner policies are more generous and start
+        the 60 days when the insurance company <em>requests</em>{' '}the proof of loss. A policy may
+        be more favorable to the insured than the standard form. Insurance Code &sect; 2070.
+        Always check your specific policy language.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        For a loss related to a declared state of emergency, the insurance company may not require
+        proof of loss less than 100 days after the loss, and it must give additional three-month
+        extensions for good cause when the delay is beyond the insured&rsquo;s control. Insurance
+        Code &sect; 2051.5(b)(3).
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         In practice, California courts apply a <strong>material-breach-plus-prejudice</strong>{' '}
         framework to cooperation-clause defenses, including failures to submit a timely proof
         of loss. To deny a claim on that basis, an insurer must generally show both that the
-        insured&rsquo;s late or missing proof was a <em>material</em> breach of the policy
-        condition and that the insurer was <em>actually prejudiced</em> by the breach. Either
+        insured&rsquo;s late or missing proof was a <em>material</em>{' '}breach of the policy
+        condition and that the insurer was <em>actually prejudiced</em>{' '}by the breach. Either
         element alone is not enough. A short delay that did not impede the insurer&rsquo;s
         investigation typically will not support a denial, but the precise application is
         fact-specific, and proving no prejudice in litigation requires time and expense.
@@ -96,7 +100,7 @@ export default function Content() {
           friction. Treat it as an important step in the process and complete it promptly.
         </p>
         <p className="mt-3">
-          <strong>Legally correct is not always practically wise.</strong> Knowing that the
+          <strong>Legally correct is not always practically wise.</strong>{' '}Knowing that the
           prejudice rule may protect the insured is not the same as a license to skip the
           proof-of-loss request. If the insurer denies on procedural grounds, vindicating the
           insured&rsquo;s position usually means litigation &mdash; expensive, slow, and not
@@ -116,27 +120,27 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>Policy information:</strong> Your policy number, the name of the insured, and the
+          <strong>Policy information:</strong>{' '}Your policy number, the name of the insured, and the
           property address.
         </li>
         <li>
-          <strong>Date and cause of loss:</strong> When the loss occurred and what caused it (fire,
+          <strong>Date and cause of loss:</strong>{' '}When the loss occurred and what caused it (fire,
           water, wind, etc.).
         </li>
         <li>
-          <strong>Description of damage:</strong> A summary of the damage to the dwelling, other
+          <strong>Description of damage:</strong>{' '}A summary of the damage to the dwelling, other
           structures, personal property, and any additional living expenses incurred.
         </li>
         <li>
-          <strong>Amount claimed:</strong> The dollar amount you are claiming for each coverage
+          <strong>Amount claimed:</strong>{' '}The dollar amount you are claiming for each coverage
           category. This is the total amount of your loss, not the amount after the deductible.
         </li>
         <li>
-          <strong>Other insurance:</strong> Whether any other insurance policy covers the same
+          <strong>Other insurance:</strong>{' '}Whether any other insurance policy covers the same
           property.
         </li>
         <li>
-          <strong>Signature and notarization:</strong> The form must be signed and, in most cases,
+          <strong>Signature and notarization:</strong>{' '}The form must be signed and, in most cases,
           notarized. The signature is made under oath.
         </li>
       </ul>
@@ -156,7 +160,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The standard form fire policy does not just ask for a signature. Under California
         Insurance Code &sect; 2071, the insured is required to render a proof of loss
-        &ldquo;signed and sworn to by the insured.&rdquo; The word <em>sworn</em> is what
+        &ldquo;signed and sworn to by the insured.&rdquo; The word <em>sworn</em>{' '}is what
         elevates the document above an ordinary form. To swear to a statement means to
         execute it under oath, and in practice that oath is administered by a notary public,
         who then completes the jurat &mdash; the notarial certificate confirming that the
@@ -167,7 +171,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         It helps to understand what the notarization does and does not do. The notary is not
         vouching for the accuracy of your numbers or the merits of your claim. The
-        notarization goes to the <em>swearing</em> &mdash; it certifies that you personally
+        notarization goes to the <em>swearing</em>{' '}&mdash; it certifies that you personally
         appeared and took the oath, not that the contents are correct. What you are actually
         swearing is that the statement is true to the best of your knowledge and belief.
         Because the document is sworn, accuracy genuinely matters: a knowingly false sworn
@@ -202,11 +206,23 @@ export default function Content() {
         The California Nuance
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Here is something many policyholders do not know: in California, the proof of loss is not
-        technically required as a condition of coverage, even if your policy says it is. California
-        Insurance Code and case law have established that an insurer cannot deny an otherwise valid
-        claim solely because the policyholder failed to submit a proof of loss. The insurer must show
-        that it was actually prejudiced by the failure.
+        Here is something many policyholders do not know: in California, a missing proof of loss is
+        not enough, by itself, to defeat a claim that was reported and that the insurance company
+        was able to investigate, even if the policy says a proof of loss is required. In{' '}
+        <em>Henderson v. Farmers Group, Inc.</em>{' '}(2012) 210 Cal.App.4th 459, the Court of Appeal
+        held that the insurance company must show it suffered <em>substantial prejudice</em>{' '}from
+        the missing proof of loss.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The Insurance Code points the same way. The insured is not held to courtroom standards of
+        proof; it is enough &ldquo;to give the best evidence in his power at the time.&rdquo;
+        &sect; 552. Defects the insured could fix are waived if the insurance company does not point
+        them out without unnecessary delay. &sect; 553. Delay is waived if the insurance company
+        caused it or does not object promptly and specifically. &sect; 554. In{' '}
+        <em>Elliano v. Assurance Co. of America</em>{' '}(1970) 3 Cal.App.3d 446, the adjuster asked for
+        a written estimate and a list of damaged belongings, accepted the homeowner&rsquo;s
+        handwritten versions, negotiated the claim, and never asked for a formal proof of loss. The
+        court held that the formal proof of loss had been waived.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         That said, you should still submit one when asked. Completing the proof of loss demonstrates
