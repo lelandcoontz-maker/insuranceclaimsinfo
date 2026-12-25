@@ -215,8 +215,8 @@ export default function Content() {
         clock started on a particular claim depends on its letters and dates.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Insurance companies also have defenses to these claims. Deadlines and defenses are both
-        questions for a Nevada attorney, and it is worth asking them early.
+        The deadline on a particular claim is a question for a Nevada attorney, and it is worth
+        asking early.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4 mt-8">Who to talk to</h2>

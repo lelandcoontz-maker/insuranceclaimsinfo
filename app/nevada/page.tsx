@@ -201,7 +201,10 @@ export default function NevadaHubPage() {
             including claim denials and delays. Its complaint page encourages consumers to try to
             resolve the issue with the insurance company first. Complaints can be filed online or by
             mailing the Division&apos;s complaint form. The Division sends a copy of the complaint to the
-            insurance company, which generally must respond to the Division within 20 business days.
+            insurance company. Nevada&apos;s regulation gives the insurance company 10 working days to
+            give the Division an adequate response, and allows it to request an extension of no more
+            than 20 working days (NAC 686A.665(2)). The Division&apos;s complaint page gives a different
+            figure: it says the insurance company generally must respond within 20 business days.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             The Division says it &ldquo;does not provide legal representation or legal advice,&rdquo;
