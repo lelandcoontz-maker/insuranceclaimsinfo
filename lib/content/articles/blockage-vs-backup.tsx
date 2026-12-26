@@ -173,7 +173,8 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         This is a <strong>sudden, accidental occurrence</strong>. The cause is an internal plumbing blockage.
         The result is an overflow from the home&apos;s own plumbing system. Under a standard HO-3 policy,
-        this type of loss is covered &mdash; it is not excluded, because <em>it is not a sewer backup</em>.
+        this type of loss has traditionally been adjusted as covered, because <em>it is not a sewer
+        backup</em>. Courts have not all agreed, as discussed below, and the policy wording matters.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         But if the homeowner calls the insurance company and says &quot;my sewer backed up,&quot; or the
@@ -192,7 +193,7 @@ export default function Content() {
         <p className="text-gray-500 text-sm mt-3 italic">
           Figure 2: The same pipe, two very different coverage outcomes. Blockage &quot;A&quot; is inside
           the property line &mdash; it is an internal plumbing stoppage, and the resulting overflow
-          is a covered loss. Blockage &quot;B&quot; is outside the property line in the public sewer
+          has traditionally been treated as a covered loss. Blockage &quot;B&quot; is outside the property line in the public sewer
           system &mdash; if sewage is forced back into the home from this external source, the sewer
           backup exclusion may apply.
         </p>
@@ -270,24 +271,25 @@ export default function Content() {
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">What the Courts Have Said</h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Several court decisions across multiple jurisdictions have addressed this exact distinction.
-        While no single case is binding everywhere, together they paint a clear picture: <strong>where
-        the blockage is located matters</strong>, and insurers bear the burden of proving the backup
-        exclusion applies.
+        Courts are divided on this distinction. Decisions in New York and Florida focus on whether the
+        water came from the insured&apos;s own plumbing or from off the property. California&apos;s two
+        published decisions below, both involving commercial policies, read the exclusion more broadly. Each decision turned on the wording of the policy
+        in front of the court. In general, the insurance company bears the burden of proving that an exclusion applies.
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">
         Pichel v. Dryden Mutual Insurance Company (N.Y. App. Div., 3rd Dept. 2014)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        This is the leading case establishing the <strong>&quot;property-line test.&quot;</strong> The
+        This New York case is often cited for a <strong>&quot;property-line test.&quot;</strong> The
         insured&apos;s apartments sustained water damage when waste water entered through toilets,
-        bathtubs, and floor drains. The insurer denied coverage under the exclusion for &quot;water
-        which backs up through sewers or drains.&quot;
+        bathtubs, and drains. The insurance company denied coverage under the exclusion for &quot;water
+        which backs up through sewers or drains.&quot; (<a href="https://law.justia.com/cases/new-york/appellate-division-third-department/2014/517551.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>.)
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The court held that the policy was <strong>ambiguous</strong> because it did not define
-        &quot;sewer,&quot; &quot;drain,&quot; &quot;backup,&quot; or &quot;plumbing system.&quot; The
+        The policy also covered accidental overflow from a plumbing system. Reading the two provisions
+        together, the court found the policy <strong>ambiguous</strong> and resolved the ambiguity in
+        the insured&apos;s favor. The
         court drew a critical distinction: water damage caused by a backup/overflow that originates
         from a pipe or clogged drain located <em>within</em> the insured&apos;s property line comes
         from the insured&apos;s plumbing system and is covered by the policy; conversely, if the cause
@@ -295,32 +297,44 @@ export default function Content() {
         such as a clogged municipal sewer &mdash; the sewer or drain exclusion is applicable.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Critically, the <strong>insurer failed to present any evidence that the blockage occurred off
-        the insured property</strong>, so the exclusion did not apply. This case muddied the waters
-        somewhat &mdash; the word &quot;backup&quot; appears throughout the opinion even though the
-        court ultimately concluded this was an internal plumbing event, not a true sewer backup.
+        No one had established where the blockage was, or whether there was one. The insurance company was
+        denied summary judgment on this exclusion. The property owner was also denied summary judgment,
+        because the actual cause of the damage had not been proven.
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">
         Cheetham v. Southern Oak Insurance Company (Fla. 3d DCA 2013)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        A pipe located on the insured&apos;s property deteriorated and collapsed, forming a blockage
-        that caused waste water to come up through drains into the home. The insurer denied coverage
-        under the sewer backup exclusion. The Florida court found the loss <strong>was covered</strong>,
-        reasoning that the blockage was within the insured&apos;s own plumbing system. The court
-        interpreted the sewer backup exclusion to apply <strong>only where the water originates from
-        off the insured premises</strong>.
+        This was a homeowner policy (an HO-3 special form). A pipe on the insured&apos;s property broke or
+        collapsed from age and deterioration, and debris formed a blockage that sent waste water up
+        through the drains and into the home. The policy covered accidental discharge or overflow from a
+        plumbing system on the residence premises and excluded water &quot;which backs up through sewers
+        or drains.&quot; The trial court ruled for the insurance company, and the appellate court
+        reversed. It found the policy <strong>unambiguous</strong> and read the exclusion to relate to
+        damage &quot;caused by water originating from somewhere other than the residence premises&apos;
+        plumbing system.&quot; The loss <strong>was covered</strong>. (<a href="https://caselaw.findlaw.com/court/fl-district-court-of-appeal/1626803.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>.)
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">
         Cameron v. Scottsdale Insurance Company (11th Circuit, 2018)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The Eleventh Circuit followed <em>Cheetham</em> at the federal appellate level. A pipe in the
-        insured&apos;s plumbing system collapsed due to age, causing water to overflow from a kitchen
-        sink drain. The court held the <strong>water backup exclusion did not apply</strong> because
-        the loss originated from deterioration within the insured&apos;s own plumbing system.
+        In an unpublished decision applying Florida law, the Eleventh Circuit followed <em>Cheetham</em>.
+        A pipe in the insured&apos;s plumbing system collapsed due to age, causing water to overflow from
+        a kitchen sink drain. The exclusion was worded more broadly than the one in <em>Cheetham</em>:
+        &quot;water that backs up or overflows or is otherwise discharged from a sewer, drain, sump, sump
+        pump or related equipment.&quot; The court still held that the <strong>exclusion did not
+        apply</strong>, because the water came from the insured&apos;s own plumbing system. It vacated the
+        insurance company&apos;s summary judgment and sent the case back. (<a href="https://media.ca11.uscourts.gov/opinions/unpub/files/201711907.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>.)
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Policy definitions can change the result. In <em>Chabad of Key Biscayne, Inc. v. Scottsdale
+        Insurance Company</em> (11th Cir. 2023, unpublished), the policy defined &quot;sewer&quot; and
+        &quot;drain&quot; to include pipes on the premises, and the court distinguished{' '}
+        <em>Cheetham</em>. That policy also had a limited sewer and drain backup extension. The insured conceded that the
+        exclusion applied unless an exception restored coverage, and did not argue that the water came from
+        its own plumbing system. (<a href="https://media.ca11.uscourts.gov/opinions/unpub/files/202213603.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>.)
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">
@@ -329,37 +343,58 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The Oklahoma Supreme Court addressed a policy that both covered &quot;accidental discharge or
         overflow of water from within a plumbing system&quot; and excluded &quot;water which backs up
-        through sewers or drains.&quot; The court found these provisions <strong>can coexist</strong>:
-        on-premises plumbing failures are covered under the accidental discharge provision, while the
-        sewer backup exclusion targets off-premises sewer problems.
+        through sewers or drains.&quot; The court found no ambiguity, reversed the dismissal of the
+        case, and sent it back to determine the source of the water. If the source was the home&apos;s
+        plumbing system, the loss to the building would be covered. If the source was the sewer line, the
+        loss would be excluded. (<a href="https://law.justia.com/cases/oklahoma/supreme-court/2014/111218.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>.)
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">
-        A Cautionary California Case: Cardio Diagnostic Imaging, Inc. v. Farmers Insurance Exchange (Cal. Ct. App. 2012)
+        Two California Cases: Penn-America Insurance Company v. Mike&apos;s Tailoring (Cal. Ct. App. 2005)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        This is the main California case to be aware of, and it cuts the other direction. A blockage
-        in a sewer line 20&ndash;40 feet from a toilet caused water to overflow. The court read the
-        exclusion for &quot;water that backs up or overflows from a sewer, drain or sump&quot; broadly
-        and found it <strong>unambiguous</strong>.
+        A clogged sewer line under the insured&apos;s property sent sewage into the basement. The policy
+        excluded &quot;water that backs up from a sewer or drain.&quot; The court rejected the argument
+        that &quot;backs up&quot; requires a reverse flow, and also the argument that the exclusion does
+        not apply when the blockage is on the insured&apos;s premises. (<a href="https://law.justia.com/cases/california/court-of-appeal/2005/c046333.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>,
+        125 Cal.App.4th 884.)
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        However, this case is <strong>distinguishable</strong> in important ways: (1) it involved
-        a <em>commercial</em> policy, not a homeowner&apos;s policy; (2) the exclusion language
-        differed from typical HO policy wording; and (3) the court did not squarely address the
-        on-premises vs. off-premises distinction.
+        This was a <em>commercial</em> policy, and its wording mattered. The court distinguished two cases
+        from other jurisdictions because those policies specifically covered water discharged from a
+        plumbing system, and this one did not. Many homeowner policies do have plumbing discharge or
+        overflow wording.
+      </p>
+
+      <h3 className="text-lg font-bold text-[#1F3964] mb-3">
+        Cardio Diagnostic Imaging, Inc. v. Farmers Insurance Exchange (Cal. Ct. App. 2012)
+      </h3>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        This later California case also went against the policyholder. A blockage in a sewer line
+        20&ndash;40 feet from a toilet caused water to overflow. The court found the exclusion for
+        &quot;water that backs up or overflows from a sewer, drain or sump&quot;{' '}
+        <strong>unambiguous</strong>, and gave &quot;overflows&quot; its own meaning apart from
+        &quot;backs up.&quot; (<a href="https://law.justia.com/cases/california/court-of-appeal/2012/b239145.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>,
+        212 Cal.App.4th 69.)
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        This case is <strong>distinguishable</strong> in important ways: (1) it involved
+        a <em>commercial</em> policy, not a homeowner&apos;s policy; (2) the exclusion said &quot;backs
+        up <em>or overflows</em>,&quot; while common homeowner wording excludes water that &quot;backs up
+        through sewers or drains&quot;; and (3) the court said it might reach a different result if the
+        blockage had been in the toilet itself.
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">California&apos;s Doctrinal Framework</h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Even with <em>Cardio Diagnostic</em> on the books, California&apos;s broader insurance law
-        strongly favors policyholders in this type of dispute:
+        Neither California case involved a homeowner policy. California&apos;s general rules for reading
+        insurance policies favor policyholders where the wording is ambiguous:
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li><strong>Contra proferentem</strong> &mdash; Ambiguous policy provisions are construed against the insurer and in favor of coverage. (<em>AIU Ins. Co. v. Superior Court</em>, 51 Cal. 3d 807 (1990))</li>
         <li><strong>Reasonable expectations</strong> &mdash; Courts interpret ambiguous provisions &quot;in accord with the objectively reasonable expectations of the insured.&quot; (<em>Bank of the West v. Superior Court</em>, 2 Cal. 4th 1254 (1992))</li>
         <li><strong>Strict construction of exclusions</strong> &mdash; Exclusionary clauses are strictly construed in the insured&apos;s favor. (<em>Montrose Chemical Corp. v. Admiral Ins. Co.</em>, 10 Cal. 4th 645 (1995))</li>
-        <li><strong>Burden of proof</strong> &mdash; The insurer bears the burden of proving a policy exclusion applies. If they cannot demonstrate the blockage was in the municipal sewer line rather than the insured&apos;s own plumbing, the exclusion fails.</li>
+        <li><strong>Burden of proof</strong> &mdash; The insurer bears the burden of proving a policy exclusion applies. Where a court applies the property-line test, that includes proving the blockage was off the property. The California decisions above did not adopt that test.</li>
       </ul>
 
       {/* ================================================================ */}
@@ -625,7 +660,7 @@ export default function Content() {
             </tr>
             <tr className="border-b bg-gray-50">
               <td className="p-3 font-semibold">Common policy treatment</td>
-              <td className="p-3">Covered as sudden/accidental loss from plumbing system</td>
+              <td className="p-3">Traditionally adjusted as a covered plumbing loss; courts are divided and policy wording controls</td>
               <td className="p-3">Often excluded unless backup endorsement purchased</td>
             </tr>
             <tr className="border-b">
@@ -662,13 +697,14 @@ export default function Content() {
         </li>
         <li>
           <strong>Know where the blockage is.</strong> If the plumber can confirm the blockage is within
-          your property line &mdash; in your drain pipes, within your walls &mdash; that fact alone may
-          defeat the backup exclusion under the weight of authority from multiple jurisdictions.
+          your property line &mdash; in your drain pipes, within your walls &mdash; that fact may defeat
+          the backup exclusion in some states. The California decisions discussed above did not adopt that test.
         </li>
         <li>
           <strong>If your claim is denied, do not accept it at face value.</strong> An insurer who
           denies a claim under the backup exclusion bears the burden of proving that exclusion applies.
-          If they cannot prove the blockage was outside your property line, the denial may not hold up.
+          In states that follow the property-line test, the denial may not hold up without proof that the
+          blockage was off the property.
         </li>
       </ol>
 
