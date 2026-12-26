@@ -214,7 +214,7 @@ export default function RegulationsPage() {
               section="§2695.7(b)"
               title="40-Day Decision Deadline"
               requirement="After receiving proof of claim, the insurer must accept or deny the claim — in whole or in part — within 40 calendar days. If more time is needed, they must notify you in writing every 30 days with the reasons for the delay."
-              whyItMatters="The 40-day clock starts once you submit your proof of loss or other claim documentation. If the insurer just sits on it without a decision or written explanation, they are in violation. Track this deadline carefully."
+              whyItMatters="The 40 days run from proof of claim, not proof of loss. Proof of claim is any evidence that supports the claim and its amount, such as an estimate, photos, or an inventory. A sworn proof of loss is not required to start the 40 days. If the insurer just sits on it without a decision or written explanation, they are in violation. Track this deadline carefully."
             />
 
             <RegulationCard

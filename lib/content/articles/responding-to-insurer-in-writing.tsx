@@ -224,8 +224,8 @@ export default function Content() {
           law.&rdquo;
         </p>
         <p className="mt-2">
-          Consider: &ldquo;I submitted my proof of loss on [date]. Under the Fair Claims Settlement
-          Practices Regulations, a coverage determination was due within 40 days. It has now been
+          Consider: &ldquo;I submitted my proof of claim, including [estimate, photos, inventory], on [date]. Under the Fair Claims Settlement
+          Practices Regulations, a coverage determination was due within 40 days of receiving it. It has now been
           [number] days, and I have not received an acceptance, denial, or written explanation for
           the delay. My family remains displaced, and the delay is causing ongoing financial harm
           as described in my previous correspondence. I am concerned that the handling of this

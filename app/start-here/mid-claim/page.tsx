@@ -122,7 +122,7 @@ export default function MidClaimHubPage() {
             </li>
             <li>
               <strong>Know your deadlines and theirs.</strong> The insurer must accept or deny
-              within 40 days of proof of loss and pay within 30 days of acceptance (10 CCR
+              within 40 days of receiving proof of claim and pay within 30 days of acceptance (10 CCR
               &sect;2695.7(b), (h)). On your side: the policy&apos;s suit-limitation period
               (one year for fire under &sect;2071, 24 months for state-of-emergency losses) is
               the deadline that matters most. Mark it on a calendar.
@@ -144,7 +144,7 @@ export default function MidClaimHubPage() {
           </p>
           <ul className="space-y-4 text-gray-700">
             <li>
-              <strong>The 40-day decision rule.</strong> Once the insurer has proof of loss, it
+              <strong>The 40-day decision rule.</strong> Once the insurer has proof of claim (evidence such as an estimate or photos, not a sworn proof of loss), it
               must accept or deny within 40 calendar days (10 CCR &sect;2695.7(b)). If it needs
               more time, it must say so in writing — and provide a status update every 30 days
               thereafter. Silence is a violation.

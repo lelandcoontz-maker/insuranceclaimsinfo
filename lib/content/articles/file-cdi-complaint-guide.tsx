@@ -71,7 +71,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>Failed to acknowledge your claim within 15 days (Cal. Code Regs., tit. 10, Section 2695.5(e))</li>
-        <li>Failed to accept or deny within 40 days of receiving your proof of loss (Cal. Code Regs., tit. 10, Section 2695.7(b))</li>
+        <li>Failed to accept or deny within 40 days of receiving your proof of claim (Cal. Code Regs., tit. 10, Section 2695.7(b))</li>
         <li>Stopped communicating — not returning calls or responding to written inquiries</li>
         <li>Denied without citing specific policy language as required</li>
         <li>Failed to inform you of all coverages that apply to your loss (Cal. Code Regs., tit. 10, Section 2695.4(a))</li>

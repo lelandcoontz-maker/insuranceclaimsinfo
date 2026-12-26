@@ -49,7 +49,7 @@ export default function Content() {
           <strong>15 days:</strong> Insurer must acknowledge receipt of your claim (10 CCR &sect;&nbsp;2695.5(e)).
         </li>
         <li>
-          40 days: Insurer must accept or deny your claim after receiving proof of loss (10 CCR §2695.7(b)).
+          40 days: Insurer must accept or deny your claim after receiving proof of claim (10 CCR §2695.7(b)).
         </li>
         <li>
           30 days: After accepting a claim, the insurer must pay (10 CCR §2695.7(h)).

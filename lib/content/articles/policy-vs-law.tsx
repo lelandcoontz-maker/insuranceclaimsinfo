@@ -606,7 +606,7 @@ export default function Content() {
           Regulations (10 CCR &sect;&sect; 2695.1&ndash;2695.14) create a comprehensive set of
           obligations that apply to every insurer regardless of what the policy says. Among other
           requirements: the insurer must acknowledge receipt of a claim within 15 days; accept or
-          deny the claim within 40 days of receiving proof of loss; respond to policyholder
+          deny the claim within 40 days of receiving proof of claim; respond to policyholder
           communications within 15 days; provide copies of all claim-related documents within 15
           days of a written request; and, upon request, provide the name of a contractor who will
           perform the repairs for the insurer&rsquo;s estimated amount.

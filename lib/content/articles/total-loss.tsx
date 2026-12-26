@@ -468,7 +468,7 @@ export default function Content() {
           A total loss does not excuse the insurer from following the law. Under California&rsquo;s
           Fair Claims regulations, the insurer must acknowledge your claim within 15 days, begin
           investigation within 15 days, and accept or deny each element of the claim within 40 days
-          of receiving proof of loss. These timelines apply to every coverage — dwelling, contents,
+          of receiving proof of claim. These timelines apply to every coverage — dwelling, contents,
           ALE, debris removal, and Ordinance or Law — individually.
         </p>
       </CalloutBox>

@@ -290,7 +290,7 @@ export function SearchBar() {
             className={`text-xs px-3 py-1.5 rounded-full border transition-colors focus:outline-none focus:ring-2 focus:ring-[#1F3964] focus:ring-offset-1 ${
               query === chip.keyword
                 ? 'border-[#1F3964] text-[#1F3964] bg-[#EFF4FB]'
-                : 'border-gray-200 text-gray-600 hover:border-[#1F3964] hover:text-[#1F3964] hover:bg-[#EFF4FB]'
+                : 'border-gray-200 bg-white text-gray-700 hover:border-[#1F3964] hover:text-[#1F3964] hover:bg-[#EFF4FB]'
             }`}
           >
             {chip.label}

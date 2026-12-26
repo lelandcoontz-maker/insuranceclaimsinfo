@@ -87,7 +87,7 @@ export default function Content() {
           <strong>Unreasonable delay:</strong> Missing the regulatory timelines under California&apos;s
           Fair Claims Settlement Practices Regulations (10 CCR &sect;&sect; 2695.5 and 2695.7)
           &mdash; failing to acknowledge a claim within 15 days, failing to accept or deny within
-          40 days after proof of loss, dragging out the process for months or years without
+          40 days after receiving proof of claim, dragging out the process for months or years without
           legitimate reason. Under <em>Moradi-Shalal</em>, regulatory violations are not
           independently actionable as a private cause of action; however, California case law
           permits them to be raised as evidence of unreasonable conduct in a common-law bad-faith
