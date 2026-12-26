@@ -3,11 +3,12 @@ Generate all 5 paid PDF guides for insuranceclaimsinfo.com
 Author: Leland Coontz, California Licensed Public Adjuster
 """
 
-import sys
-sys.path.insert(0, 'C:/Users/lelan/Desktop/Facebook Data/Insurance Content Database/PDF Guides')
+from pathlib import Path
+
 from build_pdfs import InsuranceGuidePDF
 
-OUTPUT_DIR = 'C:/Users/lelan/Desktop/Claude Projects/insuranceclaimsinfo/public/guides/paid'
+# Copy the results to public/guides/free as well; both folders hold the same five files.
+OUTPUT_DIR = (Path(__file__).resolve().parents[2] / 'public/guides/paid').as_posix()
 
 
 # =============================================================================
@@ -30,11 +31,12 @@ def build_appraisal_handbook():
         "insurance company — the right to demand appraisal when there is a disagreement over the amount of a loss."
     )
     pdf.body_text(
-        "The language of the standard provision reads, in essence, that if the insured and the company fail to agree "
-        "on the actual cash value or the amount of loss, then either party may make a written demand for an appraisal. "
-        "Each party selects a competent and impartial appraiser within 20 days after receiving the demand. The two "
-        "appraisers then select an umpire. If the two appraisers cannot agree on an umpire within 15 days, either party "
-        "may request a judge of a court of record in the state to select the umpire."
+        "The standard provision says, in essence, that if the insured and the company fail to agree on the "
+        "actual cash value or the amount of loss, either one may make a written request for appraisal. Each "
+        "side selects a competent and disinterested appraiser and tells the other side who it is within 20 "
+        "days of the request. The two appraisers then select a competent and disinterested umpire. If they "
+        "cannot agree on an umpire within 15 days, either party may ask a judge of a court of record in the "
+        "state to select one."
     )
     pdf.body_text(
         "The appraisers then separately set the amount of loss, stating the items and amounts in writing. If the "
@@ -43,9 +45,19 @@ def build_appraisal_handbook():
         "of the three — whether two appraisers or one appraiser and the umpire — determines the amount of loss."
     )
     pdf.callout_box(
-        "The appraisal clause is a contractual right, not a privilege. If you demand appraisal and the carrier refuses "
-        "or delays without valid reason, you may have grounds for a breach of contract or bad faith claim.",
+        "The appraisal clause is a contractual right. Outside a government-declared disaster, if you demand "
+        "appraisal and the insurance company refuses or delays without a valid reason, you may have grounds "
+        "for a breach of contract or bad faith claim.",
         title="Key Takeaway"
+    )
+    pdf.section_title(
+        "Declared Disasters Are Different"
+    )
+    pdf.body_text(
+        "Section 2071 has a separate rule for a government-declared disaster: appraisal may be requested by "
+        "either side, but it \"shall not be compelled.\" If your loss came from a declared wildfire or another "
+        "declared disaster, the insurance company can decline appraisal, and so can you. Read the appraisal "
+        "clause in your own policy too, because its wording may give you more than the standard form does."
     )
     pdf.body_text(
         "Understanding this provision is foundational. Appraisal is not arbitration — it is narrower in scope. "
@@ -78,10 +90,12 @@ def build_appraisal_handbook():
     # Chapter 2
     pdf.chapter_title("The Arbitration Code Framework (CCP 1280-1294.2)")
     pdf.body_text(
-        "Here is something most policyholders — and even many attorneys — do not fully appreciate: insurance "
-        "appraisal in California is governed by the California Arbitration Act, found in Code of Civil Procedure "
-        "Sections 1280 through 1294.2. This matters enormously because it gives the appraisal process teeth. "
-        "An appraisal award in California is not merely advisory — it is enforceable as if it were a court judgment."
+        "Here is something most policyholders, and even many attorneys, do not fully appreciate: insurance "
+        "appraisal in California is generally governed by the California Arbitration Act, found in Code of "
+        "Civil Procedure Sections 1280 through 1294.2. An appraisal award is not merely advisory. Until a "
+        "court confirms or vacates it, the award has the same force as a written contract between you and the "
+        "insurance company (CCP 1287.6). Once a court confirms it, the judgment can be enforced like any "
+        "other civil judgment (CCP 1287.4)."
     )
     pdf.body_text(
         "CCP Section 1280 defines arbitration broadly, and California courts have consistently held that insurance "
@@ -96,20 +110,20 @@ def build_appraisal_handbook():
         title="Important Legal Point"
     )
     pdf.body_text(
-        "The practical significance of this legal framework cannot be overstated. When a carrier drags its feet, "
-        "you can petition the court to compel appraisal under CCP 1281.2. When the carrier refuses to participate "
-        "in umpire selection, you can ask a judge to appoint one under the policy language and the arbitration code. "
-        "And when the appraisal results in an award favorable to you — which it does in the overwhelming majority "
-        "of cases where the policyholder is represented by a competent public adjuster — the carrier cannot simply "
-        "ignore it."
+        "In practice, this means that outside a government-declared disaster, you can petition the court to "
+        "compel appraisal under CCP 1281.2 when the insurance company will not take part. When the appraisers "
+        "cannot agree on an umpire, you can ask a judge to appoint one under the policy language and the "
+        "arbitration code. And when the appraisal results in an award favorable to you the insurance company "
+        "cannot simply ignore it."
     )
     pdf.section_title("Petition to Compel Appraisal")
     pdf.body_text(
-        "If the insurance company refuses to participate in appraisal after you have made a proper demand, your "
-        "next step is to file a petition to compel appraisal in Superior Court. This is a straightforward motion. "
-        "You attach the policy, your demand letter, and evidence that the carrier has failed or refused to comply. "
-        "Courts routinely grant these petitions because the policy language and the Arbitration Act both support "
-        "the right to appraise."
+        "If the insurance company refuses to participate in appraisal after you have made a proper demand, "
+        "the next step is a petition to compel appraisal in Superior Court. You attach the policy, your "
+        "demand letter, and evidence that the insurance company has failed or refused to comply. Under "
+        "Section 2071, appraisal cannot be compelled when the loss came from a government-declared disaster, "
+        "so check that first. A petition is a court filing with its own deadlines and rules, and you might "
+        "consider having an attorney prepare it."
     )
     pdf.body_text(
         "The petition should be filed in the county where the loss occurred. Filing fees are modest, and many "
@@ -117,125 +131,148 @@ def build_appraisal_handbook():
         "out of your home and the carrier's refusal to appraise is delaying your recovery."
     )
     pdf.numbered_list([
-        "Send written demand for appraisal via certified mail with return receipt",
+        "Confirm that the loss did not come from a government-declared disaster, then send a written demand "
+        "for appraisal by certified mail with return receipt",
         "Wait 20 days for the carrier to select an appraiser",
         "If the carrier fails to respond or refuses, document the non-compliance",
         "File a Petition to Compel Appraisal in Superior Court",
         "Serve the petition on the carrier's registered agent for service of process",
-        "Attend the hearing — most petitions are granted within 30 to 60 days of filing",
+        "Attend the hearing — how long it takes depends on the court's calendar",
     ])
 
     # Chapter 3
     pdf.chapter_title("Key Case Law")
-    pdf.section_title("Sharma v. American Family Mutual Insurance (2021)")
+    pdf.section_title("Safeco Insurance Co. v. Sharma (1984)")
     pdf.body_text(
-        "Sharma is arguably the most important California appraisal case of the last decade. In Sharma, the court "
-        "addressed the question of whether an insurer waives its right to demand appraisal by engaging in conduct "
-        "inconsistent with that right — such as denying the claim, litigating, or unreasonably delaying. The court "
-        "held that waiver applies to insurance appraisal just as it applies to arbitration. If the carrier acts in "
-        "a way that is inconsistent with its right to appraise, it can lose that right entirely."
+        "Sharma (160 Cal.App.3d 1060) is the starting point for what appraisers can and cannot decide. The "
+        "insured made a claim for a set of stolen paintings. The appraisers decided the paintings were not "
+        "what the insured had described, and valued them on that basis. The Court of Appeal held that the "
+        "appraisers had exceeded their powers. Appraisers decide what the claimed property is worth. They do "
+        "not decide whether the insured lost what he or she claims to have lost."
     )
     pdf.body_text(
-        "What makes Sharma particularly useful for policyholders is its application on the flip side. When a carrier "
-        "has been low-balling you, forcing you to hire a public adjuster or attorney, and then suddenly demands "
-        "appraisal only after you file suit, the carrier may have waived its right to do so. The court will look at "
-        "whether the carrier's delay in invoking appraisal was unreasonable and whether the policyholder was "
-        "prejudiced by that delay."
+        "For policyholders, this is a protection. If the insurance company believes you misdescribed your "
+        "property, that question belongs in court, not in front of the appraisal panel. The rule works in "
+        "both directions: unless both sides have agreed otherwise, neither one can use appraisal to get a "
+        "ruling on coverage."
     )
     pdf.callout_box(
-        "Sharma waiver: An insurer waives its right to appraisal by engaging in conduct inconsistent with that right, "
-        "such as denying the claim, delaying unreasonably, or litigating coverage before invoking the appraisal clause. "
-        "Prejudice to the policyholder must be shown.",
-        title="Sharma v. AmFam — Rule"
+        "A \"Sharma waiver\" is an agreement that lets the appraisers decide more than the amount of loss, such "
+        "as what caused the damage. You are not required to sign one. Read every appraisal agreement and "
+        "award form for this kind of language before you or your appraiser signs it, and consider having an "
+        "attorney review it first.",
+        title="What a Sharma Waiver Is"
     )
 
     pdf.section_title("Kacha v. Allstate Insurance Company (2006)")
     pdf.body_text(
-        "Kacha addressed the scope of appraisal — specifically, what issues an appraisal panel can and cannot decide. "
-        "The court held that the appraisal process is limited to determining the amount of loss and cannot decide "
-        "questions of coverage or liability. However, the court recognized that amount-of-loss determinations "
-        "sometimes necessarily involve some coverage-adjacent questions, such as whether particular items of damage "
-        "fall within the scope of the covered loss."
+        "Kacha (140 Cal.App.4th 1023) applied Sharma to a home damaged by smoke and heat in the 2003 Cedar "
+        "Fire. The insurance company argued to the panel that some of the damage had other causes, such as "
+        "sunlight or faulty installation, and the panel awarded nothing for some items that were damaged. The "
+        "Court of Appeal held that the panel had decided causation and coverage, which it had no power to do, "
+        "and ordered the award vacated."
     )
     pdf.body_text(
-        "For policyholders, Kacha is a double-edged sword. On one hand, it confirms that carriers cannot use appraisal "
-        "to smuggle in coverage defenses. On the other hand, it gives carriers a basis to argue that certain issues "
-        "are outside the scope of appraisal. The key is to frame your appraisal demand and your appraiser's scope "
-        "of work carefully to stay within the amount-of-loss boundary while still capturing everything you are owed."
+        "Kacha matters when an insurance company asks the appraisers to award zero for damaged items because "
+        "something else caused the damage. The homeowner in Kacha objected in writing before the hearing and "
+        "again at the hearing, and the court found the homeowner had not waived the limits on the panel's "
+        "authority. If this comes up in your appraisal, put the objection in writing early."
     )
 
     pdf.section_title("Devonwood Condominium Owners Association v. Farmers (2008)")
     pdf.body_text(
-        "Devonwood is critical for understanding how courts treat the umpire's role. In this case, the court "
-        "affirmed that the umpire does not need to independently inspect the property or conduct their own "
-        "investigation. The umpire's role is to resolve disagreements between the two appraisers. The umpire "
-        "reviews the submissions from both sides and determines where the truth lies."
+        "Devonwood (162 Cal.App.4th 1498) explains what an appraisal award does and does not decide. After a "
+        "condominium fire, the appraisers set the replacement cost of the damage, and the trial court entered "
+        "a judgment ordering Farmers to pay that amount. The Court of Appeal vacated the judgment. The award "
+        "had fixed the amount of the loss. It had not decided whether Farmers owed all of it under the "
+        "policy."
     )
     pdf.body_text(
-        "This case also reinforced that appraisal awards are entitled to substantial deference from courts. "
-        "A court will not second-guess the appraisal panel's factual findings unless there is evidence of fraud, "
-        "corruption, or a clear excess of authority. This is why winning at appraisal is so powerful — once you "
-        "have an award, the carrier has very limited ability to challenge it."
+        "The case cuts both ways. The dollar amount is final once the award is confirmed, and the insurance "
+        "company cannot reargue it. But if the insurance company still has a coverage dispute, the award "
+        "alone does not settle that dispute. Before you agree to appraisal, you might consider asking the "
+        "insurance company to state in writing which items, if any, it disputes for coverage reasons."
     )
 
     pdf.section_title("Lee v. California Capital Insurance Company (2015)")
     pdf.body_text(
-        "Lee addressed the intersection of appraisal and bad faith. The court held that an insurer's obligation "
-        "to pay a claim fairly and promptly is not suspended merely because appraisal has been demanded or is "
-        "pending. In other words, the carrier cannot use appraisal as a delay tactic. If the carrier owes money "
-        "that is not in dispute — for example, the undisputed portion of the claim — it must pay that amount "
-        "promptly regardless of whether appraisal is underway for the disputed portion."
+        "Lee (237 Cal.App.4th 1154) deals with items the two sides describe differently. The Court of Appeal "
+        "held that it was a mistake to order the panel to put a dollar value on items that its own inspection "
+        "showed were undamaged or never existed. Where the sides disagree about coverage or cause, the panel "
+        "can value the disputed items separately, and a court can decide later whether they are covered."
     )
     pdf.callout_box(
-        "An insurer cannot hide behind the appraisal process to delay payment of undisputed amounts. The duty of "
-        "good faith and fair dealing continues throughout appraisal. Lee v. California Capital Insurance Company.",
-        title="Lee v. CalCap — Rule"
+        "Ask for an award that lists disputed items separately, with a dollar amount for each. If a court "
+        "later decides those items are covered, the amounts have already been set.",
+        title="Separate the Disputed Items"
+    )
+    pdf.section_title(
+        "Gebers v. State Farm General Insurance Company (1995)"
+    )
+    pdf.body_text(
+        "In Gebers (38 Cal.App.4th 1648), State Farm's appraiser was working for State Farm at the time as an "
+        "expert witness in two other cases. The policy called for \"independent\" appraisers, but the court "
+        "held that the policy had to follow Section 2071, which requires \"disinterested\" ones. Because one "
+        "appraiser had a financial interest, the judgment on the award was reversed and a new appraisal was "
+        "required, even though the panel's decision had been unanimous."
+    )
+    pdf.section_title(
+        "Undisputed Amounts Are Still Owed"
+    )
+    pdf.body_text(
+        "Appraisal of the disputed part of a claim is not a reason to hold the part the insurance company has "
+        "already accepted. Under 10 CCR 2695.7(h), an amount the insurance company has accepted generally "
+        "must be paid within 30 calendar days."
     )
 
     # Chapter 4
-    pdf.chapter_title("Sharma Waivers and White Waivers")
+    pdf.chapter_title("Waiver: Three Different Ideas")
     pdf.body_text(
-        "Understanding the waiver doctrines in California appraisal law is essential for strategic decision-making. "
-        "There are two primary types of waivers that come into play: the Sharma waiver (discussed above) and the "
-        "so-called White waiver, which comes from White v. Western Title Insurance Company."
+        "People use the word \"waiver\" for three different things in California appraisals, and it is easy to "
+        "mix them up. The first is losing the right to appraisal through conduct. The other two, the Sharma "
+        "waiver and the White waiver, are agreements you may be asked to sign."
     )
     pdf.body_text(
-        "A Sharma waiver occurs when the insurance company engages in conduct inconsistent with its right to "
-        "appraisal. This typically happens when the carrier denies the claim, low-balls it for months or years, "
-        "forces the policyholder into litigation, and then belatedly demands appraisal to avoid a bad faith trial. "
-        "Courts look at three factors: (1) whether the party demanding appraisal knew of the right, (2) whether "
-        "the party's conduct was inconsistent with the right, and (3) whether the other party was prejudiced by the "
-        "inconsistent conduct."
+        "Losing the right through conduct: a party can give up a contractual right by acting in a way that is "
+        "inconsistent with it, such as litigating the amount of the loss in court and only later asking for "
+        "appraisal. In Quach v. Commerce Club (2024) 16 Cal.5th 562, the California Supreme Court held that a "
+        "party arguing that the right to arbitrate was waived does not have to show it was harmed by the "
+        "delay. It must show, by clear and convincing evidence, that the other side knew of the right and "
+        "intentionally gave it up, by words or by conduct. Quach was an employment case. Courts generally "
+        "treat appraisal as a form of arbitration, but how Quach applies to your appraisal is a question for "
+        "an attorney. A low estimate or a slow claim is not, by itself, a waiver."
     )
     pdf.body_text(
-        "A White waiver is slightly different. It arises when the insurer's conduct constitutes an implied waiver "
-        "of a policy condition — not just the appraisal clause. For example, if the carrier's adjuster tells the "
-        "policyholder that appraisal is not available or that the policyholder does not have the right to demand it, "
-        "the carrier may be estopped from later demanding appraisal itself. Similarly, if the carrier fails to comply "
-        "with its own obligations under the appraisal clause — such as failing to select an appraiser within 20 days "
-        "of the demand — it may waive its right to participate."
+        "The White waiver comes from White v. Western Title Insurance Co. (1985) 40 Cal.3d 870. The "
+        "California Supreme Court held that an insurance company's duty of good faith continues after a "
+        "lawsuit is filed, and that its settlement offers could be used as evidence that it had not treated "
+        "the claim fairly. A White waiver is an agreement that settlement offers will not be used that way. "
+        "Insurance companies often ask for one before mediation or settlement talks. It has nothing to do "
+        "with who can demand appraisal."
     )
     pdf.callout_box(
-        "Strategy tip: If you suspect the carrier will try to demand appraisal after you file suit, document every "
-        "instance of delay, denial, and inconsistent conduct. Build your Sharma waiver argument from day one by keeping "
-        "meticulous records of the carrier's behavior throughout the claim.",
-        title="Strategic Note"
+        "Keep dated records of every request, denial, and change of position. If the insurance company asks "
+        "for appraisal after a lawsuit has started, those records will help your attorney decide whether to "
+        "oppose it.",
+        title="Keep the Records"
     )
     pdf.bullet_list([
-        "Sharma waiver focuses on litigation conduct — demanding appraisal too late after acting inconsistently",
-        "White waiver focuses on implied waiver through statements or failure to perform policy obligations",
-        "Both waivers require showing prejudice to the party opposing the late demand",
-        "Document every carrier communication to build your waiver argument if needed",
-        "Consult with an attorney before opposing appraisal — sometimes appraisal works in your favor even if the carrier demanded it",
+        "Waiver by conduct — a party acted as though it had given up the right to appraisal",
+        "Sharma waiver — an agreement that lets the appraisers decide more than the amount of loss",
+        "White waiver — an agreement that settlement offers will not be used as evidence of bad faith",
+        "Read anything you are asked to sign during appraisal or mediation for the second and third kind",
+        "Consult with an attorney before signing a waiver or opposing appraisal — sometimes appraisal works "
+        "in your favor even if the insurance company demanded it",
     ])
 
     # Chapter 5
     pdf.chapter_title("Choosing Your Appraiser")
     pdf.body_text(
-        "Your choice of appraiser is the single most important decision you will make in the appraisal process. "
-        "I cannot stress this enough. The appraiser you select is your advocate within the appraisal panel. "
-        "They are not required to be neutral — that is the umpire's job. Your appraiser should be a knowledgeable, "
-        "experienced professional who will aggressively pursue the highest supportable amount of loss on your behalf."
+        "Your choice of appraiser is the single most important decision you will make in the appraisal "
+        "process. Section 2071 requires both appraisers to be competent and disinterested. That means your "
+        "appraiser is not your advocate and should have no financial stake in the result. What you want is a "
+        "knowledgeable, experienced professional who will find all of the damage, price it correctly, and be "
+        "able to explain and support every number."
     )
     pdf.body_text(
         "Ideally, your appraiser should be someone with deep construction knowledge, estimating experience, and "
@@ -250,18 +287,21 @@ def build_appraisal_handbook():
         "findings clearly and persuasively."
     )
     pdf.callout_box(
-        "Never select an appraiser suggested by the insurance company. Never select an appraiser who regularly works "
-        "for insurance companies. Your appraiser is YOUR representative, and they should have a track record of "
-        "advocating for policyholders.",
-        title="Critical Warning"
+        "Think carefully before accepting an appraiser suggested by the insurance company. Ask, in writing, "
+        "whether the insurance company's appraiser has current or recent work for that company. In Gebers, "
+        "that kind of relationship undid the entire award. The rule applies to your appraiser as well, so "
+        "choose someone with no stake in your claim and have any relationships disclosed in writing at the "
+        "start.",
+        title="Both Appraisers Must Be Disinterested"
     )
     pdf.bullet_list([
         "Look for appraisers with construction estimating experience",
         "Verify they have handled insurance appraisals before — this is not the same as arbitration",
-        "Ask for references from policyholder-side cases",
+        "Ask for references, and for a written disclosure of past and current relationships with either side",
         "Ensure they are competent with Xactimate or equivalent estimating tools",
         "Confirm they understand the scope of their role and the limits of appraisal",
-        "Discuss their fee structure upfront — most charge a flat fee or hourly rate",
+        "Discuss the fee upfront — a flat fee or hourly rate is less open to the argument that the appraiser "
+        "has a stake in the award",
         "Ask about their approach to the umpire selection process",
     ])
 
@@ -346,9 +386,9 @@ def build_appraisal_handbook():
     )
     pdf.section_title("Mistake 1: Choosing the Wrong Appraiser")
     pdf.body_text(
-        "As discussed, your appraiser selection is critical. Do not pick your uncle who does drywall work. "
-        "Do not pick a contractor who has never been through an appraisal. Pick someone who understands insurance "
-        "estimating, knows the appraisal process, and has a track record of results."
+        "As discussed, your appraiser selection is critical. Do not pick your uncle who does drywall work. Do "
+        "not pick a contractor who has never been through an appraisal. Pick someone who understands "
+        "insurance estimating, knows the appraisal process, and has no stake in the outcome."
     )
     pdf.section_title("Mistake 2: Submitting a Weak Estimate")
     pdf.body_text(
@@ -369,12 +409,13 @@ def build_appraisal_handbook():
         "carrier says $30,000, the correct answer is not $65,000 — it is $100,000. Do not let anyone talk you "
         "into compromising before the process even begins."
     )
-    pdf.section_title("Mistake 5: Not Addressing Causation")
+    pdf.section_title("Mistake 5: Letting the Panel Decide Causation")
     pdf.body_text(
-        "While appraisal technically only addresses the amount of loss, causation questions inevitably arise. "
-        "The carrier's appraiser will try to exclude items by claiming they are not related to the covered loss. "
-        "Your appraiser needs to be prepared to explain why each item of damage is causally connected to the loss "
-        "event. This is where expertise matters."
+        "Appraisers decide amounts, not causes. Even so, the insurance company's appraiser may try to exclude "
+        "items by saying they are not related to the covered loss. Your appraiser should be ready to show "
+        "that the damage exists and what it costs to repair. If the cause of an item is disputed, ask that "
+        "the award list that item separately with its own dollar amount, so that a court can decide the cause "
+        "later if necessary."
     )
     pdf.callout_box(
         "The biggest overall mistake is treating appraisal as informal or casual. Treat it like a hearing. "
@@ -385,47 +426,53 @@ def build_appraisal_handbook():
 
     # Chapter 9
     pdf.chapter_title("Sample Letters and Forms")
+    pdf.body_text(
+        "These samples are for losses that did not come from a government-declared disaster. In a declared "
+        "disaster, either side may still request appraisal, but the other side cannot be compelled to take "
+        "part, so the statements below about deadlines and a petition to compel would not fit."
+    )
     pdf.section_title("Sample Demand for Appraisal")
     pdf.body_text(
-        "[Date]\n\n"
+        "[Date]\n"
+        "\n"
         "[Insurance Company Name]\n"
-        "[Claims Department Address]\n\n"
+        "[Claims Department Address]\n"
+        "\n"
         "Re: Insured: [Your Name]\n"
         "Policy Number: [Policy Number]\n"
         "Claim Number: [Claim Number]\n"
-        "Date of Loss: [Date of Loss]\n\n"
-        "Dear Claims Manager:\n\n"
-        "This letter constitutes a formal demand for appraisal pursuant to the appraisal provision contained "
-        "in the above-referenced policy of insurance. We have been unable to agree on the amount of loss arising "
-        "from the [describe loss event] that occurred on [date of loss].\n\n"
-        "In accordance with the policy, I hereby demand that the amount of loss be determined by appraisal as "
-        "provided in the policy. I have selected [Appraiser Name], [title/credentials], as my competent and "
-        "impartial appraiser. Please provide the name and contact information of your selected appraiser within "
-        "twenty (20) days of your receipt of this demand, as required by the policy.\n\n"
-        "Please direct all appraisal-related correspondence to [your contact information or your representative's "
-        "contact information].\n\n"
+        "Date of Loss: [Date of Loss]\n"
+        "\n"
+        "Dear Claims Manager:\n"
+        "\n"
+        "This letter constitutes a formal demand for appraisal pursuant to the appraisal provision contained in the above-referenced policy of insurance. We have been unable to agree on the amount of loss arising from the [describe loss event] that occurred on [date of loss].\n"
+        "\n"
+        "In accordance with the policy, I hereby demand that the amount of loss be determined by appraisal as provided in the policy. I have selected [Appraiser Name], [title/credentials], as my competent and disinterested appraiser. Please provide the name and contact information of your selected appraiser within twenty (20) days of your receipt of this demand, as required by the policy.\n"
+        "\n"
+        "Please direct all appraisal-related correspondence to [your contact information or your representative's contact information].\n"
+        "\n"
         "Sincerely,\n"
         "[Your Name]"
     )
 
     pdf.section_title("Sample Follow-Up for Non-Response")
     pdf.body_text(
-        "[Date — 21+ days after initial demand]\n\n"
+        "[Date — 21+ days after initial demand]\n"
+        "\n"
         "[Insurance Company Name]\n"
-        "[Claims Department Address]\n\n"
+        "[Claims Department Address]\n"
+        "\n"
         "Re: Insured: [Your Name]\n"
         "Policy Number: [Policy Number]\n"
         "Claim Number: [Claim Number]\n"
-        "SECOND DEMAND FOR APPRAISAL — FAILURE TO RESPOND\n\n"
-        "Dear Claims Manager:\n\n"
-        "On [date of initial demand], I served a formal demand for appraisal on your company. More than twenty "
-        "(20) days have elapsed and your company has failed to select an appraiser as required by the policy. "
-        "Your failure to comply with the policy's appraisal provision constitutes a material breach of the "
-        "insurance contract.\n\n"
-        "I hereby demand that you select a competent and impartial appraiser within ten (10) days of receipt "
-        "of this letter. If your company fails to do so, I will have no choice but to seek judicial intervention "
-        "by filing a Petition to Compel Appraisal in Superior Court, and I will seek recovery of all costs and "
-        "attorney's fees incurred in connection with that petition.\n\n"
+        "SECOND DEMAND FOR APPRAISAL — FAILURE TO RESPOND\n"
+        "\n"
+        "Dear Claims Manager:\n"
+        "\n"
+        "On [date of initial demand], I served a formal demand for appraisal on your company. More than twenty (20) days have elapsed and your company has failed to select an appraiser as required by the policy. Your failure to comply with the policy's appraisal provision constitutes a material breach of the insurance contract.\n"
+        "\n"
+        "I hereby demand that you select a competent and disinterested appraiser within ten (10) days of receipt of this letter. If your company fails to do so, I will have no choice but to seek judicial intervention by filing a Petition to Compel Appraisal in Superior Court, and I will seek recovery of all costs allowed by law.\n"
+        "\n"
         "Sincerely,\n"
         "[Your Name]"
     )
@@ -513,10 +560,11 @@ def build_appraisal_handbook():
     pdf.section_title("Confirming the Award")
     pdf.body_text(
         "Under the California Arbitration Act (CCP 1285), you can petition the court to confirm the appraisal "
-        "award. Once confirmed, the award becomes a judgment of the court with full enforcement power. This "
-        "means you can use all the collection tools available to judgment creditors — including wage garnishments, "
-        "bank levies, and liens — although these are rarely necessary against insurance carriers. The confirmation "
-        "petition should be filed within four years of the award under CCP 1288."
+        "award. Once confirmed, the award becomes a judgment that fixes the amount of the loss. If the "
+        "insurance company has an unresolved coverage dispute, the judgment may not require payment of the "
+        "full amount until that dispute is decided (see Devonwood in Chapter 3). A petition to confirm must "
+        "be served and filed within four years after you are served with a signed copy of the award (CCP "
+        "1288)."
     )
     pdf.section_title("Carrier Challenges to the Award")
     pdf.body_text(
@@ -527,10 +575,10 @@ def build_appraisal_handbook():
         "to respond — but the law is strongly in your favor."
     )
     pdf.body_text(
-        "The most common carrier argument is that the appraisers 'exceeded their powers' by deciding coverage "
-        "questions rather than limiting themselves to amount-of-loss determinations. This is why it is so "
-        "important to frame the appraisal around amount-of-loss issues from the beginning. If your submission "
-        "was properly focused on the cost and scope of repairs, this argument will fail."
+        "The most common argument from insurance companies is that the appraisers 'exceeded their powers' by "
+        "deciding coverage questions rather than limiting themselves to the amount of loss. This is why it is "
+        "so important to keep the appraisal on amount-of-loss issues from the beginning. If your submission "
+        "stayed on the cost and scope of repairs, this argument is much weaker."
     )
     pdf.section_title("Interest on Late Payments")
     pdf.body_text(
@@ -540,15 +588,17 @@ def build_appraisal_handbook():
         "and creates additional pressure on the carrier to pay promptly."
     )
     pdf.callout_box(
-        "Once you have a favorable appraisal award, the carrier has very limited ability to avoid paying it. "
-        "If they delay, confirm the award as a court judgment and demand payment with interest. Consult an "
-        "attorney if the carrier is refusing to pay — the carrier's post-award conduct may support additional "
-        "bad faith damages.",
+        "Once you have a favorable appraisal award, the insurance company has very limited ability to "
+        "challenge the amount. If it delays and coverage is not in dispute, you can confirm the award in "
+        "court and ask for interest. Consult an attorney if the insurance company is refusing to pay — its "
+        "conduct after the award may support additional bad faith damages.",
         title="Enforce Your Award"
     )
     pdf.bullet_list([
         "File a petition to confirm the award within 4 years (but do it promptly — there is no reason to wait)",
-        "The carrier has 100 days from service of the award to file a petition to vacate (CCP 1288.2)",
+        "A petition to vacate or correct the award must be served and filed within 100 days after service of "
+        "a signed copy of the award (CCP 1288). A request to vacate made in response to a petition to confirm "
+        "has the same 100-day limit (CCP 1288.2). Both limits apply to you as well.",
         "Interest accrues on unpaid amounts at the legal rate",
         "Post-award bad faith is a separate cause of action — the carrier cannot ignore the award without consequences",
         "Keep all appraisal documents indefinitely — they may be needed for tax purposes or future disputes",
@@ -650,18 +700,18 @@ def build_appraisal_handbook():
     )
     pdf.section_title("Q: How much does appraisal cost?")
     pdf.body_text(
-        "A: You pay for your own appraiser (typically $2,000 to $10,000 depending on the complexity of the loss) "
-        "and you split the umpire's fee equally with the carrier. Umpire fees vary widely but typically range from "
-        "$2,000 to $10,000. So your total out-of-pocket cost for appraisal is usually $3,000 to $15,000. Given "
-        "that appraisal awards typically increase the policyholder's recovery by $20,000 to $100,000 or more, the "
-        "return on investment is substantial."
+        "A: You pay for your own appraiser (typically $2,000 to $10,000 depending on the complexity of the "
+        "loss) and you split the umpire's fee equally with the carrier. Umpire fees vary widely but typically "
+        "range from $2,000 to $10,000. So your total out-of-pocket cost for appraisal is usually $3,000 to "
+        "$15,000. Compare that cost with the amount in dispute before you decide."
     )
     pdf.section_title("Q: Can the carrier demand appraisal to avoid paying my claim?")
     pdf.body_text(
-        "A: The carrier can demand appraisal, but it cannot use appraisal as a delay tactic. Under Lee v. California "
-        "Capital, the carrier must continue to act in good faith during appraisal, including paying undisputed "
-        "amounts promptly. If the carrier's demand for appraisal appears to be a stalling strategy, you may be "
-        "able to argue Sharma waiver."
+        "A: The insurance company can demand appraisal, but it must keep acting in good faith while appraisal "
+        "is underway, and it must still pay the amounts it has accepted (10 CCR 2695.7(h)). If the loss came "
+        "from a government-declared disaster, neither side can be compelled to take part, so you can decline. "
+        "If the insurance company demands appraisal only after a lawsuit has been underway, an attorney can "
+        "tell you whether it may have waived the right."
     )
     pdf.section_title("Q: Do I need a lawyer for appraisal?")
     pdf.body_text(
@@ -695,17 +745,18 @@ def build_appraisal_handbook():
 
     pdf.chapter_title("The Role of the Public Adjuster in Appraisal")
     pdf.body_text(
-        "A California Licensed Public Adjuster is uniquely qualified to serve as your appraiser in the appraisal "
-        "process. Public adjusters work exclusively for policyholders — never for insurance companies. They "
-        "understand both the insurance side and the construction side of property claims, which makes them "
-        "exceptionally effective appraisers."
+        "A California Licensed Public Adjuster can be a strong choice for appraiser. Public adjusters work "
+        "for policyholders, never for insurance companies, and they understand both the insurance side and "
+        "the construction side of property claims. The appraiser still has to be disinterested. If your own "
+        "Public Adjuster is being paid a percentage of your claim, expect the insurance company to object to "
+        "that person serving as your appraiser. You might consider a different Public Adjuster who has no "
+        "other stake in your claim and is paid a flat fee or by the hour."
     )
     pdf.body_text(
-        "When you hire a public adjuster as your appraiser, you get someone who can prepare a detailed Xactimate "
-        "estimate, understand the carrier's estimate methodology and challenge it effectively, present your case "
-        "to the umpire with professional credibility, and navigate the procedural requirements of the appraisal "
-        "process. This combination of insurance knowledge and construction expertise is exactly what the "
-        "appraisal process demands."
+        "A public adjuster serving as your appraiser can prepare a detailed Xactimate estimate, identify what "
+        "is missing or underpriced in the insurance company's estimate, explain the scope and pricing to the "
+        "umpire, and follow the procedural requirements of the appraisal process. This combination of "
+        "insurance knowledge and construction expertise is exactly what the appraisal process demands."
     )
     pdf.section_title("Public Adjuster vs. Contractor as Appraiser")
     pdf.body_text(
@@ -795,10 +846,10 @@ def build_appraisal_handbook():
         "difference between a home that could and could not be rebuilt."
     )
     pdf.callout_box(
-        "In my experience, policyholders who are represented by a competent public adjuster win at appraisal "
-        "in the overwhelming majority of cases, and the average increase over the carrier's estimate is 50-200%. "
-        "Appraisal works because the process forces an objective look at the real numbers.",
-        title="Appraisal Works"
+        "In my experience, appraisal awards are often higher than the insurance company's estimate when the "
+        "policyholder's side is well prepared and well documented. Every loss is different, and past results "
+        "do not guarantee a future result.",
+        title="What I Have Seen"
     )
 
     pdf.closing_page()
@@ -895,9 +946,11 @@ def build_xactimate_guide():
         "life of the damaged items. A 10-year-old roof does not depreciate the same way as a 10-year-old carpet."
     )
     pdf.callout_box(
-        "Always compare the depreciation applied to each line item against the actual age and condition of the "
-        "item. Over-depreciation is one of the most common ways carriers underpay claims. In California, labor "
-        "cannot be depreciated — only materials. This is per the FAIR Claims Settlement Practices Regulations.",
+        "Always compare the depreciation applied to each line item against the actual age and condition of "
+        "the item. Over-depreciation is one of the most common ways insurance companies underpay claims. In "
+        "California, the labor needed to repair, rebuild, or replace covered property is not subject to "
+        "depreciation. The exception is the labor already included in the cost of manufactured materials or "
+        "goods (10 CCR 2695.9(f)(1)).",
         title="Depreciation Alert"
     )
 
@@ -1011,7 +1064,9 @@ def build_xactimate_guide():
         "Carriers exclude it to save money, not because you are not entitled to it",
         "The more trades involved, the stronger your argument for O&P",
         "Some policies explicitly state O&P is included — check your policy language",
-        "In California, DOI guidance supports O&P when a GC is reasonably required",
+        "In California, the insurance company's estimate must be enough to restore the property and allow "
+        "repairs that meet accepted trade standards (10 CCR 2695.9(d)), which supports O&P when a general "
+        "contractor is reasonably needed",
         "Get a written statement from a general contractor confirming they charge O&P on the type of work at issue",
     ])
 
@@ -1154,16 +1209,16 @@ def build_xactimate_guide():
         "Plumbing venting and supply line upgrades when fixtures are replaced",
     ])
     pdf.callout_box(
-        "Your policy likely includes 'ordinance or law' coverage (Coverage E or an endorsement) that specifically "
-        "pays for code upgrade costs. Check your declarations page. If you have this coverage and the carrier "
-        "did not include code upgrades in their estimate, you are being underpaid.",
+        "Your policy may include 'ordinance or law' coverage, often listed under Additional Coverages or "
+        "added by endorsement, that specifically pays for code upgrade costs. Check your declarations page "
+        "and endorsements. If you have this coverage and the repairs trigger code upgrades that were left out "
+        "of the estimate, ask in writing for them to be added.",
         title="Check Your Policy"
     )
     pdf.body_text(
-        "Many policyholders do not even realize that code upgrades are a covered expense. Carriers certainly "
-        "are not going to volunteer the information. When you review your estimate, ask yourself: would any of "
-        "the repairs trigger a code upgrade? If the answer is yes — and it almost always is in homes more than "
-        "10 years old — then the carrier should be paying for it."
+        "Many policyholders do not even realize that code upgrades can be a covered expense, and the "
+        "insurance company may not point it out. When you review your estimate, ask yourself: would any of "
+        "the repairs trigger a code upgrade? In homes more than 10 years old, the answer is often yes."
     )
 
     # Chapter 10
@@ -1239,17 +1294,18 @@ def build_xactimate_guide():
         "routinely apply 50-60% depreciation to the same roof, pocketing the difference."
     )
     pdf.body_text(
-        "Here is a critical point that most people do not know: in California, labor cannot be depreciated. Only "
-        "materials can be depreciated. This comes from the Fair Claims Settlement Practices Regulations and has been "
-        "reinforced by case law. When a roofing job costs $30,000, roughly 40-50% of that cost is labor. If the "
-        "carrier depreciates the entire $30,000, they are illegally depreciating labor. The depreciation should "
-        "only apply to the material portion of the cost."
+        "Here is a critical point that most people do not know: under California's Fair Claims Settlement "
+        "Practices Regulations, the labor needed to repair, rebuild, or replace covered property is not "
+        "subject to depreciation (10 CCR 2695.9(f)(1)). The only exception is labor that is part of the cost "
+        "of manufactured materials or goods, such as the factory labor in a bundle of shingles. When a "
+        "roofing job costs $30,000, a large part of that cost is the crew's labor. If the insurance company "
+        "depreciates the entire $30,000, it is depreciating labor that the regulation protects."
     )
     pdf.callout_box(
-        "California law prohibits the depreciation of labor costs. If the carrier's estimate shows depreciation "
-        "applied to the full line item amount (labor plus materials), they are over-depreciating your claim. "
-        "Challenge it — the carrier must separate labor and materials for depreciation purposes.",
-        title="Labor Cannot Be Depreciated"
+        "If the estimate shows depreciation applied to the full line item amount, installation labor "
+        "included, the claim is being over-depreciated. Ask the insurance company to separate installation "
+        "labor from materials and to take the depreciation off the labor. Cite 10 CCR 2695.9(f)(1).",
+        title="Repair Labor Is Not Depreciated"
     )
     pdf.section_title("Challenging Depreciation Rates")
     pdf.bullet_list([
@@ -1257,44 +1313,50 @@ def build_xactimate_guide():
         "Compare the depreciation rate to the item's actual condition, not just its age",
         "A well-maintained 15-year-old roof may warrant less depreciation than a neglected 10-year-old roof",
         "Challenge blanket depreciation rates — each item should be depreciated individually",
-        "Verify that labor is NOT being depreciated in any line item",
+        "Verify that repair and installation labor is NOT being depreciated in any line item",
         "Check whether the carrier is using the correct useful life for each material",
         "Provide photos showing the pre-loss condition of items if available",
     ])
 
     pdf.chapter_title("Matching Requirements: You Deserve a Uniform Result")
     pdf.body_text(
-        "One of the most overlooked rights policyholders have is the right to a uniform and consistent appearance "
-        "after repairs. This is called the 'matching requirement,' and it can dramatically increase the scope and "
-        "cost of repairs. The principle is simple: when you repair or replace a damaged component, the result must "
-        "match the surrounding undamaged components in appearance, quality, and function."
+        "One of the most overlooked rights policyholders have is the right to a reasonably uniform appearance "
+        "after repairs. When a replacement cost policy covers the loss and the replaced items do not match in "
+        "quality, color, or size, the insurance company \"shall replace all items in the damaged area so as to "
+        "conform to a reasonably uniform appearance\" (10 CCR 2695.9(a)(2)). This is often called the "
+        "'matching requirement,' and it can greatly increase the scope and cost of repairs."
     )
     pdf.body_text(
-        "For example, if a hailstorm damages half of your roof shingles and those shingles are discontinued, you "
-        "cannot be left with a roof that is half new shingles and half old mismatched shingles. The carrier must "
-        "pay to replace the entire roof so that it matches. The same principle applies to siding, flooring, paint, "
-        "countertops, and virtually every visible component of your home."
+        "For example, if a windstorm damages part of your roof and those shingles are discontinued, new "
+        "shingles may not match the old ones. The regulation supports replacing all of the shingles in the "
+        "damaged area so the result is reasonably uniform. The same principle applies to siding, flooring, "
+        "paint, countertops, and other visible parts of your home."
     )
     pdf.body_text(
-        "Carriers hate matching claims because they multiply the cost of repairs. A carrier would love to replace "
-        "only the 10 damaged tiles in your kitchen floor, even if the replacement tiles are a slightly different "
-        "color and the pattern does not match. That is not acceptable. You are entitled to a uniform appearance, "
-        "and if that means replacing the entire floor to achieve it, the carrier must pay for the entire floor."
+        "The dispute is usually about what counts as \"the damaged area.\" The insurance company may say it is "
+        "only the 10 broken tiles in your kitchen floor. If the replacement tiles are a different color or "
+        "size, you can point out that the floor is one continuous surface, and that patching it does not give "
+        "you a reasonably uniform appearance. Photographs of the full surface and a written statement from "
+        "the supplier that the material is discontinued both help."
     )
     pdf.callout_box(
-        "The matching requirement is not about cosmetic preference — it is about restoring your property to "
-        "pre-loss condition. If the repair is visible and does not match, it has not been restored to pre-loss "
-        "condition, and the carrier has not fulfilled its obligation under the policy.",
-        title="Matching Is a Right"
+        "Matching is not about cosmetic preference. The regulation asks two questions: do the replaced items "
+        "match in quality, color, and size, and does the damaged area have a reasonably uniform appearance? "
+        "If the answer is no, cite 10 CCR 2695.9(a)(2) and ask for the additional replacement in writing.",
+        title="Cite the Regulation"
     )
     pdf.section_title("Common Matching Disputes")
     pdf.bullet_list([
-        "Roofing — discontinued shingles that cannot be matched require full roof replacement",
-        "Siding — faded or discontinued siding panels require replacement of the entire elevation or home",
-        "Flooring — hardwood, tile, or carpet that cannot be matched requires full room or area replacement",
-        "Paint — you cannot paint one wall a slightly different shade; the entire room must match",
-        "Countertops — if the countertop material is discontinued, the entire surface must be replaced",
-        "Cabinetry — replacing one cabinet with a non-matching style is not acceptable",
+        "Roofing — discontinued shingles that cannot be matched may require replacing the full slope or the "
+        "full roof",
+        "Siding — faded or discontinued siding panels may require replacing the entire elevation or more",
+        "Flooring — hardwood, tile, or carpet that cannot be matched may require replacing the full room or "
+        "continuous area",
+        "Paint — painting one wall a slightly different shade does not give the room a reasonably uniform "
+        "appearance",
+        "Countertops — if the material is discontinued, the full run of countertop may need to be replaced",
+        "Cabinetry — one replacement cabinet in a different style or finish does not match the rest of the "
+        "set",
     ])
 
     pdf.chapter_title("Program Pricing Exposed: What Carriers Do Not Want You to Know")
@@ -1403,7 +1465,7 @@ def build_xactimate_guide():
     pdf.section_title("Depreciation Review")
     pdf.bullet_list([
         "Is the depreciation rate reasonable for each item's age and condition?",
-        "Is labor being depreciated? (It should NOT be — California law prohibits this)",
+        "Is repair or installation labor being depreciated? (It should NOT be — 10 CCR 2695.9(f)(1))",
         "Are the useful life assumptions reasonable?",
         "Is there a depreciation schedule that breaks down each item individually?",
     ])
@@ -1430,10 +1492,13 @@ def build_xactimate_guide():
     )
     pdf.section_title("Q: The carrier says they will only pay Xactimate pricing. My contractor charges more. What do I do?")
     pdf.body_text(
-        "A: You are entitled to the actual cost of repair, not an arbitrary software-generated price. If your "
-        "licensed contractor charges more than Xactimate pricing, submit the contractor's bid and demand the "
-        "difference. The California Fair Claims Settlement Practices Regulations require the carrier to pay "
-        "the actual cost of repair — not the cost according to their preferred estimating software."
+        "A: Submit your contractor's written estimate. When you show in writing that necessary repairs will "
+        "cost more than the insurance company's estimate, 10 CCR 2695.9(d) gives the insurance company three "
+        "choices: pay the difference; if you request it, name a contractor who will do the repairs for the "
+        "amount of its estimate, and see that the property is properly restored; or reasonably adjust your "
+        "contractor's estimate and give you a copy. The insurance company must also take reasonable steps to "
+        "verify that its prices are accurate for your local market. A price list by itself does not answer "
+        "your contractor's estimate."
     )
     pdf.section_title("Q: How do I know if the carrier used program pricing on my estimate?")
     pdf.body_text(
@@ -1607,16 +1672,18 @@ def build_wildfire_guide():
         "Submit ALE claims monthly — do not wait until the end to submit a year of expenses",
     ])
     pdf.body_text(
-        "Carriers will sometimes try to limit your ALE to a specific dollar amount or time period that is "
-        "unrealistically short. In California, ALE continues for as long as it is reasonably necessary to "
-        "repair or rebuild your home. If rebuilding takes two years, your ALE coverage should extend for two "
-        "years (subject to your policy limits). Do not let the carrier pressure you into accepting a lump-sum "
-        "ALE settlement unless the amount is genuinely fair."
+        "Insurance companies will sometimes try to limit your ALE to a time period that is unrealistically "
+        "short. ALE is meant to last for the time reasonably needed to repair or replace your home, subject "
+        "to the dollar and time limits in your policy. After a state of emergency, California sets minimum "
+        "time periods, described below. Do not let the insurance company pressure you into accepting a "
+        "lump-sum ALE settlement unless the amount is genuinely fair."
     )
     pdf.callout_box(
-        "Under California law (CCP 2051.5), after a declared disaster, ALE coverage must extend for at least "
-        "24 months from the date of the loss for total losses, and possibly longer if delays are beyond your "
-        "control. Many carriers will try to cut you off at 12 months — know your rights.",
+        "For a covered loss relating to a state of emergency, ALE coverage must be available for at least 24 "
+        "months from the date of the loss, up to your policy limits. This is not limited to total losses. The "
+        "insurance company must give up to 12 more months if rebuilding is delayed by things you cannot "
+        "control, and further six-month extensions for good cause (Insurance Code Section 2060). If you are "
+        "told your ALE ends at 12 months, ask for the reason in writing.",
         title="California ALE Protections"
     )
 
@@ -1677,17 +1744,20 @@ def build_wildfire_guide():
         "Get bids early — contractor availability decreases rapidly after a major fire",
         "Verify licenses and insurance — disaster areas attract unlicensed and uninsured contractors",
         "Get everything in writing — scope of work, timeline, payment schedule, and change order process",
-        "Do not sign contracts that require large upfront payments — 10% is reasonable; 50% is not",
+        "Know the deposit limit — on a home improvement contract, which includes rebuilding a home after a "
+        "declared disaster, the down payment cannot exceed $1,000 or 10% of the contract price, whichever is "
+        "less (Business and Professions Code Section 7159.5)",
         "Document demand-surge pricing with actual bids for your carrier",
         "Consider contractors from outside the immediate disaster area who are willing to travel for work",
         "Check the Contractors State License Board (CSLB) for complaints and disciplinary actions",
     ])
     pdf.callout_box(
-        "California Business and Professions Code Section 7099.2 prohibits contractors from charging unconscionable "
-        "prices after a declared emergency, but 'unconscionable' is not the same as 'pre-disaster.' Legitimate "
-        "demand-surge pricing is not price gouging — it reflects real market conditions. Your carrier must pay "
-        "the real cost, not the pre-disaster cost.",
-        title="Demand Surge Is Real"
+        "Penal Code Section 396 limits price increases after a declared emergency. For contractors' repair "
+        "and reconstruction work, prices generally cannot rise more than 10% above the pre-emergency price "
+        "for 180 days, unless the contractor can show the increase comes directly from higher labor or "
+        "material costs. The limits can be extended. Documented cost increases are allowed, so ask for that "
+        "support in writing and give it to your insurance company along with the bid.",
+        title="Higher Costs vs. Price Gouging"
     )
 
     # Chapter 7
@@ -1699,21 +1769,35 @@ def build_wildfire_guide():
     )
     pdf.section_title("Key Regulatory Protections")
     pdf.numbered_list([
-        "Non-Renewal Moratorium: After a declared disaster, carriers cannot non-renew policies in the affected "
-        "area for one year (Insurance Code Section 675.1). The CDI can extend this to two years.",
-        "Extended Deadlines: Carriers must grant reasonable extensions for submitting proofs of loss and "
-        "documentation after a declared disaster.",
-        "ALE Extension: ALE coverage must extend for at least 24 months for total losses after a declared "
-        "disaster, and may be extended further if delays are beyond the policyholder's control.",
-        "Contents Replacement: Under SB 495, after a declared disaster, carriers must allow policyholders "
-        "to collect the full replacement cost on contents claims without requiring proof of actual replacement.",
+        "Cancellation and Non-Renewal: For one year after a state of emergency is declared, insurance "
+        "companies cannot cancel or non-renew residential policies in ZIP codes within or next to the fire "
+        "perimeter just because the home is in a wildfire area. If your home was a total loss, the insurance "
+        "company must offer to renew for at least the next two annual renewal periods, with some exceptions "
+        "(Insurance Code Section 675.1).",
+        "Proof of Loss: In a state of emergency, the insurance company cannot require a proof of loss sooner "
+        "than 100 days after the loss, and must allow three-month extensions for good cause (Insurance Code "
+        "Section 2051.5).",
+        "ALE: Coverage must be available for at least 24 months from the date of the loss. The insurance "
+        "company must add up to 12 months if rebuilding is delayed by things outside your control, and must "
+        "give further six-month extensions for good cause, all subject to your policy limits (Insurance Code "
+        "Section 2060). After a total loss, you can ask for an advance of at least four months of living "
+        "expenses (Insurance Code Section 2061).",
+        "Contents: After a covered total loss of a furnished primary home in a state of emergency, the "
+        "insurance company must offer at least 60% of your contents limit, up to $350,000, without an "
+        "itemized claim (Insurance Code Section 10103.7, as amended by SB 495). You can claim the rest with "
+        "an inventory.",
         "Contractor Choice: You have the right to use any licensed contractor — the carrier cannot require "
         "you to use their preferred vendor program.",
-        "Advance Payments: Carriers should issue advance payments on undisputed portions of the claim within "
-        "30 days of the proof of loss.",
+        "Payment of Accepted Amounts: Once the insurance company accepts all or part of a claim, it must pay "
+        "the accepted amount within 30 calendar days (10 CCR 2695.7(h)).",
         "Prohibited Lowball Practices: Carriers cannot use the disaster as a pretext for offering unreasonably "
         "low settlements — the Fair Claims Settlement Practices Regulations (10 CCR 2695) still apply.",
     ])
+    pdf.body_text(
+        "You also have more time to collect full replacement cost. After a state of emergency, the deadline "
+        "to repair, rebuild, or replace cannot be less than 36 months from the first actual cash value "
+        "payment, with six-month extensions for good cause (Insurance Code Section 2051.5)."
+    )
     pdf.callout_box(
         "The California Department of Insurance (CDI) becomes much more active after declared disasters. File "
         "a complaint with CDI if your carrier is violating any of these protections. Complaints can be filed "
@@ -1755,26 +1839,43 @@ def build_wildfire_guide():
     # Chapter 9
     pdf.chapter_title("The Smoke Damage Recovery Act")
     pdf.body_text(
-        "In response to the increasing frequency and severity of California wildfires, the legislature has enacted "
-        "several bills addressing smoke damage claims. These legislative actions recognize that smoke damage — even "
-        "without direct fire contact — can cause significant harm to homes and their occupants."
+        "Governor Newsom signed the Smoke Damage Recovery Act (Assembly Bill 1795) on September 15, 2026, "
+        "along with a companion bill, Assembly Bill 1642, on testing and cleanup standards. The Act takes "
+        "effect January 1, 2027. Its claim-handling rules, in Insurance Code Section 2060.2, apply to "
+        "residential claims that occur on or after that date, so they do not reach back to earlier fires."
     )
     pdf.body_text(
-        "The key provisions affecting policyholders include expanded definitions of covered smoke damage, "
-        "requirements for carriers to provide smoke testing when requested by the policyholder, and prohibitions "
-        "on carriers denying smoke damage claims based solely on the absence of direct flame contact with the "
-        "property. These provisions recognize the reality that homes miles from the fire line can sustain "
-        "significant smoke contamination."
+        "The Act covers homes that are still standing in the \"wildfire impact zone,\" which means a ZIP code "
+        "that is within or partly within the fire perimeter. If smoke, soot, ash, or char is present in one "
+        "of those homes after a wildfire, the law presumes the wildfire caused the smoke damage. The "
+        "insurance company can try to prove otherwise. Homes outside those ZIP codes can still have covered "
+        "smoke damage under the policy, but they do not get the benefit of this presumption."
     )
-    pdf.section_title("Policyholder Rights Under Smoke Damage Legislation")
+    pdf.section_title("What the Act Requires for Covered Claims in the Impact Zone")
     pdf.bullet_list([
-        "You have the right to request environmental testing for smoke contamination at the carrier's expense",
-        "Carriers cannot deny smoke damage claims solely because the fire did not directly reach your property",
-        "Smoke damage coverage includes both structural damage and health hazard contamination",
-        "You may be entitled to ALE if smoke contamination renders your home uninhabitable during remediation",
-        "Contents damaged by smoke — including soft goods, fabrics, and electronics — are covered losses",
-        "The carrier must pay for remediation to a safe standard, not merely a cosmetically acceptable standard",
+        "The insurance company pays for the sampling and testing necessary to restore the home and clear it "
+        "for people to live in, subject to the policy terms",
+        "If the insurance company chooses to inspect, it must do so within 30 calendar days of notice of the "
+        "claim, or within 30 days after access is allowed if the government had closed the area",
+        "Undisputed actual cash value for damaged personal property is due within 30 calendar days of the "
+        "inspection, unless you agreed to have the insurance company do the restoration",
+        "ALE cannot be ended until the home has been restored to its pre-loss condition and cleared for "
+        "people to live in, up to the policy limit",
+        "Restoration covers the structure, building systems, contents, and indoor environment, but not "
+        "exterior items such as plants and soil",
+        "Testing and cleanup must follow state standards. Those standards are still being written by state "
+        "agencies, so ask which one the insurance company is using",
     ])
+    pdf.section_title(
+        "Smoke Claims From Earlier Fires"
+    )
+    pdf.body_text(
+        "For fires before 2027, your rights come from your policy and the existing claims rules. The "
+        "Department of Insurance said in Bulletin 2025-7 that smoke damage can be covered under a policy that "
+        "insures against direct physical loss or damage, and that each claim depends on the policy language "
+        "and the facts. The insurance company must also conduct a thorough, fair, and objective investigation "
+        "(10 CCR 2695.7(d)). If you believe testing is needed, ask for it in writing and explain why."
+    )
     pdf.body_text(
         "If your home sustained smoke damage from a wildfire, document everything from day one. Photograph the "
         "smoke residue. Save samples of soot and ash. Keep windows and doors closed until testing is performed. "
@@ -1797,17 +1898,18 @@ def build_wildfire_guide():
         "cost to rebuild exceeds your stated policy limits."
     )
     pdf.body_text(
-        "Here is why this matters: after a major wildfire, construction costs in the affected area spike dramatically. "
-        "Demand for contractors, laborers, and materials surges while supply is constrained. A home that would have "
-        "cost $400,000 to build before the fire may cost $550,000 or more to rebuild in the post-disaster market. "
-        "If your Coverage A limit is $400,000, your ERC provision may give you an additional $100,000 to $200,000 "
-        "to cover the gap."
+        "Here is why this matters: after a major wildfire, construction costs in the affected area rise "
+        "sharply. Demand for contractors, laborers, and materials goes up while supply is limited. A home "
+        "that would have cost $400,000 to build before the fire may cost $550,000 or more to rebuild "
+        "afterward. If your Coverage A limit is $400,000, ERC of 25% to 50% would add $100,000 to $200,000."
     )
     pdf.body_text(
-        "There are conditions you must meet to trigger ERC. Most policies require that you actually rebuild on the "
-        "same site or within the same county. Some policies require that you rebuild a home of the same size and "
-        "quality. You must also incur the additional cost — the carrier will not just hand you a check for the "
-        "ERC amount. You need to demonstrate that the actual rebuilding cost exceeds your Coverage A limit."
+        "ERC has conditions, so read the endorsement. The insurance company will usually want to see that the "
+        "actual cost is more than your Coverage A limit before it pays. One condition is restricted by law: "
+        "after a total loss, a policy that includes ERC, replacement cost, or code upgrade coverage cannot "
+        "deny or limit it because you decide to rebuild at a new location or buy an existing home somewhere "
+        "else. The payment is capped at what it would have cost to rebuild at the original location "
+        "(Insurance Code Section 2051.5(c))."
     )
     pdf.callout_box(
         "Check your declarations page for Extended Replacement Cost coverage. Know the percentage (25%, 50%, etc.) "
@@ -1817,17 +1919,20 @@ def build_wildfire_guide():
     )
     pdf.section_title("The Code Upgrade Wildcard")
     pdf.body_text(
-        "In addition to ERC, your Ordinance or Law coverage (sometimes called Coverage E or an endorsement) pays "
-        "for the cost of bringing your rebuilt home into compliance with current building codes. After a total loss, "
-        "code upgrade costs can be enormous. Homes built 20 or 30 years ago were built to codes that are now "
-        "significantly outdated. Modern codes require upgraded electrical panels, enhanced fire resistance, seismic "
-        "retrofitting, energy efficiency measures, and much more."
+        "In addition to ERC, your Ordinance or Law coverage (often listed under Additional Coverages or added "
+        "by endorsement) pays for the cost of bringing your rebuilt home into compliance with current "
+        "building codes. After a total loss, code upgrade costs can be enormous. Homes built 20 or 30 years "
+        "ago were built to codes that are now significantly outdated. Modern codes require upgraded "
+        "electrical panels, enhanced fire resistance, seismic retrofitting, energy efficiency measures, and "
+        "much more."
     )
     pdf.body_text(
-        "Ordinance or Law coverage typically has three components: Coverage A pays for the increased cost of "
-        "construction to comply with current codes. Coverage B pays for the cost to demolish the undamaged portion "
-        "of the building (if applicable). Coverage C pays for the loss in value of the undamaged portion that must "
-        "be demolished. In a total wildfire loss, all three components may apply."
+        "Ordinance or Law coverage is often described in three parts. Coverage A pays for the loss in value "
+        "of the undamaged part of the building when the law requires it to be torn down. Coverage B pays the "
+        "cost to demolish that undamaged part. Coverage C pays the increased cost of construction to meet "
+        "current codes. These letters are not the same as Coverage A, B, and C on your homeowner's "
+        "declarations page. In a total wildfire loss, the increased cost of construction is usually the "
+        "largest part."
     )
 
     pdf.chapter_title("Debris Removal: The Hidden Six-Figure Cost")
@@ -2060,16 +2165,18 @@ def build_bad_faith_kit():
     )
     pdf.section_title("The Legal Standard")
     pdf.body_text(
-        "The seminal California bad faith case is Gruenberg v. Aetna Insurance Co. (1973), which established "
-        "that the insurer's duty of good faith and fair dealing is a non-waivable obligation implied by law "
-        "in every insurance contract. Subsequent cases — including Egan v. Mutual of Omaha (1979), which "
-        "introduced the availability of punitive damages for bad faith — have built on this foundation to "
-        "create one of the most policyholder-protective bad faith frameworks in the nation."
+        "The California Supreme Court recognized early on that every insurance policy carries a duty of good "
+        "faith and fair dealing. In Gruenberg v. Aetna Insurance Co. (1973) 9 Cal.3d 566, it applied that "
+        "duty to an insurance company's handling of its own policyholder's claim and allowed the policyholder "
+        "to sue for damages when the company unreasonably refuses to pay. In Egan v. Mutual of Omaha (1979) "
+        "24 Cal.3d 809, it held that an insurance company cannot reasonably and in good faith deny a claim "
+        "without thoroughly investigating the grounds for the denial."
     )
     pdf.callout_box(
-        "In California, bad faith can result in damages far beyond the policy limits. The policyholder can "
-        "recover emotional distress damages, punitive damages, and attorney's fees in addition to the unpaid "
-        "policy benefits. This is why carriers take bad faith exposure seriously — when they are caught.",
+        "In California, bad faith can result in damages beyond the policy limits. Depending on the facts, the "
+        "policyholder may recover emotional distress damages, punitive damages, and the attorney's fees spent "
+        "to obtain the policy benefits, in addition to the unpaid benefits themselves. This is why insurance "
+        "companies take bad faith exposure seriously.",
         title="Damages Beyond Policy Limits"
     )
 
@@ -2123,11 +2230,13 @@ def build_bad_faith_kit():
     pdf.section_title("Key Regulatory Deadlines")
     pdf.numbered_list([
         "Acknowledgment: The carrier must acknowledge receipt of your claim within 15 calendar days (10 CCR 2695.5(e))",
-        "Initial Response: Within 15 days of acknowledgment, the carrier must begin investigating or provide a "
-        "reasonable explanation for any delay (10 CCR 2695.5(e))",
+        "Start of Investigation: Within the same 15 calendar days after receiving notice of the claim, the "
+        "insurance company must also begin any necessary investigation and give you the forms, instructions, "
+        "and reasonable assistance you need, including what you must provide for proof of claim (10 CCR "
+        "2695.5(e))",
         "Status Updates: If the investigation is not complete, the carrier must provide written status updates "
         "every 30 days until the claim is resolved (10 CCR 2695.7(c)(1))",
-        "Accept or Deny: The carrier must accept or deny the claim within 40 days of receiving proof of loss, "
+        "Accept or Deny: The carrier must accept or deny the claim within 40 days of receiving proof of claim, "
         "unless additional time is needed and the reasons for the delay are documented in writing (10 CCR 2695.7(b))",
         "Payment: Once the claim is accepted, payment must be made within 30 days (10 CCR 2695.7(h))",
         "Denial in Writing: Any denial must be in writing, must state the specific reasons for the denial, and "
@@ -2214,7 +2323,7 @@ def build_bad_faith_kit():
     )
     pdf.callout_box(
         "The best documentation is created in real time. An email sent on the day the carrier missed a deadline "
-        "saying 'Today marks 45 days since I submitted my proof of loss and I have received no response' is far "
+        "saying 'Today marks 45 days since I submitted my proof of claim and I have received no response' is far "
         "more powerful than a declaration written two years later saying 'I believe it was around 45 days.'",
         title="Real Time Is Everything"
     )
@@ -2231,8 +2340,9 @@ def build_bad_faith_kit():
     pdf.bullet_list([
         "Insurance Code Section 790.03 — the Unfair Insurance Practices Act, which lists prohibited "
         "practices including misrepresentation, unreasonable delay, and failure to investigate",
-        "Insurance Code Section 790.06 — authorizes the Insurance Commissioner to take enforcement action "
-        "against carriers that violate Section 790.03",
+        "Insurance Code Sections 790.035 and 790.05 — allow the Insurance Commissioner to seek civil "
+        "penalties from insurance companies for violations of Section 790.03, currently up to $5,000 per act, "
+        "or up to $10,000 per act if the act was willful",
         "Civil Code Section 3294 — authorizes punitive damages where the defendant's conduct is oppressive, "
         "fraudulent, or malicious (applicable to bad faith cases)",
         "Insurance Code Section 2071 — the Standard Fire Policy, which establishes the baseline terms for "
@@ -2240,7 +2350,7 @@ def build_bad_faith_kit():
     ])
     pdf.section_title("Key Regulations")
     pdf.bullet_list([
-        "10 CCR 2695.1 through 2695.17 — the Fair Claims Settlement Practices Regulations, establishing "
+        "10 CCR 2695.1 through 2695.14 — the Fair Claims Settlement Practices Regulations, establishing "
         "specific standards and deadlines for claims handling",
         "10 CCR 2695.7 — the most cited regulation, covering investigation, acceptance/denial, and payment "
         "timelines",
@@ -2248,19 +2358,22 @@ def build_bad_faith_kit():
     ])
     pdf.section_title("Key Cases")
     pdf.body_text(
-        "Gruenberg v. Aetna (1973) — established the implied covenant of good faith in insurance. "
-        "Egan v. Mutual of Omaha (1979) — allowed punitive damages for bad faith. "
-        "Brandt v. Superior Court (1985) — allowed recovery of attorney's fees incurred to obtain policy "
-        "benefits wrongfully withheld. Wilson v. 21st Century (2007) — held that a single violation of the "
-        "Fair Claims Settlement Practices Regulations can constitute bad faith per se. Chateau Chamberay v. "
-        "Associated International (2001) — held that the genuine dispute doctrine does not protect a carrier "
-        "that fails to properly investigate before denying a claim."
+        "Gruenberg v. Aetna (1973) — a policyholder can sue for damages when an insurance company "
+        "unreasonably refuses to pay a claim. Egan v. Mutual of Omaha (1979) — an insurance company must "
+        "thoroughly investigate before it denies a claim. Brandt v. Superior Court (1985) — allowed recovery "
+        "of attorney's fees incurred to obtain policy benefits wrongfully withheld. Moradi-Shalal v. "
+        "Fireman's Fund (1988) — there is no private right to sue under Insurance Code Section 790.03 itself. "
+        "Chateau Chamberay v. Associated International (2001) — ruled for the insurance company because there "
+        "was a genuine dispute over the amount owed, but listed situations where a biased investigation "
+        "should go to a jury. Wilson v. 21st Century (2007) — a genuine dispute does not excuse an insurance "
+        "company from thoroughly and fairly investigating, processing, and evaluating the claim."
     )
     pdf.callout_box(
-        "The Wilson case is particularly important: a single violation of the regulations can be sufficient "
-        "to establish bad faith. You do not need to prove a pattern of violations — although a pattern makes "
-        "the case much stronger and supports punitive damages.",
-        title="One Violation Can Be Enough"
+        "Breaking a claims regulation is not automatically bad faith, and you cannot sue under Section 790.03 "
+        "or the regulations directly. Depending on the facts, a violation may still be used as evidence that "
+        "the insurance company acted unreasonably, and you can report it to the Department of Insurance. That "
+        "is why it helps to record each violation with its date and the regulation number.",
+        title="What a Violation Proves"
     )
 
     # Chapter 7
@@ -2297,9 +2410,9 @@ def build_bad_faith_kit():
         "Date of Loss: [Date of Loss]\n"
         "NOTICE OF FAILURE TO ACCEPT OR DENY CLAIM\n\n"
         "Dear [Adjuster Name]:\n\n"
-        "On [date], I submitted a complete proof of loss for the above-referenced claim. As of today, [number] "
+        "On [date], I submitted proof of claim for the above-referenced loss. As of today, [number] "
         "days have elapsed and your company has neither accepted nor denied my claim. Under 10 CCR 2695.7(b), "
-        "your company was required to accept or deny the claim within 40 days of receipt of the proof of loss, "
+        "your company was required to accept or deny the claim within 40 days of receipt of the proof of claim, "
         "or to provide written notice of the need for additional time with a specific explanation.\n\n"
         "No such notice has been received. Your company's failure to comply with this regulatory requirement "
         "constitutes a violation of the Fair Claims Settlement Practices Regulations and may constitute bad "
@@ -2441,7 +2554,7 @@ def build_bad_faith_kit():
     ])
     pdf.body_text(
         "When you file your complaint, be specific about which regulations the carrier violated and when. "
-        "Do not just say 'they are taking too long.' Instead, say: 'On [date], I submitted my proof of loss. "
+        "Do not just say 'they are taking too long.' Instead, say: 'On [date], I submitted my proof of claim. "
         "As of [date], 55 days have elapsed and the carrier has neither accepted nor denied the claim in violation "
         "of 10 CCR 2695.7(b), which requires acceptance or denial within 40 days.' Specificity gets results."
     )
@@ -2454,10 +2567,12 @@ def build_bad_faith_kit():
 
     pdf.chapter_title("Punitive Damages: When the Carrier Crossed the Line")
     pdf.body_text(
-        "In California, bad faith claims can include punitive damages when the carrier's conduct rises to the "
-        "level of fraud, oppression, or malice. Punitive damages are designed not to compensate you for your loss "
-        "but to punish the carrier and deter similar conduct in the future. There is no cap on punitive damages "
-        "in California, and jury awards can be substantial — sometimes many multiples of the actual damages."
+        "In California, bad faith claims can include punitive damages when the insurance company's conduct "
+        "rises to the level of fraud, oppression, or malice. Punitive damages are designed not to compensate "
+        "you for your loss but to punish the insurance company and deter similar conduct in the future. "
+        "California has no fixed dollar cap, but the U.S. Constitution limits how large an award can be. In "
+        "State Farm v. Campbell (2003) 538 U.S. 408, the U.S. Supreme Court said that few awards of ten times "
+        "the compensatory damages or more will be upheld, although it did not set a fixed limit."
     )
     pdf.body_text(
         "To obtain punitive damages, you must show by clear and convincing evidence that the carrier's conduct "
@@ -2497,9 +2612,10 @@ def build_bad_faith_kit():
     pdf.section_title("Regulatory Deadlines Quick Reference")
     pdf.bullet_list([
         "15 days — carrier must acknowledge receipt of your claim",
-        "15 days after acknowledgment — carrier must begin investigation or explain the delay",
+        "Same 15 days — insurance company must begin any necessary investigation and provide forms, "
+        "instructions, and reasonable assistance",
         "30 days — carrier must provide written status updates while investigation is pending",
-        "40 days — carrier must accept or deny the claim after receiving proof of loss",
+        "40 days — carrier must accept or deny the claim after receiving proof of claim",
         "30 days — carrier must issue payment after accepting the claim",
         "Every denial must be in writing with specific policy provisions and factual reasons cited",
     ])
@@ -2534,22 +2650,56 @@ def build_bad_faith_kit():
 
     pdf.chapter_title("The Biased Expert Problem")
     pdf.body_text(
-        "One of the most insidious bad faith tactics is the carrier's use of biased experts — engineers, "
-        "consultants, or other professionals hired specifically to support the carrier's position. These "
-        "experts are not truly independent. They work almost exclusively for insurance carriers, their "
-        "conclusions are predictable before they even inspect the property, and their reports are designed to "
-        "give the carrier cover for denying or reducing the claim."
+        "The insurance company may send an engineer or another consultant to look at your property and write "
+        "a report. The report may be presented as independent, but the insurance company chose the expert and "
+        "is paying for the work. Before you accept the conclusions, find out who the expert is, what kind of "
+        "work they do, and who their clients are."
     )
     pdf.body_text(
-        "The most common biased experts in property insurance claims are forensic engineers who are hired to "
-        "determine the cause of damage. The carrier presents the engineer's report as an independent, scientific "
-        "analysis. In reality, many of these engineers work for firms that derive 80-90% of their revenue from "
-        "insurance carriers. Their business model depends on producing reports that support denials. They know "
-        "that if they start finding in favor of policyholders, the referrals will stop."
+        "Engineers are licensed professionals, and many do careful work. But there are two very different "
+        "kinds of engineering practice, and the difference matters in a claim."
+    )
+    pdf.section_title(
+        "Consulting Engineers and Engineers of Record"
+    )
+    pdf.body_text(
+        "An engineer of record designs real projects, such as new buildings, additions, and structural "
+        "repairs. That engineer prepares the plans and calculations, signs and stamps them, and is "
+        "professionally responsible for the design. The plans go to a building department for review, and a "
+        "contractor builds from them. This engineer has to know how buildings are put together, what the "
+        "building code requires, and what it takes to repair damage."
+    )
+    pdf.body_text(
+        "A consulting engineer, often called a forensic engineer, inspects damage and writes reports with "
+        "opinions about what caused it. In my experience, many of the engineers insurance companies hire are "
+        "this kind of consultant. They do not design projects, and they are not the engineer of record on new "
+        "buildings or repairs. Many of their firms do most of their work for insurance companies, so they "
+        "depend on those companies for future assignments."
+    )
+    pdf.body_text(
+        "Consulting work does not make an engineer wrong. But an engineer who has never had to design a "
+        "repair and get it approved may see your damage differently from one who does that regularly. If you "
+        "hire your own engineer, you might consider one who serves as engineer of record on projects like "
+        "yours. Your engineer can explain what is damaged, what the code requires, and how the repair should "
+        "be done, and may be able to prepare the repair plans as well."
+    )
+    pdf.section_title(
+        "Questions to Ask About the Insurance Company's Engineer"
+    )
+    pdf.numbered_list(
+        ["Are you licensed in California, and in what branch of engineering?",
+         "Are you currently the engineer of record on any construction or repair projects? When was the last "
+         "one?",
+         "Have you designed repairs for this type of damage and had the plans approved by a building "
+         "department?",
+         "About what percentage of your work, and your firm's work, is for insurance companies?",
+         "What did the insurance company ask you to decide, and what documents and photographs did it give "
+         "you?"]
     )
     pdf.section_title("How to Spot a Biased Expert")
     pdf.bullet_list([
-        "The expert works for a firm that primarily serves insurance carriers",
+        "The expert's firm works mostly for insurance companies and does little or no design work on actual "
+        "projects",
         "The expert's conclusions always seem to favor the carrier",
         "The report focuses on alternative causes for the damage while ignoring the obvious cause",
         "The expert did not spend adequate time inspecting the property",
@@ -2558,17 +2708,16 @@ def build_bad_faith_kit():
         "The report was commissioned after the adjuster already made a coverage decision",
     ])
     pdf.body_text(
-        "If the carrier sends an expert to your property, you have the right to be present during the inspection "
-        "and to hire your own expert. Document everything the carrier's expert does — photograph them photographing "
-        "your property, note how long they spend in each area, and record what they examine and what they skip. "
-        "If the expert spends 20 minutes inspecting a complex loss and then produces a 15-page report denying "
-        "the damage, that discrepancy is itself evidence of bias."
+        "If the insurance company sends an expert to your property, ask to be present during the inspection. "
+        "You can also hire your own expert. Take notes and photographs: how long the expert spends in each "
+        "area, what is examined, and what is skipped. If the expert spends 20 minutes on a complex loss and "
+        "then writes a 15-page report denying the damage, those notes will help show that the inspection was "
+        "not thorough."
     )
     pdf.callout_box(
-        "When the carrier denies your claim based on an expert report, demand the expert's full CV, a list of "
-        "all cases they have worked for insurance carriers in the last 5 years, and the percentage of their "
-        "revenue that comes from carrier-hired work. If the expert cannot or will not provide this information, "
-        "it tells you everything you need to know about their objectivity.",
+        "When the insurance company denies your claim based on an expert report, ask in writing for a copy of "
+        "the report, the expert's resume and license number, and answers to the questions above. If the "
+        "insurance company or the expert will not answer, keep a record of the request and the response.",
         title="Challenge the Expert"
     )
 
@@ -2601,10 +2750,10 @@ def build_bad_faith_kit():
         "Letter sent per Chapter 7 template."
     )
     pdf.body_text(
-        "Violation #2: Date: 3/15/2026 | Regulation: 10 CCR 2695.7(b) | Description: Proof of loss submitted on "
+        "Violation #2: Date: 3/15/2026 | Regulation: 10 CCR 2695.7(b) | Description: Proof of claim submitted on "
         "1/30/2026. As of 3/15/2026 (44 days), carrier has neither accepted nor denied claim. Regulation requires "
         "acceptance or denial within 40 days. | Deadline: 3/11/2026 | Response: None | Days Late: 4+ | Evidence: "
-        "Certified mail receipt showing proof of loss delivery on 1/30/2026, no written response as of 3/15/2026 | "
+        "Certified mail receipt showing proof of claim delivery on 1/30/2026, no written response as of 3/15/2026 | "
         "Action: Letter sent and CDI complaint filed."
     )
     pdf.callout_box(
@@ -2616,17 +2765,17 @@ def build_bad_faith_kit():
 
     pdf.chapter_title("Emotional Distress Documentation for Bad Faith Claims")
     pdf.body_text(
-        "Bad faith damages in California include compensation for emotional distress — the anxiety, frustration, "
-        "sleeplessness, depression, and other emotional harm caused by the carrier's unreasonable conduct. "
-        "Emotional distress damages can be substantial, but they require documentation just like every other "
-        "element of your claim."
+        "California allows compensation for emotional distress in some bad faith cases. This can include "
+        "anxiety, sleeplessness, and depression caused by the insurance company's unreasonable conduct. These "
+        "damages are not automatic. You have to prove that the insurance company acted in bad faith, that its "
+        "conduct caused you an actual financial loss, and that it caused the distress."
     )
     pdf.body_text(
-        "The insurance company's bad faith conduct affects real people in real ways. When a carrier refuses to "
-        "pay for repairs and you are living in a damaged home, that causes stress. When a carrier refuses to pay "
-        "ALE and you are scrambling to cover a hotel bill, that causes anxiety. When a carrier denies a "
-        "legitimate claim and you cannot afford to fix your roof before the next rainstorm, that causes fear. "
-        "These emotional responses are compensable damages."
+        "Bad faith affects real people in real ways. When an insurance company refuses to pay for repairs and "
+        "you are living in a damaged home, that causes stress. When it refuses to pay ALE and you are "
+        "scrambling to cover a hotel bill, that causes anxiety. Being upset about a denied or delayed claim "
+        "is not enough on its own, though. Courts look for a financial loss caused by the bad faith, so keep "
+        "records of what the insurance company's conduct cost you along with records of how it affected you."
     )
     pdf.section_title("How to Document Emotional Distress")
     pdf.bullet_list([
@@ -2645,10 +2794,14 @@ def build_bad_faith_kit():
         "evidence in a bad faith case. They show that the carrier's conduct caused real, clinically significant harm."
     )
     pdf.callout_box(
-        "Emotional distress damages in California bad faith cases routinely reach $50,000 to $500,000 or more, "
-        "depending on the severity of the carrier's conduct and the impact on the policyholder. Do not neglect "
-        "this category of damages — it can be the largest component of a bad faith recovery.",
-        title="Emotional Distress Is Real Money"
+        "Courts have gone both ways. In Major v. Western Home Insurance Co. (2009) 169 Cal.App.4th 1197, a "
+        "jury award of $450,000 for emotional distress was upheld on appeal. The homeowners had also proved "
+        "$220,359.55 in financial losses, including attorney's fees, and the court compared the two amounts. "
+        "In Waters v. United Services Automobile Assn. (1996) 41 Cal.App.4th 1063, a $1.375 million award was "
+        "reversed because the policyholders had not proved a financial loss. I know of no reliable statistics "
+        "on how often these damages are awarded. A bad faith attorney can tell you whether they are realistic "
+        "in your case.",
+        title="Not Automatic, and Not Guaranteed"
     )
 
     pdf.closing_page()
@@ -2719,19 +2872,24 @@ def build_contents_workbook():
         "would recover the remaining $660. Your total recovery is the full replacement cost."
     )
     pdf.callout_box(
-        "After a declared disaster in California, SB 495 changed the rules: carriers must allow policyholders to "
-        "collect full replacement cost for contents WITHOUT requiring proof of actual replacement. This means you "
-        "get the full RCV for contents upfront without having to buy replacement items first. This applies only "
-        "after a declared disaster.",
-        title="SB 495 Game Changer"
+        "After a covered total loss of a furnished primary home in a declared state of emergency, the "
+        "insurance company must offer at least 60% of your contents limit, up to $350,000, without requiring "
+        "an itemized claim (Insurance Code Section 10103.7). You can then claim more, up to your limit, by "
+        "submitting an inventory. This is an advance on the contents claim. It does not remove the "
+        "replacement requirement in your policy. See the chapter on state of emergency rules.",
+        title="State of Emergency Advance"
     )
     pdf.section_title("Strategies for Maximizing Recovery")
     pdf.bullet_list([
         "Always claim replacement cost, not what you originally paid — prices go up over time",
         "Use current retail pricing from major retailers as your replacement cost source",
         "Challenge excessive depreciation — a well-maintained item depreciates less than a neglected one",
-        "Remember that labor cannot be depreciated in California — only materials",
-        "Replace items within your policy's time limit (usually 180 days to 2 years after ACV payment)",
+        "Ask how each depreciation figure was calculated — the deduction must be fair and reasonable and "
+        "based on the item's condition at the time of the loss, not only its age (Insurance Code Section "
+        "2051)",
+        "Know your time limit to replace items — California law does not allow less than 12 months from the "
+        "first actual cash value payment, or 36 months after a state of emergency (Insurance Code Section "
+        "2051.5)",
         "You can replace with any item of like kind and quality — it does not have to be the same brand",
         "Keep all replacement receipts organized for recoverable depreciation claims",
     ])
@@ -2999,10 +3157,12 @@ def build_contents_workbook():
     )
     pdf.section_title("Mistake 4: Missing the Replacement Deadline")
     pdf.body_text(
-        "Most policies require you to actually replace items within a specified time period (often 180 days to "
-        "2 years) after receiving the ACV payment in order to collect the recoverable depreciation. If you miss "
-        "this deadline, you lose the depreciation holdback forever. Calendar this deadline and prioritize replacing "
-        "high-value items first."
+        "Policies require you to replace items within a set time after the ACV payment in order to collect "
+        "the recoverable depreciation. California law does not allow that limit to be shorter than 12 months "
+        "from the first actual cash value payment, or 36 months if the loss relates to a state of emergency. "
+        "The law also provides six-month extensions for good cause (Insurance Code Section 2051.5). If you "
+        "miss the deadline, you can lose the depreciation holdback. Calendar the deadline, ask for any "
+        "extension in writing before it passes, and replace high-value items first."
     )
     pdf.section_title("Mistake 5: Accepting the Carrier's Cleaning Determination Without Challenge")
     pdf.body_text(
@@ -3018,49 +3178,58 @@ def build_contents_workbook():
     )
 
     # Chapter 9
-    pdf.chapter_title("SB 495 and Disaster Contents Rules")
+    pdf.chapter_title("State of Emergency Rules for Contents (SB 495)")
     pdf.body_text(
-        "Senate Bill 49, signed into law in California, changed the game for contents claims after declared "
-        "disasters. Before SB 495, policyholders had to physically replace each item and submit a receipt before "
-        "they could collect the recoverable depreciation — the difference between ACV and full replacement cost. "
-        "This created an absurd burden: families who had just lost everything were expected to go shopping for "
-        "thousands of items and save every receipt, all within a tight deadline, just to collect insurance "
-        "benefits they had already paid for."
+        "Families who lose everything in a disaster used to face a full room-by-room inventory before seeing "
+        "most of their contents money. Senate Bill 495 increased the amount an insurance company must offer "
+        "up front. The rule is in Insurance Code Section 10103.7. It applies when a primary home that was "
+        "furnished is a covered total loss and the loss resulted from a declared state of emergency."
     )
     pdf.body_text(
-        "SB 495 eliminated this requirement for claims arising from declared disasters. After a declared disaster, "
-        "your carrier must pay the full replacement cost of your contents without requiring proof that you "
-        "actually replaced the items. You still need to document what you owned and its replacement cost, but "
-        "you do not need to produce purchase receipts for replacement items."
+        "In that situation, the insurance company must offer at least 60% of the contents limit, up to a "
+        "maximum of $350,000, without requiring you to file an itemized claim. For example, with a $300,000 "
+        "contents limit, the offer must be at least $180,000. If your loss is greater than the advance, you "
+        "can submit an itemized claim for the rest, up to your policy limit."
     )
     pdf.callout_box(
-        "SB 495 applies only to losses that arise from a declared disaster — a governor-declared state of "
-        "emergency. It does not apply to ordinary fire losses, water damage, or other non-disaster claims. "
-        "For non-disaster claims, the traditional two-step ACV-then-RCV process still applies.",
-        title="When SB 495 Applies"
+        "The advance applies to a total loss of a furnished primary home in a declared state of emergency. It "
+        "does not apply to a partial loss or to a fire that is not part of a declared emergency, and it does "
+        "not cover scheduled items. Earlier versions of the law set lower amounts, so ask the insurance "
+        "company which version applies to your date of loss.",
+        title="When the Advance Applies"
     )
-    pdf.section_title("Key Provisions of SB 495")
+    pdf.section_title("What the Law Requires")
     pdf.bullet_list([
-        "Carriers must pay full replacement cost for contents without requiring proof of actual replacement",
-        "Policyholders still must document what they owned and its replacement cost",
-        "The law applies to policies issued or renewed after its effective date for declared disaster losses",
-        "Carriers cannot use the old two-step process to delay full payment on disaster contents claims",
-        "The law does not change sublimits or other policy provisions — it only affects the replacement requirement",
+        "The insurance company must offer at least 60% of the contents limit, up to $350,000, without an "
+        "itemized claim",
+        "It must tell you about this option, and about your right to file a full itemized claim afterward",
+        "It may ask you to sign a form confirming that the home was furnished and that you reasonably believe "
+        "your contents loss equals or exceeds the advance",
+        "For a total loss of a primary home in a state of emergency, it cannot require its own inventory form "
+        "if yours has substantially the same information, and it must accept grouped categories such as "
+        "clothing, shoes, books, and food (Insurance Code Section 2061)",
+        "It cannot require a proof of loss sooner than 100 days after a loss in a state of emergency "
+        "(Insurance Code Section 2051.5)",
     ])
     pdf.body_text(
-        "If your loss is from a declared disaster and your carrier is insisting you must replace items before "
-        "collecting the full replacement cost, cite SB 495 (Insurance Code Section 2051.5) and demand full "
-        "payment. If the carrier refuses, file a complaint with the California Department of Insurance and "
-        "consult with an attorney about bad faith."
+        "SB 495 does not require full replacement cost for items you have not replaced. If your policy "
+        "requires replacement first, the insurance company can pay actual cash value on itemized contents and "
+        "pay the rest when you replace the items. You have at least 36 months from the first actual cash "
+        "value payment to do that after a state of emergency, with six-month extensions for good cause."
     )
-    pdf.section_title("Practical Tips Under SB 495")
+    pdf.section_title("Practical Tips for the Advance")
     pdf.numbered_list([
-        "Confirm your loss qualifies as a declared disaster — check the Governor's executive orders",
-        "Submit your contents inventory with current replacement pricing from major retailers",
-        "Cite Insurance Code Section 2051.5 in your cover letter when demanding full replacement cost",
-        "If the carrier issues only an ACV payment, respond in writing demanding the recoverable depreciation",
-        "Document the carrier's refusal to comply with SB 495 — this is a regulatory violation and potential bad faith",
-        "File a CDI complaint if the carrier does not comply within 30 days of your written demand",
+        "Confirm that your loss was a covered total loss of your furnished primary home and that it resulted "
+        "from a declared state of emergency",
+        "Find your contents (Coverage C) limit on the declarations page and calculate 60% of it, up to "
+        "$350,000",
+        "If the insurance company has not offered the advance, ask for it in writing and cite Insurance Code "
+        "Section 10103.7",
+        "Keep working on your inventory if your loss is greater than the advance, using current replacement "
+        "prices",
+        "If you receive less than the required amount, ask for the reason and the calculation in writing",
+        "You can file a complaint with the Department of Insurance if the insurance company does not follow "
+        "the law",
     ])
 
     # Additional chapters for depth
@@ -3281,7 +3450,8 @@ def build_contents_workbook():
         "Review the carrier's valuation line by line — challenge every item where they undervalued",
         "Supplement the inventory as you remember additional items — do not assume the window has closed",
         "Track the replacement deadline — replace high-value items first to collect recoverable depreciation",
-        "After a declared disaster, cite SB 495 for full replacement cost without proof of actual replacement",
+        "After a total loss in a state of emergency, ask for the contents advance of at least 60% of your "
+        "limit, up to $350,000 (Insurance Code Section 10103.7)",
     ])
     pdf.section_title("Key Dollar Amounts to Remember")
     pdf.bullet_list([
