@@ -4,9 +4,9 @@ import { CalloutBox } from '@/components/content/CalloutBox'
 export const meta = {
   title: "Strategic Proof of Loss: An Underused California Tactic",
   description:
-    "Voluntarily filing a proof of loss triggers contractual payment deadlines, strengthens bad faith arguments, and gives you control of the claim timeline.",
+    "What a voluntary proof of loss does and does not trigger in California, how it differs from one the insurance company requests, and when the strategy fits.",
   summary:
-    'Voluntarily filing a proof of loss, even when the insurer has not asked, can start contractual payment deadlines, strengthen a bad-faith argument, and put you in control of the claim timeline. It is an underused offensive tool.',
+    'An insured can submit a sworn proof of loss before the insurance company asks for one. In California it can put a sworn number on file, support the 40-day decision deadline, and satisfy one of the conditions for payment. It does not force payment by itself.',
 }
 
 export default function Content() {
@@ -16,8 +16,7 @@ export default function Content() {
         Most California policyholders never file a proof of loss. That is because most California
         insurers never ask for one. Many homeowner policies call for a proof of loss only after the
         insurer requests it &mdash; and the majority of carriers simply skip this step, relying instead on their own estimates and settlement offers
-        to control the claim. As a result, one of the strongest tools available to a policyholder
-        sits unused in nearly every California property claim.
+        to control the claim. As a result, a tool that can help on the right claim usually goes unused.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         This article is a companion to our{' '}
@@ -25,7 +24,7 @@ export default function Content() {
           general guide to the proof of loss
         </Link>, which covers the basics of what a proof of loss is and how to fill one out. Here,
         we cover a more advanced technique: filing a proof of loss voluntarily, as a strategic move,
-        to start the clock on your insurer&rsquo;s contractual obligation to pay.
+        to put a sworn number in front of the insurance company and the duties that follow from it.
       </p>
 
       <CalloutBox variant="legal" title="Educational Information Only">
@@ -38,26 +37,51 @@ export default function Content() {
       </CalloutBox>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        California Law on Proof of Loss
+        Is a Proof of Loss Required If the Insurance Company Never Asks?
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The California Standard Fire Policy, codified at Insurance Code &sect; 2071, calls for a
-        signed and sworn proof of loss &ldquo;within 60 days after the loss, unless the time is
-        extended in writing by this company.&rdquo; Many homeowner policies are more favorable to the
-        insured and start the 60 days only when the insurer requests the proof of loss. The actual
-        policy language controls which one applies.
+        Start with the policy. Many California property policies tie the proof of loss to a request
+        from the insurance company. The California FAIR Plan dwelling policy (CFP 00 01, 07/2017)
+        tells the insured to:
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4 italic border-l-4 border-gray-300 pl-4">
+        &ldquo;submit to us, within 60 days after we request, your signed, sworn proof of loss&rdquo;
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        When an insurer never asks, California law gives the insured real protection. Delay in
-        providing a proof of loss is waived if the insurer &ldquo;omits to make objection promptly and
-        specifically upon that ground.&rdquo; Insurance Code &sect; 554. In{' '}
+        The standard ISO homeowners form (HO 00 03 05 11) says &ldquo;within 60 days after our
+        request.&rdquo; Under that wording, the 60 days run from the request. If the insurance company
+        never makes one, the 60 days never start, and there is no proof of loss for the insured to be
+        late with.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        We have not found a California decision on that exact point. An Illinois appellate court
+        looking at the same wording, where neither insurance company had requested a proof of loss,
+        described the phrase as a &ldquo;condition precedent to the companies&rsquo; requirement that a
+        proof of loss be filed.&rdquo;{' '}
+        <em>Trinity Bible Baptist Church v. Federal Kemper Insurance Co.</em>{' '}(1991) 219 Ill.App.3d
+        156, 159&ndash;160. The case was about a different question, whether a proof of loss that was
+        never requested could still pause the deadline to sue. The court said it could, if it was in the
+        form the policy required.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Not every policy says that. California&rsquo;s standard form fire policy, Insurance Code
+        &sect; 2071, calls for a proof of loss &ldquo;within 60 days after the loss, unless the time is
+        extended in writing by this company.&rdquo; A policy may be more favorable to the insured than
+        the standard form (&sect; 2070), and the &ldquo;after our request&rdquo; wording is one example.
+        It is worth checking which wording is in the policy.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Even under the &sect; 2071 wording, the insured has protection when the insurance company stays
+        quiet. Delay in providing a proof of loss is waived if the insurance company &ldquo;omits to make
+        objection promptly and specifically upon that ground.&rdquo; Insurance Code &sect; 554. In{' '}
         <em>Elliano v. Assurance Co. of America</em>{' '}(1970) 3 Cal.App.3d 446, the adjuster accepted a
         homeowner&rsquo;s handwritten estimate and inventory, negotiated the claim, and never asked for
         a formal proof of loss. The court held that the requirement had been waived. And in{' '}
-        <em>Henderson v. Farmers Group, Inc.</em>{' '}(2012) 210 Cal.App.4th 459, where the insurer did
-        ask, the court held that it still had to show substantial prejudice before relying on the
-        missing proof of loss.
+        <em>Henderson v. Farmers Group, Inc.</em>{' '}(2012) 210 Cal.App.4th 459, where the insurance
+        company did ask, the court held that it still had to show substantial prejudice before relying
+        on the missing proof of loss.
       </p>
+
       <p className="text-gray-700 leading-relaxed mb-4">
         In practice, this means that most California homeowner claims proceed without
         a formal proof of loss ever being filed. The insurer sends its adjuster, prepares its own
@@ -76,50 +100,78 @@ export default function Content() {
         proof of loss exists primarily as an option for the policyholder to invoke, not as a
         carrier-driven mechanism.
       </p>
+
+      <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
+        Requested and Voluntary Are Two Different Situations
+      </h2>
+      <ul className="list-disc pl-6 space-y-3 text-gray-700 mb-6">
+        <li>
+          <strong>The insurance company requests it.</strong>{' '}The insured now has a duty under the
+          policy, usually with a 60-day deadline. The question is whether the insured responded in time.
+          Our{' '}
+          <Link href="/resources/proof-of-loss" className="text-blue-700 underline hover:text-blue-900">
+            general guide
+          </Link>{' '}
+          covers that situation.
+        </li>
+        <li>
+          <strong>The insured submits it without being asked.</strong>{' '}Under &ldquo;after our
+          request&rdquo; wording, the insured is not answering a deadline. The insured chooses the
+          timing and what to include with it. The question becomes what the insurance
+          company has to do after receiving it.
+        </li>
+      </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        This is not necessarily a problem &mdash; but it is a missed opportunity. The absence of a
-        formal proof of loss means that a critical contractual trigger never gets pulled. And that
-        trigger, as we will see, can be one of the most useful tools in the policyholder&rsquo;s
-        arsenal.
+        The rest of this article is about the second situation.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        The Strategic Argument for Filing Voluntarily
+        What a Voluntary Proof of Loss Triggers in California
       </h2>
+      <ul className="list-disc pl-6 space-y-3 text-gray-700 mb-6">
+        <li>
+          <strong>The 40-day decision deadline, if it has not already started.</strong>{' '}The
+          insurance company must accept or deny the claim, in whole or in part, no more than 40 calendar
+          days after receiving &ldquo;proof of claim.&rdquo; 10 CCR &sect; 2695.7(b). Proof of claim is
+          evidence of the claim that &ldquo;reasonably supports the magnitude or the amount of the
+          claimed loss.&rdquo; &sect; 2695.2(s). A sworn proof of loss with an estimate and inventory
+          attached fits that description well. So can an estimate alone, which means the 40 days may
+          already be running. A later proof of loss does not have to be treated as a new starting date,
+          and the cover letter can say so.
+        </li>
+        <li>
+          <strong>A written explanation if more time is needed.</strong>{' '}If the insurance company
+          cannot decide within the 40 days, it must say so in writing, specify any additional information
+          it needs, and give its reasons. Until it decides or is served with legal action, it must keep
+          sending written updates every 30 calendar days. &sect; 2695.7(c)(1).
+        </li>
+        <li>
+          <strong>Payment of what it accepts.</strong>{' '}Once the insurance company accepts the claim
+          in whole or in part, it generally must tender the accepted amount within 30 calendar days.
+          &sect; 2695.7(h). That deadline runs from acceptance (and from receipt of a properly executed
+          release, when one is necessary), not from the proof of loss.
+        </li>
+        <li>
+          <strong>Speaking up about defects.</strong>{' '}If something is wrong with the proof of loss
+          that the insured could fix, the insurance company waives the defect if it does not point it out
+          without unnecessary delay. Insurance Code &sect; 553.
+        </li>
+        <li>
+          <strong>One of the two conditions for payment under the policy.</strong>{' '}This one is often
+          misunderstood, so it gets its own section below.
+        </li>
+      </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Here is the key insight: many insurance policies contain language that ties the insurer&rsquo;s
-        payment obligation to the receipt of a proof of loss. The policy does not say &ldquo;we will
-        pay when we feel like it&rdquo; or &ldquo;we will pay after we finish investigating.&rdquo;
-        It says something like:
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4 italic border-l-4 border-gray-300 pl-4">
-        &ldquo;We will pay for covered loss within 30 days after we receive your proof of loss and
-        reach agreement with you on the amount of loss.&rdquo;
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        That language creates a contractual clock. The moment the insurer receives a satisfactory
-        proof of loss, the countdown begins. If you never file one, that clock never starts. By
-        filing a proof of loss voluntarily &mdash; even though the insurer has not demanded it &mdash;
-        you pull the trigger on this contractual deadline yourself.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        This is the essence of the strategic proof of loss: you are not filing it because you have
-        to. You are filing it because doing so creates a documented trigger point for when the
-        insurer&rsquo;s obligation to pay became due. If the insurer does not pay within the stated
-        timeframe, you now have a clear, documented basis for arguing that the insurer is in breach
-        of its own policy &mdash; and that basis is useful for interest calculations, regulatory
-        complaints, and{' '}
-        <Link href="/resources/bad-faith" className="text-blue-700 underline hover:text-blue-900">
-          bad faith arguments
-        </Link>.
+        The Fair Claims regulations do not give a sworn proof of loss its own separate decision
+        deadline. The practical value in California is that a sworn, supported number is hard
+        to describe as incomplete.
       </p>
 
-      <CalloutBox variant="important" title="You Are Starting a Clock">
+      <CalloutBox variant="important" title="It Does Not Force Payment by Itself">
         <p>
-          The purpose of a strategic proof of loss is to create a documented moment when the
-          insurer&rsquo;s obligation to pay becomes due. If they do not pay within the policy&rsquo;s
-          stated timeframe after receiving it, you have evidence of delay &mdash; and delay is the
-          foundation of many bad faith claims.
+          The insurance company can still investigate, disagree with the amount, ask for more
+          information, or request an examination under oath. What changes is the record: there is now a
+          dated, sworn statement of what the insured is claiming and why.
         </p>
       </CalloutBox>
 
@@ -161,45 +213,28 @@ export default function Content() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        The Policy Language to Look For
+        The Policy&rsquo;s Payment Clause Has Two Parts
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Not every policy ties its payment obligation to receipt of a proof of loss. You need to
-        read your specific policy to determine whether this technique applies to your claim. Look
-        in the &ldquo;Conditions&rdquo; section of your policy, typically under headings like
-        &ldquo;Loss Payment,&rdquo; &ldquo;Our Duties After Loss,&rdquo; or &ldquo;Loss Settlement.&rdquo;
+        Look in the &ldquo;Conditions&rdquo; section of the policy under &ldquo;Loss Payment.&rdquo; The
+        FAIR Plan dwelling policy and ISO&rsquo;s California endorsement to the homeowners form
+        (HO 01 04) use nearly the same wording. The FAIR Plan version says:
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4 italic border-l-4 border-gray-300 pl-4">
+        &ldquo;Your loss will be payable 30 days after we receive proof of loss and: a. reach an
+        agreement with you; b. there is an entry of a final judgment; or c. there is a filing of an
+        appraisal award with us.&rdquo;
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Common language you may find includes:
+        The word <em>and</em>{' '}matters. Under this wording, a proof of loss alone does not make the
+        claim payable in 30 days. There also has to be an agreement, a judgment, or an appraisal award.
+        The &sect; 2071 standard form is similar, with 60 days instead of 30.
       </p>
-      <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-        <li>
-          <strong>&ldquo;We will pay you within 30 days after we receive your proof of loss and
-          reach agreement with you on the amount of loss.&rdquo;</strong>{' '}&mdash; This is standard
-          ISO HO-3 language and is extremely common in California homeowner policies.
-        </li>
-        <li>
-          <strong>&ldquo;We will pay within 60 days after we receive your proof of loss and
-          the amount of loss is finally determined.&rdquo;</strong>{' '}&mdash; Some policies use a
-          longer timeframe or slightly different triggering conditions.
-        </li>
-        <li>
-          <strong>&ldquo;Loss will be payable 60 days after the insured has complied with all
-          policy conditions and a satisfactory proof of loss has been received.&rdquo;</strong>
-          &mdash; Older or manuscript policies may use more formal language.
-        </li>
-      </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Pay close attention to the exact wording. Some policies require both a proof of loss
-        <em> and</em>{' '}agreement on the amount before the payment clock starts. Others tie the
-        clock solely to receipt of the proof of loss. The difference matters: if your policy
-        requires agreement on the amount, the insurer may argue that the clock has not started
-        because no agreement has been reached. Even in that case, however, the proof of loss
-        creates a documented demand that forces the insurer to respond &mdash; and their failure
-        to respond within a reasonable time is itself evidence of{' '}
-        <Link href="/resources/insurance-delay-tactics" className="text-blue-700 underline hover:text-blue-900">
-          unreasonable delay
-        </Link>.
+        A voluntary proof of loss still helps here. It takes care of the first part ahead of time. When
+        the agreement or appraisal award arrives, the insurance company has less room to say that payment
+        is not due because it never received a proof of loss. Some policies use different wording, so you
+        might consider reading this clause before deciding what a proof of loss will accomplish.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
@@ -234,52 +269,70 @@ export default function Content() {
           the date it was received.
         </li>
         <li>
-          <strong>Monitor the clock.</strong>{' '}Once the insurer receives your proof of loss, the
-          policy&rsquo;s payment deadline begins. If the insurer does not respond or pay within the
-          stated timeframe, you now have a clear, documented basis for a follow-up{' '}
+          <strong>Track the dates.</strong>{' '}Note the 40th calendar day after the insurance company
+          received the proof of loss, or after it received the earlier estimate if that came first. If
+          there is no decision and no written request for more time by then, you have a documented basis
+          for a follow-up{' '}
           <Link href="/resources/claim-negotiation-letters" className="text-blue-700 underline hover:text-blue-900">
             demand letter
           </Link>{' '}
-          citing the policy&rsquo;s own payment terms.
+          citing 10 CCR &sect; 2695.7.
         </li>
       </ol>
 
       <CalloutBox variant="tip" title="Include a Cover Letter">
         <p>
-          When you submit your proof of loss, include a cover letter that explicitly references the
-          policy&rsquo;s payment deadline language. Quote the exact policy provision and state that
-          you expect payment in accordance with those terms. This eliminates any later argument that
-          the insurer did not understand the significance of the document.
+          You might consider a short cover letter that identifies the proof of loss as proof of claim
+          under 10 CCR &sect; 2695.2(s), lists the attachments, notes the date any earlier estimate was
+          sent, and asks the insurance company to identify in writing anything it believes is missing or
+          defective.
         </p>
       </CalloutBox>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        Why This Technique Is More Common in Other States
+        Why This Strategy Is More Popular Outside California
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        If you research proof of loss requirements nationally, you will find that this technique is
-        well-known and frequently used in states like Florida and Texas. There are several reasons
-        for that.
+        In a number of other states, the claim-handling rules use the words &ldquo;proof of loss&rdquo;
+        where California uses the broader &ldquo;proof of claim.&rdquo; In those states, a voluntary
+        proof of loss can do more, because the deadline is written around that document:
+      </p>
+      <ul className="list-disc pl-6 space-y-3 text-gray-700 mb-6">
+        <li>
+          <strong>Arizona and Pennsylvania:</strong>{' '}accept or deny within 15 working days after
+          receiving &ldquo;properly executed proofs of loss.&rdquo; Ariz. Admin. Code &sect; R20-6-801(G);
+          31 Pa. Code &sect; 146.7.
+        </li>
+        <li>
+          <strong>Nevada:</strong>{' '}the same rule with 30 working days. NAC 686A.675.
+        </li>
+        <li>
+          <strong>New York:</strong>{' '}accept or reject within 15 business days after receiving a
+          properly executed proof of loss and everything else the insurance company requested. 11 NYCRR
+          &sect; 216.6(c).
+        </li>
+        <li>
+          <strong>Louisiana:</strong>{' '}payment is generally due within 30 days after
+          &ldquo;satisfactory proofs of loss,&rdquo; with penalties when the failure to pay is arbitrary,
+          capricious, or without probable cause. Different rules apply to some catastrophe claims. La.
+          R.S. 22:1892.
+        </li>
+        <li>
+          <strong>Florida:</strong>{' '}receiving a proof of loss starts deadlines to begin investigating
+          (7 days) and to complete any physical inspection (30 days). The 60-day deadline to pay or deny
+          runs from notice of the claim, not from the proof of loss. Fla. Stat. &sect; 627.70131.
+        </li>
+      </ul>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Most of these rules let the insurance company take more time if it gives written reasons. They
+        can also change, and this article is about California claims, so check the current rule in the
+        state where the property is located.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        In Florida, the proof of loss has historically been a critical part of the claims process.
-        Florida law required insurers to accept or deny a claim within a specific timeframe after
-        receiving a proof of loss, and policyholders and their representatives routinely used
-        voluntary filings to trigger those deadlines. In Texas, the proof of loss plays a similar
-        role in certain policy forms.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        California&rsquo;s practice is different. Because many policies call for a proof of loss only
-        on request, and because an insurer that wants to rely on a missing one must show substantial
-        prejudice, the entire mechanism tends to go unused. Insurers do not demand it because they prefer to
-        control the process through their own estimates. Policyholders do not file it because no
-        one told them they could. The result is that the contractual payment deadline language
-        sitting in the policy&rsquo;s conditions section &mdash; language that exists in nearly
-        every California homeowner policy &mdash; goes untriggered.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        But the language is still there. And nothing in California law prevents a policyholder from
-        voluntarily filing a proof of loss to activate it.
+        California&rsquo;s rule works differently, and in one way it is better for the insured. The 40
+        days do not wait for a sworn form. An estimate, an inventory, photographs, or the insurance
+        company&rsquo;s own inspection may be enough. That is a large part of why California claims so
+        often move forward without a proof of loss.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
@@ -291,8 +344,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-3 text-gray-700 mb-6">
         <li>
-          <strong>It is a sworn statement.</strong>{' '}A proof of loss is signed under penalty of
-          perjury. The amounts you claim must be accurate and supportable. Overstating your claim
+          <strong>It is a sworn statement.</strong>{' '}A proof of loss is signed under oath. The amounts you claim must be accurate and supportable. Overstating your claim
           on a sworn document can create serious problems, including potential claim denial for
           fraud or misrepresentation. Be thorough, be accurate, and be prepared to support every
           number.
@@ -317,8 +369,7 @@ export default function Content() {
           <strong>Timing matters.</strong>{' '}The strategic proof of loss is most effective when you
           have a complete, well-documented estimate and are ready to demand payment. Filing it
           during the early investigation phase &mdash; before the damage has been fully assessed &mdash;
-          undermines its purpose. The goal is to present a final number and start the payment clock,
-          not to open a negotiation.
+          undermines its purpose. The goal is to present a number that is ready to be decided.
         </li>
         <li>
           <strong>Supplemental proofs of loss are available.</strong>{' '}If you discover additional
@@ -340,7 +391,7 @@ export default function Content() {
       <CalloutBox variant="important" title="Legally Permitted Is Not Always Tactically Sound">
         <p>
           Nothing in California law prevents a policyholder from voluntarily filing a proof of
-          loss to start the contractual payment clock. But &ldquo;legally permitted&rdquo; is
+          loss. But &ldquo;legally permitted&rdquo; is
           not the same as &ldquo;tactically sound for this specific claim.&rdquo; Voluntarily
           filing a sworn proof of loss before the claim is fully developed can lock in a
           number, trigger the 40-day decision clock against an incomplete record, prompt an
@@ -356,64 +407,37 @@ export default function Content() {
         The Connection to Bad Faith
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        This is where the strategic proof of loss becomes particularly powerful. One of the hardest
-        things to prove in a{' '}
+        In a{' '}
         <Link href="/resources/bad-faith" className="text-blue-700 underline hover:text-blue-900">
           bad faith claim
-        </Link>{' '}
-        is exactly when the insurer&rsquo;s obligation to pay became due. Without a clear trigger
-        point, the insurer can always argue that it was still investigating, still evaluating, still
-        waiting for information. A documented proof of loss eliminates that argument.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        Here is the chain of evidence a strategic proof of loss creates:
+        </Link>, one common dispute is what the insurance company knew and when it knew it. A documented
+        proof of loss helps answer that question:
       </p>
       <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          You submitted a complete, sworn proof of loss with supporting documentation on a specific
-          date (documented by certified mail receipt).
+          The insured submitted a sworn, supported statement of the loss, and the insurance company
+          received it on a documented date.
         </li>
         <li>
-          The insurer received it on a specific date (documented by return receipt).
+          The insurance company did not identify anything missing or defective.
         </li>
         <li>
-          The policy states that payment is due within X days after receipt of the proof of loss.
-        </li>
-        <li>
-          X days passed and the insurer did not pay, did not deny, and did not provide a reasonable
-          explanation for the delay.
+          Forty calendar days passed without a decision and without a written explanation of why more
+          time was needed.
         </li>
       </ol>
       <p className="text-gray-700 leading-relaxed mb-4">
-        That is a clean, documented timeline of delay &mdash; and delay is one of the most common
-        forms of bad faith. When combined with violations of the{' '}
+        A missed deadline under the{' '}
         <Link href="/resources/california-fair-claims" className="text-blue-700 underline hover:text-blue-900">
           California Fair Claims Settlement Practices Regulations
         </Link>{' '}
-        (10 CCR &sect; 2695.7, which independently requires the insurer to accept or deny a claim
-        within 40 days after receiving proof of claim), the case for unreasonable delay becomes
-        very strong.
+        is not automatically bad faith. It can be evidence of unreasonable delay, and a clear paper
+        record makes that evidence easier to follow. For the other deadlines that apply, see our guide
+        to{' '}
+        <Link href="/resources/california-claim-deadlines" className="text-blue-700 underline hover:text-blue-900">
+          California insurance claim deadlines
+        </Link>.
       </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        The strategic proof of loss essentially creates two independent clocks running against the
-        insurer: the contractual deadline in the policy itself, and the regulatory deadline under
-        the Fair Claims Regulations. If the insurer misses both, the evidence of unreasonable delay
-        is difficult to explain away.
-      </p>
-
-      <CalloutBox variant="important" title="Two Clocks, One Goal">
-        <p>
-          A strategic proof of loss triggers the policy&rsquo;s contractual payment deadline. The
-          Fair Claims Regulations (10 CCR &sect; 2695.7) independently require the insurer to accept
-          or deny within 40 days of receiving proof of claim. When both deadlines pass without
-          action, you have documented evidence of delay from two separate sources &mdash; the
-          policy and the regulations. For a full breakdown of every applicable deadline, see our
-          guide to{' '}
-          <Link href="/resources/california-claim-deadlines" className="text-blue-700 underline hover:text-blue-900">
-            California insurance claim deadlines
-          </Link>.
-        </p>
-      </CalloutBox>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
         When to Use This Technique
@@ -433,7 +457,7 @@ export default function Content() {
         </li>
         <li>
           You anticipate that the claim may eventually involve a bad faith dispute, and you want
-          to build a clean documentary record of when payment became due.
+          to build a clean record of what the insurance company had and when it had it.
         </li>
         <li>
           The insurer has been communicating informally and you want to shift the dynamic to a
@@ -452,17 +476,16 @@ export default function Content() {
         Working With a Public Adjuster
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        A licensed Public Adjuster can prepare and submit a proof of loss on your behalf, ensuring
-        that the amounts are accurate, the documentation is complete, and the submission is handled
-        in a way that maximizes its strategic value. Public Adjusters routinely prepare proofs of
+        A licensed Public Adjuster can prepare a proof of loss for the insured to review and
+        sign, and can gather the estimates, inventories, and other documents that support it. Public Adjusters routinely prepare proofs of
         loss as part of their claim management services and understand how to present the document
         in a way that creates the strongest possible record.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         If you are considering filing a strategic proof of loss on a claim of significant value,
         consulting with both a Public Adjuster and an attorney experienced in insurance coverage
-        disputes is the most effective approach. The Public Adjuster ensures the numbers are right.
-        The attorney ensures the legal strategy is sound.
+        disputes is the most effective approach. The Public Adjuster can support the numbers. The attorney
+        can advise on the legal strategy.
       </p>
 
       <CalloutBox variant="legal" title="Important Notice">

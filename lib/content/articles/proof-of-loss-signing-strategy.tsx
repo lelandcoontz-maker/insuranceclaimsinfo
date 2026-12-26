@@ -42,7 +42,7 @@ export default function Content() {
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">What a Proof of Loss Is</h2>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        A proof of loss is a formal, sworn statement submitted by the policyholder to the insurer, attesting to the loss and the amount claimed. It is a standard condition of most property insurance policies, typically due within 60 days after the carrier provides a blank form (timeframe varies by policy and jurisdiction). For the basics &mdash; when it is required, the &sect; 2071 framework, and how to fill one out &mdash; see our{' '}
+        A proof of loss is a formal, sworn statement submitted by the policyholder to the insurer, attesting to the loss and the amount claimed. It is a standard condition of most property insurance policies, often due within 60 days after the insurance company requests it (the timing varies by policy and jurisdiction). For the basics &mdash; when it is required, the &sect; 2071 framework, and how to fill one out &mdash; see our{' '}
         <Link href="/resources/proof-of-loss" className="text-[#2E74B5] hover:underline">
           primer on the proof of loss
         </Link>. This article goes further: it covers what an insured is really agreeing to when they sign one, and how to protect against the trap.
@@ -53,15 +53,15 @@ export default function Content() {
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>It is a sworn statement.</strong> When you sign a proof of loss, you are signing under oath. You are attesting, under penalty of perjury, that the information in the document is true and correct to the best of your knowledge. This is not a casual representation. It is a statement made under the same legal weight as testimony given in a deposition or at trial. If the carrier later disputes your claim, the proof of loss is Exhibit A&mdash;a sworn document bearing your signature that either supports or undermines your position.
+        <strong>It is a sworn statement.</strong>{' '}When you sign a proof of loss, you are signing under oath. You are attesting, under penalty of perjury, that the information in the document is true and correct to the best of your knowledge. This is not a casual representation. It is a statement made under the same legal weight as testimony given in a deposition or at trial. If the carrier later disputes your claim, the proof of loss is Exhibit A&mdash;a sworn document bearing your signature that either supports or undermines your position.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>It quantifies the claim.</strong> The proof of loss puts a number on the loss. That number may be the carrier&apos;s number, your number, or some combination. But whatever number appears on the signed proof of loss, the carrier will treat it as the amount you have sworn to under oath. If you sign a proof of loss stating that the loss is $147,000, and you later claim the loss is $290,000, the carrier will wave the signed proof of loss in front of every mediator, arbitrator, appraiser, judge, and jury it encounters. &quot;The insured swore under oath that the loss was $147,000. Now they want $290,000. Which sworn statement should we believe?&quot;
+        <strong>It quantifies the claim.</strong>{' '}The proof of loss puts a number on the loss. That number may be the carrier&apos;s number, your number, or some combination. But whatever number appears on the signed proof of loss, the carrier will treat it as the amount you have sworn to under oath. If you sign a proof of loss stating that the loss is $147,000, and you later claim the loss is $290,000, the carrier will wave the signed proof of loss in front of every mediator, arbitrator, appraiser, judge, and jury it encounters. &quot;The insured swore under oath that the loss was $147,000. Now they want $290,000. Which sworn statement should we believe?&quot;
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>It can function as a waiver.</strong> This is the most dangerous aspect of the proof of loss, and the one least understood by policyholders. A proof of loss that does not include certain categories of damage&mdash;law and ordinance costs, trees and shrubs, additional living expenses, contents, debris removal&mdash;can be interpreted as a statement that those categories are not part of the claim. The carrier may argue that by submitting a proof of loss limited to certain items, the insured represented that the loss was limited to those items. Whether this argument succeeds depends on the jurisdiction and the specific language of the proof of loss, but the argument is available to the carrier whenever the proof of loss is silent on a category of covered damage.
+        <strong>It can function as a waiver.</strong>{' '}This is the most dangerous aspect of the proof of loss, and the one least understood by policyholders. A proof of loss that does not include certain categories of damage&mdash;law and ordinance costs, trees and shrubs, additional living expenses, contents, debris removal&mdash;can be interpreted as a statement that those categories are not part of the claim. The carrier may argue that by submitting a proof of loss limited to certain items, the insured represented that the loss was limited to those items. Whether this argument succeeds depends on the jurisdiction and the specific language of the proof of loss, but the argument is available to the carrier whenever the proof of loss is silent on a category of covered damage.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">The Trap: Signing the Carrier&apos;s Pre-Filled Form</h2>
@@ -107,19 +107,19 @@ export default function Content() {
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Write &quot;PARTIAL&quot; on the form.</strong> Write it prominently&mdash;at the top of the first page, next to the amount, and above your signature. There should be no ambiguity about the fact that this proof of loss does not represent the insured&apos;s complete claim.
+        <strong>Write &quot;PARTIAL&quot; on the form.</strong>{' '}Write it prominently&mdash;at the top of the first page, next to the amount, and above your signature. There should be no ambiguity about the fact that this proof of loss does not represent the insured&apos;s complete claim.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Strike through inaccurate amounts.</strong> If the carrier&apos;s pre-filled number does not reflect your assessment of the loss&mdash;and it almost certainly does not, if the carrier has underpaid&mdash;draw a line through the carrier&apos;s number and write your own. If you do not yet know the full amount of the loss, write the amount you have documented to date and note that additional amounts are forthcoming.
+        <strong>Strike through inaccurate amounts.</strong>{' '}If the carrier&apos;s pre-filled number does not reflect your assessment of the loss&mdash;and it almost certainly does not, if the carrier has underpaid&mdash;draw a line through the carrier&apos;s number and write your own. If you do not yet know the full amount of the loss, write the amount you have documented to date and note that additional amounts are forthcoming.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Add qualifying language.</strong> Above your signature, add a notation such as: &quot;This proof of loss is submitted as a partial proof of loss only. The insured reserves the right to submit supplemental proofs of loss for additional amounts, including but not limited to law and ordinance coverage, trees/shrubs/landscaping, additional living expenses, contents, debris removal, and any other covered damages not yet quantified. Submission of this partial proof of loss does not constitute a waiver of any coverage or any right to claim additional amounts under the policy.&quot;
+        <strong>Add qualifying language.</strong>{' '}Above your signature, add a notation such as: &quot;This proof of loss is submitted as a partial proof of loss only. The insured reserves the right to submit supplemental proofs of loss for additional amounts, including but not limited to law and ordinance coverage, trees/shrubs/landscaping, additional living expenses, contents, debris removal, and any other covered damages not yet quantified. Submission of this partial proof of loss does not constitute a waiver of any coverage or any right to claim additional amounts under the policy.&quot;
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Identify excluded categories.</strong> If there are specific categories of coverage that are not addressed in the proof of loss, list them. Be explicit: &quot;This proof of loss does not include any claim for Other Structures, Loss of Use, law and ordinance costs under the Ordinance or Law endorsement, or trees, shrubs, plants, and landscaping under the dwelling coverage.&quot; The more specific you are about what is not included, the harder it is for the carrier to later argue that your silence on those items constituted a waiver.
+        <strong>Identify excluded categories.</strong>{' '}If there are specific categories of coverage that are not addressed in the proof of loss, list them. Be explicit: &quot;This proof of loss does not include any claim for Other Structures, Loss of Use, law and ordinance costs under the Ordinance or Law endorsement, or trees, shrubs, plants, and landscaping under the dwelling coverage.&quot; The more specific you are about what is not included, the harder it is for the carrier to later argue that your silence on those items constituted a waiver.
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">Why This Is Better Than Refusing to Sign</h3>
@@ -313,7 +313,7 @@ export default function Content() {
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Retain a Public Adjuster or an attorney before signing a proof of loss</strong> whenever:
+        <strong>Retain a Public Adjuster or an attorney before signing a proof of loss</strong>{' '}whenever:
       </p>
 
       <ul className="list-disc pl-6 mb-4 space-y-2">

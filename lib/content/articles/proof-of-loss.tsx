@@ -43,11 +43,20 @@ export default function Content() {
         When Is It Required?
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Most homeowner policies include a provision requiring the policyholder to submit a proof of
-        loss if the insurer requests it. The insurer typically sends you a blank form along with
-        instructions and a deadline. Not every claim requires a proof of loss. Insurers tend to
-        request them for larger or more complex claims, or when they want formal documentation on
-        the record.
+        Usually, when the insurance company asks for it. Many California property policies tie the
+        requirement to a request. The California FAIR Plan dwelling policy (CFP 00 01, 07/2017) says to
+        submit it &ldquo;within 60 days after we request,&rdquo; and the standard ISO homeowners form
+        (HO 00 03 05 11) says &ldquo;within 60 days after our request.&rdquo; Under that wording, if the
+        insurance company never asks, the 60 days never start.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        An insured can also submit a proof of loss without being asked. That is a different situation.
+        No request is being answered, and the question becomes what the insurance company has to do once
+        it receives the document. See{' '}
+        <Link href="/resources/strategic-proof-of-loss" className="text-[#2E74B5] hover:underline">
+          Strategic Proof of Loss
+        </Link>{' '}
+        for how that works, what it does not do, and the risks.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
@@ -57,15 +66,16 @@ export default function Content() {
         The proof of loss deadline depends on your specific policy language and the applicable
         law. The California Standard Fire Policy (Insurance Code &sect; 2071) calls for a signed
         and sworn proof of loss &ldquo;within 60 days after the loss, unless the time is extended
-        in writing by this company.&rdquo; Many homeowner policies are more generous and start
-        the 60 days when the insurance company <em>requests</em>{' '}the proof of loss. A policy may
-        be more favorable to the insured than the standard form. Insurance Code &sect; 2070.
+        in writing by this company.&rdquo; The &ldquo;after our request&rdquo; wording
+        described above is more favorable to the insured, which the law allows. Insurance Code
+        &sect; 2070.
         Always check your specific policy language.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         For a loss related to a declared state of emergency, the insurance company may not require
         proof of loss less than 100 days after the loss, and it must give additional three-month
-        extensions for good cause when the delay is beyond the insured&rsquo;s control. Insurance
+        extensions for good cause when an insured who is acting in good faith and with reasonable
+        diligence runs into a delay beyond the insured&rsquo;s control. Insurance
         Code &sect; 2051.5(b)(3).
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
@@ -148,7 +158,7 @@ export default function Content() {
       <CalloutBox variant="tip" title="Be Accurate, Not Conservative">
         <p>
           State the full amount of your claimed loss. Do not lowball yourself because you think the
-          insurer will negotiate. The proof of loss establishes the ceiling of what you are claiming.
+          insurance company will negotiate. The proof of loss records what you are claiming at that time.
           If you discover additional damage later, you can submit a supplemental proof of loss, but
           it is easier to get it right the first time.
         </p>
@@ -258,15 +268,15 @@ export default function Content() {
           <Link href="/resources/strategic-proof-of-loss" className="text-[#2E74B5] hover:underline">
             The Strategic Proof of Loss
           </Link>{' '}
-          &mdash; voluntarily filing a proof of loss even when the carrier has not asked, to start
-          the contractual payment clock and strengthen a bad-faith record.
+          &mdash; submitting a proof of loss when the insurance company has not asked: what it
+          triggers in California, what it does not, and why it is more popular in other states.
         </li>
       </ul>
 
       <p className="text-gray-700 leading-relaxed mb-4">
         If you are unsure how to complete a proof of loss or what amounts to claim, a licensed
-        Public Adjuster can prepare the document for you and ensure it accurately reflects the full
-        scope of your loss.
+        Public Adjuster can help you prepare the document and gather the support for the full scope of
+        your loss.
       </p>
 
       <CalloutBox variant="legal" title="Important Notice">
