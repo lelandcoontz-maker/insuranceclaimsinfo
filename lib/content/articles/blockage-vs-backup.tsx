@@ -629,6 +629,12 @@ export default function Content() {
           specific language of your policy controls, and you should consult an attorney experienced in
           property insurance coverage in your state.
         </p>
+        <p className="mt-2">
+          In <em>Kaufman v. State Farm Fire &amp; Casualty Co.</em> (9th Cir. 2024, unpublished), applying
+          Washington law, the court read a similar exclusion to reach any underground water, whatever its
+          source. The broken pipe there was outside the home, about seven feet from the foundation under a
+          patio, not within or beneath the home&apos;s slab. (<a href="https://cdn.ca9.uscourts.gov/datastore/memoranda/2024/07/23/23-35424.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the decision</a>.)
+        </p>
       </CalloutBox>
 
       {/* ================================================================ */}
