@@ -102,7 +102,7 @@ export default function Content() {
         How the Sub-Limit Works
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The defining feature of the water backup endorsement is that it almost always comes with
+        An important feature of the water backup endorsement is that it often comes with
         a <strong>sub-limit</strong> &mdash; a cap on the total amount the carrier will pay for
         a water backup loss, regardless of the actual damage. Common sub-limits range from
         $5,000 to $25,000, with $5,000 and $10,000 being the most typical on standard
@@ -430,8 +430,8 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Internal plumbing blockages that cause an overflow have traditionally been adjusted under the base
         policy as accidental discharge or overflow, but courts are divided. It&rsquo;s better to have the
-        endorsement, because then it doesn&rsquo;t become a question. Just keep in mind that it usually has
-        a limit, often $5,000 or $10,000.
+        endorsement, because then it doesn&rsquo;t become a question. Just keep in mind that it often has a limit,
+        such as $5,000 or $10,000.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The critical point is that the water backup endorsement is a specific coverage for a
