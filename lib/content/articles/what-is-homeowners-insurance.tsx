@@ -194,13 +194,13 @@ export default function Content() {
           cost, extended replacement cost, and guaranteed replacement cost framings.
         </li>
         <li>
-          <strong>Mandatory earthquake offer (Cal. Ins. Code &sect; 10089.7).</strong>
+          <strong>Mandatory earthquake offer (Cal. Ins. Code &sect; 10089.7).</strong>{' '}
           Residential carriers must offer earthquake coverage at issuance and renewal;
           earthquake coverage in California is typically written through the California
           Earthquake Authority (CEA, &sect; 10089 et seq.) or a private carrier.
         </li>
         <li>
-          <strong>California FAIR Plan (Cal. Ins. Code &sect; 10094.4 et seq.).</strong>
+          <strong>California FAIR Plan (Cal. Ins. Code &sect; 10094.4 et seq.).</strong>{' '}
           The insurer of last resort for properties unable to obtain admitted-market
           coverage. Increasingly relevant in California&apos;s current non-renewal environment.
         </li>

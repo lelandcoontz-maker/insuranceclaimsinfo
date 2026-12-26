@@ -311,7 +311,7 @@ export default function Content() {
         However, the Act of God defense has limits. If the natural event was foreseeable and the
         neighbor failed to take reasonable precautions, the defense fails. A windstorm that
         brings down a healthy, well-maintained tree is an Act of God. A windstorm that brings
-        down a dead, rotted tree that the neighbor knew was hazardous is <strong>not</strong>
+        down a dead, rotted tree that the neighbor knew was hazardous is <strong>not</strong>{' '}
         an Act of God &mdash; it is negligence compounded by a natural event.
       </p>
 

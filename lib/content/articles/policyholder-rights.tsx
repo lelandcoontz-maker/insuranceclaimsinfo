@@ -231,7 +231,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         California law provides an important protection: the insurer generally cannot deny
         a claim for a technical policy violation (late notice, late proof of loss, missed
-        deadline) unless they can prove the violation actually <strong>prejudiced</strong>
+        deadline) unless they can prove the violation actually <strong>prejudiced</strong>{' '}
         them &mdash; meaning it caused a real, material disadvantage in investigating or
         paying the claim.
       </p>

@@ -351,7 +351,7 @@ export default function Content() {
         insurer in a marijuana grow operation case, primarily on the criminal-acts exclusion.
         The court treated the tenant&rsquo;s intentional drug activity as falling within the
         policy&rsquo;s exclusion for illegal acts rather than within vandalism coverage. The
-        reasoning has been criticized by other courts and is at odds with the <em>Herod</em>
+        reasoning has been criticized by other courts and is at odds with the <em>Herod</em>{' '}
         principle that intent to damage can be inferred from the act.
       </p>
 
@@ -457,7 +457,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Carriers sometimes argue that the tenant&rsquo;s drug activity constituted an
         &ldquo;increase in hazard&rdquo; that the landlord knew or should have known about, which
-        voids coverage. This argument requires the carrier to prove that the <em>landlord</em>
+        voids coverage. This argument requires the carrier to prove that the <em>landlord</em>{' '}
         had knowledge of the increased hazard &mdash; and most landlords have no
         idea their tenants are manufacturing drugs. Without evidence that the landlord knew of
         and permitted the drug activity, the increase-in-hazard defense fails.

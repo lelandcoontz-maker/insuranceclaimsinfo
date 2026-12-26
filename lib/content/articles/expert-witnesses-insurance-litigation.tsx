@@ -509,7 +509,7 @@ export default function Content() {
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         Before deposing the carrier&rsquo;s expert, research their litigation history through
-        PACER (federal) and state court online dockets. Search for prior <em>Daubert</em>
+        PACER (federal) and state court online dockets. Search for prior <em>Daubert</em>{' '}
         challenges, motions to exclude, and judicial opinions criticizing their methodology.
         Trial lawyer association databases also track expert challenge histories. An expert
         previously excluded is significantly more vulnerable to exclusion again, especially

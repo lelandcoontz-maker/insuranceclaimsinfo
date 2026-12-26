@@ -175,7 +175,7 @@ export default function Content() {
         pays for the additional costs of rebuilding to comply with current building codes when
         those codes have changed since your home was originally built. Under the standard ISO
         endorsement (HO 04 77 for homeowners, CP 04 05 for commercial), the coverage has three
-        components: <strong>Coverage A (Loss to the Undamaged Portion of the Building)</strong>
+        components: <strong>Coverage A (Loss to the Undamaged Portion of the Building)</strong>{' '}
         pays for the loss in value of the undamaged portion of a building that must be
         demolished to comply with code; <strong>Coverage B (Demolition Cost)</strong> pays for
         the cost of demolishing the undamaged portion; and <strong>Coverage C (Increased Cost

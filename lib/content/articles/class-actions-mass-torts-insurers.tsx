@@ -588,7 +588,7 @@ export default function Content() {
         the court system, and to waive their right to participate in class actions.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>The legal landscape:</strong> In <em>AT&amp;T Mobility LLC v. Concepcion</em>
+        <strong>The legal landscape:</strong> In <em>AT&amp;T Mobility LLC v. Concepcion</em>{' '}
         (2011), the U.S. Supreme Court held that the Federal Arbitration Act (FAA) preempts state
         laws that prohibit class action waivers in arbitration agreements. This overruled
         California&rsquo;s prior rule from <em>Discover Bank v. Superior Court</em> (2005), which

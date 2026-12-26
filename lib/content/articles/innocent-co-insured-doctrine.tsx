@@ -177,7 +177,7 @@ export default function Content() {
         The standard ISO HO-3 homeowner&rsquo;s policy excludes coverage for loss &ldquo;caused
         intentionally by or at the direction of an insured.&rdquo; Note the use of &ldquo;an
         insured&rdquo; &mdash; the indefinite article. This language is broader than &ldquo;the
-        insured&rdquo; or &ldquo;you.&rdquo; It can be read to mean that if <em>any</em>
+        insured&rdquo; or &ldquo;you.&rdquo; It can be read to mean that if <em>any</em>{' '}
         insured intentionally causes the loss, coverage is excluded for <em>all</em> insureds.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
@@ -240,7 +240,7 @@ export default function Content() {
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         This is the provision that the innocent co-insured&rsquo;s advocate must find and
-        use. Most homeowner policies contain a <strong>severability of interests clause</strong>
+        use. Most homeowner policies contain a <strong>severability of interests clause</strong>{' '}
         (sometimes called a &ldquo;separation of insureds&rdquo; clause). The standard ISO
         language reads: &ldquo;This insurance applies separately to each insured. This
         condition shall not increase our limit of liability for any one occurrence.&rdquo;
@@ -404,7 +404,7 @@ export default function Content() {
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
         In jurisdictions that allow the innocent co-insured to recover, the recovery is
-        typically limited to the innocent party&rsquo;s <strong>proportional share</strong>
+        typically limited to the innocent party&rsquo;s <strong>proportional share</strong>{' '}
         of the insured property &mdash; often called the &ldquo;moiety&rdquo; (a legal term
         meaning &ldquo;half&rdquo; or &ldquo;proportional share&rdquo;). The innocent
         co-insured does not recover the full policy limits. They recover only the portion

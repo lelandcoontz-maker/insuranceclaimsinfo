@@ -1653,7 +1653,7 @@ export default function Content() {
         (not covered). How much of the damage was caused by the storm versus pre-existing
         deterioration? The insurer will argue this is a &ldquo;causation&rdquo; question
         outside the panel&rsquo;s authority. The policyholder may argue it is an
-        &ldquo;amount&rdquo; question — the panel is determining the amount of <em>storm</em>
+        &ldquo;amount&rdquo; question — the panel is determining the amount of <em>storm</em>{' '}
         damage, which requires evaluating what was caused by the storm.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">

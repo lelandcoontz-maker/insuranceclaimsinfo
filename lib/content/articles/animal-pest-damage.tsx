@@ -198,7 +198,7 @@ export default function Content() {
         <p>
           The distinction matters for coverage purposes. An insurer that denies raccoon damage
           as &ldquo;animal damage&rdquo; is framing the claim incorrectly. Raccoon
-          contamination is a <strong>health hazard requiring professional remediation</strong>
+          contamination is a <strong>health hazard requiring professional remediation</strong>{' '}
           &mdash; comparable to mold, sewage, or other biohazard conditions. The cost of proper
           raccoon remediation &mdash; hygienist assessment, full insulation removal, structural
           decontamination, and HVAC inspection &mdash; can easily reach $15,000 to $40,000 or

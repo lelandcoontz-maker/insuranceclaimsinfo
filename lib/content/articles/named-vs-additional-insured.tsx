@@ -365,7 +365,7 @@ export default function Content() {
           they should also be listed as named insureds.
         </li>
         <li>
-          <strong>The individual is the named insured, but the trust owns the property.</strong>
+          <strong>The individual is the named insured, but the trust owns the property.</strong>{' '}
           The policy lists &ldquo;John Smith&rdquo; as the named insured, but title to the property
           is held by the trust. This creates a potential{' '}
           <Link href="/resources/insurable-interest" className="text-[#2E74B5] underline hover:text-blue-900">

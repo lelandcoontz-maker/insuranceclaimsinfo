@@ -259,7 +259,7 @@ export default function Content() {
         &sect; 340.1, as amended by AB 218 (2019), provides one of the nation&rsquo;s longest
         statutes of limitations for childhood sexual assault claims: an action may be commenced
         up to the plaintiff&rsquo;s 40th birthday (22 years from the age of majority), or within
-        5 years of discovering that a psychological injury or illness was caused by the abuse,
+        5 years of discovering that a psychological injury or illness was caused by the abuse,{' '}
         <em>whichever is later</em>. AB 218 also opened a three-year revival window for
         otherwise time-barred claims that closed December 31, 2022. The practical effect is
         that claims can surface decades after the abuse occurred.

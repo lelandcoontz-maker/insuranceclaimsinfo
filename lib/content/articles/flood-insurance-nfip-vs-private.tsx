@@ -39,7 +39,7 @@ export default function Content() {
       <CalloutBox variant="important" title="The Single Most Misunderstood Issue in Flood Insurance">
         <p>
           Many private flood insurance carriers use policy language that is identical or nearly
-          identical to the NFIP&rsquo;s <strong>Standard Flood Insurance Policy (SFIP)</strong>
+          identical to the NFIP&rsquo;s <strong>Standard Flood Insurance Policy (SFIP)</strong>{' '}
           form. This leads many policyholders, adjusters, and even attorneys to assume that the
           same federal rules apply. <strong>They do not.</strong> A private flood policy &mdash;
           even one that copies the NFIP form word for word &mdash; is adjusted and litigated under{' '}
@@ -336,7 +336,7 @@ export default function Content() {
           Superior Court, where jury trials are available and state procedural rules apply
         </li>
         <li>
-          <strong>Attorney&rsquo;s fees</strong> &mdash; under <em>Brandt v. Superior Court</em>
+          <strong>Attorney&rsquo;s fees</strong> &mdash; under <em>Brandt v. Superior Court</em>{' '}
           (1985) 37 Cal.3d 813, attorney&rsquo;s fees incurred to obtain the policy benefits
           wrongfully withheld by the insurer are recoverable as a component of tort damages in a
           first-party bad-faith case

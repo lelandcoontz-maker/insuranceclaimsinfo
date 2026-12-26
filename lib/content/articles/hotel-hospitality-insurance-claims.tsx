@@ -113,7 +113,7 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The standard business income coverage form does not automatically cover this ramp-up
-        period. What does cover it is the <strong>Extended Period of Indemnity</strong>
+        period. What does cover it is the <strong>Extended Period of Indemnity</strong>{' '}
         endorsement (ISO CP 15 56 or equivalent). This endorsement extends business income
         coverage beyond the period of restoration for a specified number of days &mdash;
         typically 30, 60, 90, 180, or 365 days &mdash; to allow the business to return to

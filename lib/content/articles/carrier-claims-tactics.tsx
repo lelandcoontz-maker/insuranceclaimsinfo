@@ -765,7 +765,7 @@ export default function Content() {
           stall indefinitely.
         </li>
         <li>
-          <strong>File a complaint with the California Department of Insurance</strong>
+          <strong>File a complaint with the California Department of Insurance</strong>{' '}
           &mdash; Regulatory complaints create a record and can trigger market conduct
           examinations. One complaint may not change a carrier&rsquo;s behavior, but a
           pattern of complaints absolutely will.

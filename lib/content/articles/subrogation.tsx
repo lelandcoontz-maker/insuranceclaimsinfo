@@ -165,7 +165,7 @@ export default function Content() {
         Here is where this becomes a real problem. Every legal claim has a{' '}
         <Link href="/resources/california-claim-deadlines" className="text-[#2E74B5] hover:underline">
           statute of limitations
-        </Link>
+        </Link>{' '}
         &mdash; a deadline after which you lose the right to sue. In California, the statute of
         limitations for property damage caused by negligence is generally three years from the
         date of injury (California Code of Civil Procedure &sect; 338(b)). For breach of contract,

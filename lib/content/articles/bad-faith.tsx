@@ -284,7 +284,7 @@ export default function Content() {
 
       <CalloutBox variant="important" title="Two Key Principles Most Policyholders Get Wrong">
         <p className="mb-2">
-          <strong>1. Regulatory or statutory violations do not automatically equal bad faith.</strong>
+          <strong>1. Regulatory or statutory violations do not automatically equal bad faith.</strong>{' '}
           An insurance company could violate numerous regulations on a claim that is ultimately
           <em> not covered</em> by the policy at all &mdash; and if there is no coverage, there is
           generally no bad faith, regardless of how many procedural rules were broken. Bad faith is
@@ -296,7 +296,7 @@ export default function Content() {
           cannot stand where the underlying loss was not covered in the first place.
         </p>
         <p className="mb-2">
-          <strong>2. Bad faith can exist even without any regulatory or statutory violation.</strong>
+          <strong>2. Bad faith can exist even without any regulatory or statutory violation.</strong>{' '}
           An insurer can follow every procedural rule, hit every deadline, send every required letter
           &mdash; and still act in bad faith by, for example, offering an unreasonably low settlement
           with no rational basis on a clearly covered claim.
@@ -509,7 +509,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
         <li>
-          <strong>Judicial:</strong> In <em>Aliff v. California FAIR Plan Association</em>
+          <strong>Judicial:</strong> In <em>Aliff v. California FAIR Plan Association</em>{' '}
           (L.A. Super. Ct., June 24, 2025) (Case No. 21STCV20095), the Los Angeles Superior
           Court granted in part the plaintiff&rsquo;s motion for summary adjudication, holding
           that the &ldquo;permanent physical change&rdquo; language provided less coverage

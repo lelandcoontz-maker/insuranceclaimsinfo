@@ -740,7 +740,7 @@ export default function Content() {
         1991) 952 F.2d 1551, applying California law to waiver of policy defenses; and the
         line of CA cases on insurer waiver of denials), though it is important to note that
         California courts will not allow waiver or estoppel to <em>create</em> coverage that
-        does not exist under the policy (see <em>Waller v. Truck Insurance Exchange, Inc.</em>
+        does not exist under the policy (see <em>Waller v. Truck Insurance Exchange, Inc.</em>{' '}
         (1995) 11 Cal.4th 1). The argument is most powerful when the issue is a policy
         condition or defense that the insurer knew of and slept on, rather than an attempt
         to extend coverage to a wholly uncovered risk.

@@ -94,7 +94,7 @@ export default function Content() {
         otherwise remove the restrictive language and deposit the check without it operating
         as an accord and satisfaction. <strong>Cal. Civ. Code &sect; 1526(b)</strong> provides
         a related safe harbor when the creditor protests in writing, reserving rights. The
-        UCC accord-and-satisfaction rule lives in <strong>Cal. Com. Code &sect; 3311</strong>
+        UCC accord-and-satisfaction rule lives in <strong>Cal. Com. Code &sect; 3311</strong>{' '}
         and is narrower than many carriers seem to assume. The legal effectiveness of
         restrictive endorsement language is fact-specific, and its mere presence on a check
         does not automatically create a binding settlement in California.

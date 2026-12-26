@@ -135,21 +135,21 @@ export default function Content() {
           physical and emotional toll of a prolonged dispute.
         </li>
         <li>
-          <strong>Pressuring elderly policyholders to accept inadequate settlements</strong>
+          <strong>Pressuring elderly policyholders to accept inadequate settlements</strong>{' '}
           &mdash; Using high-pressure tactics, artificial deadlines, or implied threats that the
           claim will be denied entirely unless the policyholder accepts a lowball offer. This is
           particularly egregious when directed at someone who may be isolated, ill, or
           recovering from a loss.
         </li>
         <li>
-          <strong>Confusing or misleading elderly policyholders about their rights</strong>
+          <strong>Confusing or misleading elderly policyholders about their rights</strong>{' '}
           &mdash; Burying important information in complex correspondence, using technical jargon
           to obscure what is happening, or failing to clearly explain the basis for a claim
           decision. When this conduct is directed at an elderly policyholder, it can constitute
           financial abuse.
         </li>
         <li>
-          <strong>Using complicated processes designed to frustrate the claimant</strong>
+          <strong>Using complicated processes designed to frustrate the claimant</strong>{' '}
           &mdash; Requiring multiple forms, repeated submissions of documentation already
           provided, unnecessary examinations under oath, or other procedural obstacles that
           serve no legitimate purpose but are designed to wear down the policyholder until they
@@ -357,7 +357,7 @@ export default function Content() {
         under W&amp;I Code &sect; 15610.57, distinguishing it from professional negligence
         and discussing the standard for enhanced &sect; 15657 remedies in a custodial-care
         context. The &ldquo;responsible for meeting basic needs&rdquo; formulation that
-        appears in <em>Covenant Care</em> tracks the statutory definition of <em>neglect</em>
+        appears in <em>Covenant Care</em> tracks the statutory definition of <em>neglect</em>{' '}
         in &sect; 15610.57 specifically &mdash; it is not a universal element of every elder
         abuse claim. <em>Financial</em> abuse claims under &sect; 15610.30 follow that
         statute&rsquo;s separate elements (taking, secreting, appropriating, obtaining, or
@@ -388,7 +388,7 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         In <em>Das v. Bank of America, N.A.</em> (2010) 186 Cal.App.4th 727, the court
-        addressed what constitutes &ldquo;wrongful use&rdquo; under &sect; 15610.30. <em>Das</em>
+        addressed what constitutes &ldquo;wrongful use&rdquo; under &sect; 15610.30. <em>Das</em>{' '}
         is a defense-oriented decision that <em>limits</em> financial elder abuse liability for
         neutral financial intermediaries: it held that routine, authorized banking transactions
         do not constitute &ldquo;wrongful use&rdquo; absent evidence that the defendant

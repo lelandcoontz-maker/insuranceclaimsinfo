@@ -180,7 +180,7 @@ export default function Content() {
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Displacement, and therefore additional living expenses.</strong>
+        <strong>Displacement, and therefore additional living expenses.</strong>{' '}
         This is where the method choice touches the policy most directly. An ozone
         protocol that requires the home to be vacated and sealed adds displacement
         time by definition &mdash; the household cannot be present while the machine
@@ -424,7 +424,7 @@ export default function Content() {
         smoke work. The realistic win is not a finding that a carrier used the
         &ldquo;wrong&rdquo; machine. Ozone and hydroxyl are both legitimate tools,
         and reasonable professionals choose between them based on the loss in front of
-        them. The realistic win is a <em>corrected scope on re-evaluation</em>
+        them. The realistic win is a <em>corrected scope on re-evaluation</em>{' '}
         &mdash; a scope that matches the method to occupancy and materials, that treats
         deodorization as one step alongside cleaning, sealing, HVAC work, and source
         removal, and that addresses contents and structure as the distinct problems

@@ -104,7 +104,7 @@ export default function AboutPage() {
               dominates the property insurance industry. From there I moved into catastrophe
               adjusting as an <strong>independent insurance adjuster</strong>, deployed to major
               disasters across the country and internationally — <strong>Hurricanes Katrina,
-              Rita, Ike, Sandy, Harvey, and Irma</strong>, numerous California wildfires,
+              Rita, Ike, Sandy, Harvey, and Irma</strong>, numerous California wildfires,{' '}
               <strong>Hurricane Odile</strong> in Mexico, and the <strong>Christchurch earthquake</strong> in
               New Zealand. I wrote estimates, inspected losses, and negotiated settlements on
               behalf of the carriers. That experience — from the contractor side and the carrier

@@ -1091,7 +1091,7 @@ export default function Content() {
         <li>
           <strong>&ldquo;Reside&rdquo; is ambiguous.</strong> The policy does not define
           &ldquo;reside,&rdquo; creating ambiguity that must be construed against the insurer
-          under <em>contra proferentem</em>. <em>Dean v. Tower</em>, 19 N.Y.3d 704 (2012), and
+          under <em>contra proferentem</em>. <em>Dean v. Tower</em>, 19 N.Y.3d 704 (2012), and{' '}
           <em>Lundquist v. Allstate</em>, 314 Ill. App. 3d 240 (1st Dist. 2000), are leading
           authorities on this point in the residence-premises context.
         </li>

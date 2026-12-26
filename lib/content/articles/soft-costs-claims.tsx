@@ -289,7 +289,7 @@ export default function Content() {
           time managing the project.
         </li>
         <li>
-          <strong>&ldquo;You have not demonstrated the need for supervision.&rdquo;</strong>
+          <strong>&ldquo;You have not demonstrated the need for supervision.&rdquo;</strong>{' '}
           Every multi-trade construction project requires supervision. The need is inherent in
           the scope of work. You do not need to separately &ldquo;demonstrate&rdquo; why a
           project involving framing, electrical, plumbing, HVAC, drywall, paint, and flooring

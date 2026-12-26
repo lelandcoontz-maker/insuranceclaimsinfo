@@ -84,14 +84,14 @@ export default function Content() {
 
       <CalloutBox variant="important" title="Two Key Principles Most Policyholders Get Wrong">
         <p className="mb-2">
-          <strong>1. Regulatory or statutory violations do not automatically equal bad faith.</strong>
+          <strong>1. Regulatory or statutory violations do not automatically equal bad faith.</strong>{' '}
           An insurance company could violate numerous regulations on a claim that is ultimately{' '}
           <em>not covered</em> by the policy at all — and if there is no coverage, there is generally
           no bad faith, regardless of how many procedural rules were broken. Bad faith is about
           unreasonable conduct in handling a claim the insurer owed in the first place.
         </p>
         <p className="mb-2">
-          <strong>2. Bad faith can exist even without any regulatory or statutory violation.</strong>
+          <strong>2. Bad faith can exist even without any regulatory or statutory violation.</strong>{' '}
           An insurer can follow every procedural rule, hit every deadline, send every required letter
           — and still act in bad faith by, for example, offering an unreasonably low settlement with
           no rational basis on a clearly covered claim.
@@ -676,7 +676,7 @@ export default function Content() {
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">Explanation</h3>
       <p className="text-gray-700 leading-relaxed mb-3">
         The <strong>15-day response rule</strong> (&sect; 2695.5(b)) is one of the most
-        frequently violated and most useful regulations. It applies to <em>every</em>
+        frequently violated and most useful regulations. It applies to <em>every</em>{' '}
         communication from a claimant that reasonably suggests a response is expected. Each
         email, letter, or voicemail that asks a question, requests information, or submits
         documentation may trigger the 15-calendar-day response obligation. Continued

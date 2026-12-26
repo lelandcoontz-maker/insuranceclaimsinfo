@@ -343,7 +343,7 @@ export default function Content() {
           ask that the insurer direct communications to them instead.
         </li>
         <li>
-          <strong>The policyholder&rsquo;s age combined with behavioral indicators</strong>
+          <strong>The policyholder&rsquo;s age combined with behavioral indicators</strong>{' '}
           &mdash; While age alone does not establish incapacity, age combined with any of the
           above behavioral indicators creates a reasonable basis to suspect cognitive decline.
           An 85-year-old policyholder who suddenly begins making erratic coverage decisions

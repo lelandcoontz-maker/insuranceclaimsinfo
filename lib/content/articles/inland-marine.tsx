@@ -239,7 +239,7 @@ export default function Content() {
         agree on the value when the policy is written. This eliminates{' '}
         <Link href="/resources/coinsurance-penalty" className="text-[#2E74B5] underline">
           coinsurance penalties
-        </Link>
+        </Link>{' '}
         &mdash; a common problem in standard commercial property policies.
       </p>
 

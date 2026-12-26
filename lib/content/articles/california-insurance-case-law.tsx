@@ -620,7 +620,7 @@ export default function Content() {
         <strong>The Holding:</strong> After the panel issued its award &mdash; which segregated
         the disputed value of interior painting from the other items &mdash; the trial court
         entered a money judgment for the entire amount. The Court of Appeal <strong>vacated that
-        judgment</strong>, holding that under <strong>Code of Civil Procedure &sect; 1287.4</strong>
+        judgment</strong>, holding that under <strong>Code of Civil Procedure &sect; 1287.4</strong>{' '}
         a judgment confirming an appraisal award must <strong>conform to the award</strong>. The
         award fixed values but did not resolve liability for the disputed item, so a judgment for
         the full sum did not match what the panel actually decided. Appraisal remains a
@@ -651,7 +651,7 @@ export default function Content() {
         assign a value to every item on the insured&rsquo;s scope of loss</strong> regardless of
         whether an inspection showed the item was undamaged or never existed. A panel values the
         loss; it cannot be forced to put a number on items a simple inspection shows were not
-        damaged or were never there. The court also explained that while parties <em>may</em>
+        damaged or were never there. The court also explained that while parties <em>may</em>{' '}
         agree to appraise a loss that involves coverage, causation, or interpretation disputes,
         the award in that situation should show that the panel decided only the dollar value and
         did not resolve those legal questions. Like any appraisal award, the result is enforceable
@@ -704,7 +704,7 @@ export default function Content() {
         <strong>Significance:</strong> <em>Sharma</em> keeps the appraisal panel in its lane:
         valuing the loss, not adjudicating what was or was not lost. That line &mdash; between
         &ldquo;how much is it worth&rdquo; and &ldquo;did this item exist, and what is it&rdquo;
-        &mdash; is exactly where panels overreach. Separately, and as a matter of <em>current</em>
+        &mdash; is exactly where panels overreach. Separately, and as a matter of <em>current</em>{' '}
         law rather than anything decided in 1984, because appraisal is treated like arbitration the
         neutral umpire today is subject to the disclosure duties the Legislature later adopted for
         arbitrators (CCP &sect; 1281.9, effective 2002, and the Judicial Council&rsquo;s ethics
@@ -836,7 +836,7 @@ export default function Content() {
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         <em>Doan</em> answers a question that comes up constantly in practice: does a
-        policyholder have to complete appraisal before going to court over <em>how</em>
+        policyholder have to complete appraisal before going to court over <em>how</em>{' '}
         the insurance company is calculating depreciation? The Court of Appeal answered
         no.
       </p>

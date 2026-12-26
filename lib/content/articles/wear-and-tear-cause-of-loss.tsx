@@ -240,7 +240,7 @@ export default function Content() {
           In <strong><em>Julian v. Hartford Underwriters Ins. Co.</em></strong> (2005) 35
           Cal.4th 747, the California Supreme Court restated the EPC doctrine but, on the
           facts before it, <em>enforced</em> the carrier&rsquo;s exclusion &mdash; illustrating
-          that the manifestation-versus-distinct-peril line is fact-specific. <em>Julian</em>
+          that the manifestation-versus-distinct-peril line is fact-specific. <em>Julian</em>{' '}
           is often cited for the general EPC framework, but the case&rsquo;s actual outcome
           went the carrier&rsquo;s way on its facts.
         </li>

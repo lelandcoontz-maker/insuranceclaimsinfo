@@ -659,7 +659,7 @@ export default function Content() {
           Farmers</em> (2024) held that personal meth use is not vandalism.
         </li>
         <li>
-          <strong>Michigan</strong> &mdash; unfavorable. <em>K.V.G. Properties v. Westfield</em>
+          <strong>Michigan</strong> &mdash; unfavorable. <em>K.V.G. Properties v. Westfield</em>{' '}
           (2017) rejected the vandalism characterization for marijuana operations.
         </li>
       </ul>

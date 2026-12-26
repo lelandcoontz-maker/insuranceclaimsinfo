@@ -646,7 +646,7 @@ export default function Content() {
         <li>
           <strong><em>Contra proferentem</em>:</strong> The ambiguity in &ldquo;reside&rdquo;
           &mdash; which is not defined in the policy &mdash; must be resolved in favor of
-          coverage. <em>Dean v. Tower</em> (N.Y. 2012) and <em>Lundquist v. Allstate</em>
+          coverage. <em>Dean v. Tower</em> (N.Y. 2012) and <em>Lundquist v. Allstate</em>{' '}
           (Ill. 2000) both turned on this principle.
         </li>
         <li>
@@ -662,7 +662,7 @@ export default function Content() {
         <li>
           <strong>Standard Fire Policy conformity:</strong> In states that require conformity
           with the Standard Fire Policy, the &ldquo;residence premises&rdquo; requirement may
-          be more restrictive than the statutory framework allows. <em>Shank v. Safeco</em>
+          be more restrictive than the statutory framework allows. <em>Shank v. Safeco</em>{' '}
           (S.D. W. Va. 2016) is the leading authority on this argument.
         </li>
         <li>

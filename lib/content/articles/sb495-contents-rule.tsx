@@ -37,7 +37,7 @@ export default function Content() {
           $250,000 floor.
         </li>
         <li>
-          <strong>The 100-day proof-of-loss minimum &mdash; Ins. Code &sect; 2051.5(b)(3)(A).</strong>
+          <strong>The 100-day proof-of-loss minimum &mdash; Ins. Code &sect; 2051.5(b)(3)(A).</strong>{' '}
           For losses related to a state of emergency as defined by Gov. Code &sect; 8558,
           the insurer cannot require the insured to provide proof of loss less than 100 days
           after the loss.

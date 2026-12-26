@@ -261,7 +261,7 @@ export default function Content() {
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The California Supreme Court in <em>Tunkl v. Regents of University of California</em>
+        The California Supreme Court in <em>Tunkl v. Regents of University of California</em>{' '}
         (1963) 60 Cal.2d 92 established factors for determining when an exculpatory clause
         violates public policy, including whether the party seeking exculpation performs a
         service of great public importance and holds a decisive advantage in bargaining power.

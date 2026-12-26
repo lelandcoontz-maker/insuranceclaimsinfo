@@ -144,7 +144,7 @@ export default function Content() {
           have to sue and relitigate the same arguments. The California Department of Insurance,
           however, has stepped in independently: in <strong>May 2025</strong> Commissioner Lara
           sent a formal legal directive deeming the FAIR Plan&apos;s &ldquo;permanent damage&rdquo;
-          smoke-restriction language unlawful and unenforceable, and on <strong>July 31, 2025</strong>
+          smoke-restriction language unlawful and unenforceable, and on <strong>July 31, 2025</strong>{' '}
           the Department filed an Order to Show Cause and proposed cease-and-desist order, with
           potential penalties of up to $10,000 per violation. The Department&apos;s underlying
           market-conduct examination of FAIR Plan claim handling from January 2017 through March
@@ -247,7 +247,7 @@ export default function Content() {
           its practical effect is to prevent insurers from using ACC clauses to deny coverage for
           mudslide and debris-flow damage that follows a covered wildfire. The California
           Department of Insurance issued a Formal Notice on Proximate Cause in 2018 and, after
-          the January 2025 Los Angeles wildfires, issued <strong>Bulletin 2025-3</strong>
+          the January 2025 Los Angeles wildfires, issued <strong>Bulletin 2025-3</strong>{' '}
           (February 4, 2025) reminding insurers of their obligations under the efficient-
           proximate-cause doctrine and &sect; 530.5.
         </p>
@@ -520,7 +520,7 @@ export default function Content() {
           Planet&rsquo;s COVID-19 business-interruption claim, finding that the virus&rsquo;s
           presence on premises did not impair the property as property.) Judge Rice applied
           the same <em>Another Planet</em> standard in the FAIR Plan case and reached the
-          opposite result on the smoke-damage facts: smoke contamination of a home <em>does</em>
+          opposite result on the smoke-damage facts: smoke contamination of a home <em>does</em>{' '}
           impair the property as property, even when the alteration is microscopic.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">

@@ -515,7 +515,7 @@ export default function Content() {
           process or appraisal.
         </li>
         <li>
-          <strong>Preserve every document from the policy procurement process.</strong>
+          <strong>Preserve every document from the policy procurement process.</strong>{' '}
           Applications, proposals, agent correspondence, coverage comparisons, marketing
           materials, and declarations pages from every policy period are all relevant.
         </li>

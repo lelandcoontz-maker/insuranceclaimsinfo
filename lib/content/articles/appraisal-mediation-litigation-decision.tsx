@@ -571,7 +571,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The timing of an appraisal demand is one of the most consequential strategic decisions in
         an insurance dispute. Invoke it too early and you may forfeit leverage. Invoke it too late
-        and you may lose the right entirely under the <em>Saint Agnes</em> / <em>Quach</em>
+        and you may lose the right entirely under the <em>Saint Agnes</em> / <em>Quach</em>{' '}
         litigation-conduct waiver framework.
       </p>
 

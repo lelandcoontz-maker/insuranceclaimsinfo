@@ -35,7 +35,7 @@ export default function Content() {
         wine industry, and it is one of the least understood from an insurance perspective. The
         damage is invisible. The vines survive. The loss is entirely in the crop &mdash; grapes
         that look normal but are chemically contaminated. And the insurance coverage depends
-        entirely on <em>when</em> in the production cycle the smoke exposure occurred and
+        entirely on <em>when</em> in the production cycle the smoke exposure occurred and{' '}
         <em>where</em> the grapes are when the claim is filed.
       </p>
 
@@ -189,7 +189,7 @@ export default function Content() {
         Stage 3: Juice and Must (In Fermentation)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Once the grapes are crushed, the resulting juice and must are in process &mdash;
+        Once the grapes are crushed, the resulting juice and must are in process &mdash;{' '}
         <strong>stock in process</strong> under a commercial property policy. At this stage,
         the smoke taint is still hidden. The free volatile phenols are bound to sugars and
         will not be released until fermentation progresses. If the winemaker discovers during
@@ -210,7 +210,7 @@ export default function Content() {
         Stage 4: Finished Wine (In Barrel or Bottle)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Finished wine in barrels or bottles is <strong>business personal property</strong>
+        Finished wine in barrels or bottles is <strong>business personal property</strong>{' '}
         or <strong>finished stock</strong> under the winery&rsquo;s commercial property
         policy. If smoke taint is discovered in wine that has already been barreled, the
         loss is to finished inventory. The valuation question shifts: the loss is not the
@@ -226,7 +226,7 @@ export default function Content() {
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
         Smoke taint valuation is contentious because the loss is not the destruction of property
-        &mdash; the grapes and the wine physically exist &mdash; but the <em>loss of value</em>
+        &mdash; the grapes and the wine physically exist &mdash; but the <em>loss of value</em>{' '}
         due to contamination. The grapes or wine may still have some residual value (tainted
         grapes can sometimes be sold for distillation at a fraction of wine grape prices), which
         the insurer will deduct from the claim.

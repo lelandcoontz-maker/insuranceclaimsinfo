@@ -285,7 +285,7 @@ export default function Content() {
         policy, the prior owner&rsquo;s vacancy period <em>did</em> count. New Packing argued
         that West Bend should be estopped from enforcing the exclusion because it had the
         opportunity to inspect the property before issuing the policy and could have either
-        declined to insure it or charged an additional premium. The court <strong>rejected</strong>
+        declined to insure it or charged an additional premium. The court <strong>rejected</strong>{' '}
         that estoppel argument, holding that an insurer&rsquo;s opportunity to inspect or its
         knowledge that a building might be vacant does not, by itself, create estoppel or waive
         a clear vacancy exclusion. The vandalism-at-vacant-building exclusion was enforceable,
@@ -444,7 +444,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Prior owner vacancy:</strong> The Illinois appellate court in{' '}
-          <em>West Bend Mutual</em> counted prior owner vacancy retrospectively <em>and</em>
+          <em>West Bend Mutual</em> counted prior owner vacancy retrospectively <em>and</em>{' '}
           enforced the vacancy/vandalism exclusion against the new owner, rejecting estoppel
           arguments based on the insurer&rsquo;s failure to inspect. Other states may reach
           different conclusions depending on their estoppel doctrines and how strictly they

@@ -723,7 +723,7 @@ export default function Content() {
         <em>Burgess</em>, <em>Mazzocki</em>, and <em>Windridge</em> each applied the{' '}
         <em>reasonably likely</em> standard to its own facts, and each treated the need for
         multiple trades as strong <em>evidence</em> that
-        general contractor services are reasonably necessary &mdash; evidence, not a threshold.
+        general contractor services are reasonably necessary &mdash; evidence, not a threshold.{' '}
         <em>Trinidad</em> said so expressly: no mechanical count of trades decides the question.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">

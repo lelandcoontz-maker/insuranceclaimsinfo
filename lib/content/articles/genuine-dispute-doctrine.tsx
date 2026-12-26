@@ -464,7 +464,7 @@ export default function Content() {
         testimony does not automatically insulate an insurer from a bad faith claim where bias
         in the investigation is plausibly alleged. The decision in <em>Bosetti</em> (2009),
         discussed above, expressly disagreed with any reading of <em>Brehm</em> that would
-        impose a subjective-good-faith requirement separate from objective reasonableness.
+        impose a subjective-good-faith requirement separate from objective reasonableness.{' '}
         <em>Brehm</em> is best read narrowly &mdash; as a pleading-stage holding that survived
         demurrer where bias was alleged, not a merits ruling on the genuine dispute doctrine.
       </p>
@@ -673,7 +673,7 @@ export default function Content() {
         motion or a motion in limine to first explain why it denied the claim, plaintiff
         attorneys argue that delay undercuts &mdash; and can forfeit &mdash; the genuine dispute
         defense. The defense requires that the
-        insurer&rsquo;s position was reasonable <em>at the time of the coverage decision</em>
+        insurer&rsquo;s position was reasonable <em>at the time of the coverage decision</em>{' '}
         &mdash; not that the insurer&rsquo;s lawyers can construct a reasonable-sounding
         argument years later.
       </p>

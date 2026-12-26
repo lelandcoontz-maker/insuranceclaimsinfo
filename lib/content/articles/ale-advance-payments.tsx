@@ -28,7 +28,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         After a loss displaces you from your home, you need temporary housing immediately. But
         insurance companies frequently take the position that Additional Living Expenses (ALE) are
-        an &ldquo;incurred cost&rdquo; &mdash; meaning they will only reimburse you <em>after</em>
+        an &ldquo;incurred cost&rdquo; &mdash; meaning they will only reimburse you <em>after</em>{' '}
         you have already paid the expense. The carrier says: spend the money first, submit receipts,
         and we will pay you back.
       </p>

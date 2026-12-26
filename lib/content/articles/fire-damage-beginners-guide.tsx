@@ -35,7 +35,7 @@ export default function Content() {
       <CalloutBox variant="tip" title="You Are Entitled to Living Expenses Immediately">
         <p>
           Your policy includes Additional Living Expenses (ALE) / Loss of Use coverage. If your
-          home is uninhabitable, the insurer must pay reasonable increased living expenses
+          home is uninhabitable, the insurer must pay reasonable increased living expenses{' '}
           <strong>now</strong>, while the claim is being investigated. ALE is triggered by the loss
           of use, not by a final coverage determination. Under California&rsquo;s Fair Claims
           Regulations, once an insurer accepts a claim in whole or in part (10 CCR &sect;

@@ -582,7 +582,7 @@ export default function Content() {
         <Link href="/resources/anti-concurrent-causation" className="text-[#2E74B5] hover:underline">anti-concurrent causation</Link>{' '}
         language cannot be used to expand exclusions beyond what the efficient proximate cause
         analysis allows. The California Supreme Court restated the general rule in <em>Julian
-        v. Hartford Underwriters Ins. Co.</em> (2005) 35 Cal.4th 747, although on the facts of
+        v. Hartford Underwriters Ins. Co.</em> (2005) 35 Cal.4th 747, although on the facts of{' '}
         <em>Julian</em> the Court enforced the carrier&rsquo;s exclusion &mdash; so the
         manifestation-versus-distinct-peril line matters in any specific application. These are
         legal questions for an attorney to evaluate on the facts of a specific claim.

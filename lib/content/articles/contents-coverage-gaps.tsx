@@ -50,7 +50,7 @@ export default function Content() {
         Dwelling (Open Perils)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The dwelling coverage on a standard HO-3 is written on an <strong>open-perils</strong>
+        The dwelling coverage on a standard HO-3 is written on an <strong>open-perils</strong>{' '}
         basis. This means it covers <em>every</em> cause of loss <em>except</em> those
         specifically excluded in the policy. If the cause of loss is not listed in the
         exclusions section, the building damage is covered. The burden is on the insurer to

@@ -429,7 +429,7 @@ export default function Content() {
           Legislative Information website.
         </li>
         <li>
-          <strong>Rutter Group, California Practice Guide: Civil Procedure Before Trial</strong>
+          <strong>Rutter Group, California Practice Guide: Civil Procedure Before Trial</strong>{' '}
           &mdash; Chapter 8 (Discovery) addresses the trade secret privilege in the context of
           civil discovery, including the burden of proof and the role of protective orders.
         </li>

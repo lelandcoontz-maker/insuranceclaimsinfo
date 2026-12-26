@@ -290,7 +290,7 @@ export default function Content() {
           hoping you will accept less just to end the process. Conduct of this kind may be
           evidence of bad faith. California Insurance Code &sect; 790.03(h) describes
           unreasonable settlement practices, and while &sect; 790.03 itself does not create
-          a private right of action (per <em>Moradi-Shalal v. Fireman&rsquo;s Fund Ins. Co.</em>
+          a private right of action (per <em>Moradi-Shalal v. Fireman&rsquo;s Fund Ins. Co.</em>{' '}
           (1988) 46 Cal.3d 287), those standards inform what may support a common-law
           bad-faith claim that a California-licensed attorney can evaluate.
         </li>

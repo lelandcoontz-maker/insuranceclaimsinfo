@@ -290,7 +290,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>Civil authority coverage</strong> requires a <em>government order</em>
+          <strong>Civil authority coverage</strong> requires a <em>government order</em>{' '}
           prohibiting access due to physical damage to nearby property caused by a covered peril.
         </li>
         <li>

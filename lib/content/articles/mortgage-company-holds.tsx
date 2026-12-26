@@ -611,7 +611,7 @@ export default function Content() {
         is reached, not weeks later. Include all required documentation (contractor invoices, photos,
         inspection reports) in the first submission to avoid back-and-forth. Call the lender&apos;s
         loss draft department directly and ask for the specific checklist of what they need at each
-        stage. If the lender is unreasonably slow, send a <strong>written demand</strong>
+        stage. If the lender is unreasonably slow, send a <strong>written demand</strong>{' '}
         referencing the <em>Schoolcraft</em> good-faith standard and copy your loan
         servicer&apos;s compliance department. Customary practice is to request a response within
         30 days of the demand.
@@ -748,7 +748,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Sometimes, unfortunately, the only language a mortgage company understands is a letter from
         an attorney. An attorney may wish to send a formal demand letter citing California Civil
-        Code Section 2954.85 (AB 493 interest on loss-draft accounts), the <em>Schoolcraft</em>
+        Code Section 2954.85 (AB 493 interest on loss-draft accounts), the <em>Schoolcraft</em>{' '}
         decision, and the implied covenant of good faith and fair dealing. An attorney could also file a complaint with the California
         Department of Financial Protection and Innovation (DFPI), which regulates mortgage servicers,
         or with the Consumer Financial Protection Bureau (CFPB) for federal complaints under RESPA.

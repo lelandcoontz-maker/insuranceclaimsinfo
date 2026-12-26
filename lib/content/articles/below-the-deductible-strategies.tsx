@@ -468,7 +468,7 @@ export default function Content() {
           property claims.
         </li>
         <li>
-          <strong>International Association of Certified Home Inspectors (InterNACHI)</strong>
+          <strong>International Association of Certified Home Inspectors (InterNACHI)</strong>{' '}
           &mdash; Provides standards and educational resources on property inspection
           methodology, including moisture detection, attic inspection, and identification of
           water intrusion damage that is relevant to insurance claim documentation.

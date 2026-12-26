@@ -275,7 +275,7 @@ export default function Content() {
           alleged to violate &sect; 790.03(h) &mdash; and its decision to continue that conduct
           anyway &mdash; can be powerful evidence of unreasonableness. An insurer that receives
           a detailed 790 letter identifying specific violations and continues the same conduct
-          has a much harder time claiming at deposition or trial that it was acting reasonably.
+          has a much harder time claiming at deposition or trial that it was acting reasonably.{' '}
           <em>Jordan v. Allstate Ins. Co.</em> (2007) 148 Cal.App.4th 1062 &mdash; which held that
           a reasonable position on one coverage does not excuse an insurer&apos;s failure to
           investigate other potentially applicable coverages &mdash; illustrates why a

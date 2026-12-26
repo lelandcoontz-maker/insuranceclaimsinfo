@@ -125,7 +125,7 @@ export default function Content() {
           California follows the general rule that when two policies contain irreconcilable
           other insurance clauses, the clauses are disregarded and the loss is prorated among
           the insurers based on their respective policy limits. This principle was articulated
-          in cases including <em>Fireman&rsquo;s Fund Insurance Co. v. Maryland Casualty Co.</em>
+          in cases including <em>Fireman&rsquo;s Fund Insurance Co. v. Maryland Casualty Co.</em>{' '}
           (1998) 65 Cal.App.4th 1279, where the court addressed conflicting other insurance
           provisions and applied equitable proration.
         </p>
@@ -380,7 +380,7 @@ export default function Content() {
           coverage, even if another carrier is expected to be primary.
         </li>
         <li>
-          <strong>Do not let carriers play &ldquo;after you&rdquo; with payment.</strong>
+          <strong>Do not let carriers play &ldquo;after you&rdquo; with payment.</strong>{' '}
           If both carriers are pointing at each other and refusing to advance payment,
           demand in writing that each carrier fulfill its own contractual obligations. Cite
           the carrier&rsquo;s duty of good faith and fair dealing and California&rsquo;s{' '}

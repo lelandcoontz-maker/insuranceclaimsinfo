@@ -72,7 +72,7 @@ export default function Content() {
         out: a reservation of rights <em>arrives</em>; a non-waiver agreement <em>asks for a signature</em>.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        A reservation of rights letter, as described above, is the insurer&apos;s <em>unilateral</em>
+        A reservation of rights letter, as described above, is the insurer&apos;s <em>unilateral</em>{' '}
         notice. The insurer writes it, sends it, and proceeds. The policyholder does not sign it and is
         not asked to agree to anything &mdash; it is a one-way communication informing the policyholder
         that the insurer intends to investigate or handle the claim while preserving its right to take

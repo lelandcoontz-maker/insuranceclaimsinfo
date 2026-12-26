@@ -106,7 +106,7 @@ export default function Content() {
           which the carrier may quote back later.
         </li>
         <li>
-          <strong>Pre-existing-condition narratives that weren&apos;t asked for.</strong>
+          <strong>Pre-existing-condition narratives that weren&apos;t asked for.</strong>{' '}
           Maintenance-history questions, when asked, deserve honest answers. Volunteering
           pre-existing conditions that weren&apos;t asked about &mdash; &ldquo;well, the roof was
           pretty old,&rdquo; &ldquo;we had a small leak there before&rdquo; &mdash; can hand the

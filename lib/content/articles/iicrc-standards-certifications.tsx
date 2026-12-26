@@ -46,7 +46,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The IICRC does two things that matter for insurance claims. First, it publishes
         <strong> standards</strong> &mdash; documents like S500, S520, and S700 that define how
-        restoration work should be performed. Second, it administers <strong>certifications</strong>
+        restoration work should be performed. Second, it administers <strong>certifications</strong>{' '}
         &mdash; credentials like WRT, AMRT, and FSRT that demonstrate a technician has completed
         training in a specific discipline. Both are frequently misused by carriers.
       </p>

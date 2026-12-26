@@ -414,7 +414,7 @@ export default function Content() {
         structure creates consistent incentives to underpay, that pattern is relevant to
         proving that the carrier&rsquo;s conduct on the policyholder&rsquo;s claim was not an
         isolated error but part of a systemic practice. California courts, following the
-        reasoning of <em>Colonial Life &amp; Accident Insurance Co. v. Superior Court</em>
+        reasoning of <em>Colonial Life &amp; Accident Insurance Co. v. Superior Court</em>{' '}
         (1982) 31 Cal.3d 785, have permitted broad discovery into an insurer&rsquo;s
         claims-handling practices in bad faith litigation.
       </p>

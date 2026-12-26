@@ -152,7 +152,7 @@ export default function Content() {
         Proposition 103 requires that California auto and homeowner insurance rates not be
         &ldquo;excessive, inadequate, or unfairly discriminatory&rdquo; (Cal. Ins. Code
         &sect; 1861.05(a)), and subjects rate changes to prior approval by the CDI. Insurance
-        Code &sect; 1861.02 lists specific mandatory rating factors for <em>automobile</em>
+        Code &sect; 1861.02 lists specific mandatory rating factors for <em>automobile</em>{' '}
         insurance &mdash; not for homeowner insurance, which the CDI evaluates through the
         class-plan approval process under &sect; 1861.05 and 10 CCR &sect; 2360 et seq. against
         the &ldquo;unfairly discriminatory&rdquo; standard. Among the factors carriers commonly

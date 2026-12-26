@@ -769,7 +769,7 @@ export default function Content() {
           supporting the claim may breach this duty.
         </li>
         <li>
-          <strong>Brandt fees</strong> &mdash; under <em>Brandt v. Superior Court</em>
+          <strong>Brandt fees</strong> &mdash; under <em>Brandt v. Superior Court</em>{' '}
           (1985) 37 Cal.3d 813, if the carrier&rsquo;s failure to pay benefits constitutes
           a breach of the covenant of good faith and fair dealing, the policyholder can
           recover attorney fees incurred in obtaining the policy benefits as an element of

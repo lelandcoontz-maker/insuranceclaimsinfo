@@ -451,7 +451,7 @@ export default function Content() {
       </p>
       <blockquote className="border-l-4 border-[#C9A84C] bg-amber-50 p-4 my-6 text-gray-700 text-sm leading-relaxed italic">
         We provide coverage to no &ldquo;insureds&rdquo; under this policy if,
-        whether before or after a loss, <strong>an &ldquo;insured&rdquo;</strong>
+        whether before or after a loss, <strong>an &ldquo;insured&rdquo;</strong>{' '}
         has: (a) intentionally concealed or misrepresented any material fact or
         circumstance; (b) engaged in fraudulent conduct; or (c) made false
         statements; relating to this insurance.

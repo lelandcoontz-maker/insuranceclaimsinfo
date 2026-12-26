@@ -719,7 +719,7 @@ export default function Content() {
           dwelling policy, the remaining dwelling limit is $180,000.
         </li>
         <li>
-          FRV is capped at <strong>1/12 of coverage per month</strong>
+          FRV is capped at <strong>1/12 of coverage per month</strong>{' '}
           &mdash; no more than one month&apos;s rental value per 30-day
           period.
         </li>
@@ -1068,7 +1068,7 @@ export default function Content() {
         struck areas where FAIR Plan policy counts had been growing
         steadily as voluntary carriers withdrew. A single catastrophic
         event hit a heavily-FAIR-Plan book and produced approximately{' '}
-        <strong>$4 billion in losses for the FAIR Plan alone</strong>
+        <strong>$4 billion in losses for the FAIR Plan alone</strong>{' '}
         &mdash; numbers that, by the FAIR Plan&apos;s own structure, get
         passed through to participating insurers via assessments, and
         ultimately to all California policyholders via the regulatory

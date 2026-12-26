@@ -423,7 +423,7 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The practical effect: in a case where the compensatory damages are $500,000 &mdash;
-        a level California courts treat as &ldquo;substantial&rdquo; under <em>Roby</em>
+        a level California courts treat as &ldquo;substantial&rdquo; under <em>Roby</em>{' '}
         and <em>Simon v. San Paolo U.S. Holding Co.</em> (2005) 35 Cal.4th 1159 &mdash;
         sustainable punitive damages typically land in the low single digits, often closer
         to 1:1 where the compensatory award already includes a significant emotional-distress

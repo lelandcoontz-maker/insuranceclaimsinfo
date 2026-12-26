@@ -351,7 +351,7 @@ export default function Content() {
         </Link>{' '}
         to their policies &mdash; language excluding damage &ldquo;regardless of any other
         cause or event that contributes concurrently or in any sequence to the loss.&rdquo;
-        The Court of Appeal directly addressed this in <em>Howell v. State Farm Fire &amp; Cas. Co.</em>
+        The Court of Appeal directly addressed this in <em>Howell v. State Farm Fire &amp; Cas. Co.</em>{' '}
         (1990) 218 Cal.App.3d 1446, holding that an insurer may not exclude coverage when a covered
         peril is the efficient proximate cause of loss even though an excluded peril contributed.
         The California Supreme Court restated the general rule in <em>Julian v. Hartford Underwriters

@@ -756,14 +756,14 @@ export default function Content() {
           different from both. Identify the specific type.
         </li>
         <li>
-          <strong>Metal &mdash; standing seam vs. exposed fastener vs. metal shingles:</strong>
+          <strong>Metal &mdash; standing seam vs. exposed fastener vs. metal shingles:</strong>{' '}
           Standing seam roofing is a premium product with concealed fasteners, thermal expansion
           allowances, and specific gauge and finish requirements. Exposed fastener metal is a
           significantly less expensive product. Metal shingles are different from both. The scope
           must identify the specific metal roofing type.
         </li>
         <li>
-          <strong>Flat roofing &mdash; TPO vs. EPDM vs. modified bitumen vs. built-up (BUR):</strong>
+          <strong>Flat roofing &mdash; TPO vs. EPDM vs. modified bitumen vs. built-up (BUR):</strong>{' '}
           Each flat roofing system has entirely different materials, installation methods, and costs.
           TPO is a single-ply thermoplastic. EPDM is a rubber membrane. Modified bitumen is a
           torch-applied or self-adhering asphaltic membrane. Built-up roofing is multiple layers of
@@ -797,7 +797,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>Plaster over wood lath vs. metal lath vs. blueboard with veneer plaster:</strong>
+          <strong>Plaster over wood lath vs. metal lath vs. blueboard with veneer plaster:</strong>{' '}
           These are three distinct wall systems. Traditional plaster over wood lath (common in
           pre-1945 construction) is demolition-intensive and labor-intensive to replicate. Plaster
           over metal lath is a different system with different labor requirements. Blueboard with
@@ -1501,7 +1501,7 @@ export default function Content() {
           of the room.&rdquo;
         </li>
         <li>
-          <strong>Recommended scope &mdash; repair vs. replace with rationale:</strong>
+          <strong>Recommended scope &mdash; repair vs. replace with rationale:</strong>{' '}
           &ldquo;Replace hardwood in master bedroom (264 SF). Rationale: moisture content readings
           indicate saturation beyond salvageable levels (31% peak MC), cupping has produced
           dimensional changes that will not fully reverse upon drying, and partial replacement

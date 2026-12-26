@@ -98,7 +98,7 @@ export default function Content() {
         personal property that must be discarded due to bedbug contamination constitutes a
         covered loss. If a mattress, sofa, bedding, and clothing must be thrown away because
         they are infested and cannot be effectively decontaminated, the replacement cost of
-        those items might arguably be covered under an open-peril contents provision &mdash;
+        those items might arguably be covered under an open-peril contents provision &mdash;{' '}
         <em>if</em> the specific policy does not contain a pest/insect exclusion that
         applies to the contents coverage section.
       </p>

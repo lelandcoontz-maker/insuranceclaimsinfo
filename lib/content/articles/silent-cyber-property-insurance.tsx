@@ -316,7 +316,7 @@ export default function Content() {
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
         California&rsquo;s insurance regulatory framework provides several protections that may be
-        relevant in cyber-related coverage disputes. Under <em>Bank of the West v. Superior Court</em>
+        relevant in cyber-related coverage disputes. Under <em>Bank of the West v. Superior Court</em>{' '}
         (1992) 2 Cal.4th 1254 and <em>AIU Insurance v. Superior Court</em> (1990) 51 Cal.3d 807,
         ambiguous policy language is resolved against the insurer and in favor of the
         policyholder&rsquo;s objectively reasonable expectations of coverage. If a homeowner

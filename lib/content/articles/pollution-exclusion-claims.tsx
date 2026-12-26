@@ -243,7 +243,7 @@ export default function Content() {
         <p>
           When a fire burns through a wall that contains asbestos in its joint compound, the
           cause of loss is fire &mdash; not asbestos. The asbestos did not cause the fire. The
-          asbestos did not cause the building to be damaged. The asbestos is a <em>condition</em>
+          asbestos did not cause the building to be damaged. The asbestos is a <em>condition</em>{' '}
           of the property that increases the scope and cost of repair. The distinction between a
           <strong> condition</strong> and a <strong>cause of loss</strong> is fundamental to
           insurance coverage analysis. For a detailed discussion of this distinction, see our
@@ -269,7 +269,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The covered peril &mdash; fire, water, wind &mdash; is what changed the equation. The
         covered peril damaged the building materials and created the conditions that require
-        asbestos abatement before repairs can proceed. The abatement is a <em>consequence</em>
+        asbestos abatement before repairs can proceed. The abatement is a <em>consequence</em>{' '}
         of the covered loss, not a separate and independent cause. To argue otherwise is to
         confuse a condition with a cause, and that confusion &mdash; whether deliberate or
         negligent &mdash; leads to improper claim denials.

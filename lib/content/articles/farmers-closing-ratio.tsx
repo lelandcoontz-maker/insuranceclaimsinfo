@@ -449,7 +449,7 @@ export default function Content() {
           the California Legislative Information website (leginfo.legislature.ca.gov).
         </li>
         <li>
-          <strong>California Code of Regulations, Title 10, &sect; 2695 et seq.</strong>
+          <strong>California Code of Regulations, Title 10, &sect; 2695 et seq.</strong>{' '}
           &mdash; The Fair Claims Settlement Practices Regulations, available through the
           California Department of Insurance website (insurance.ca.gov).
         </li>

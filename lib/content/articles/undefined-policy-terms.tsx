@@ -341,7 +341,7 @@ export default function Content() {
           resolved in favor of the insured. The statutory foundation is Civil Code &sect; 1649
           (terms construed in the sense the promisee understood them) and Civil Code &sect; 1654
           (contracts construed against the party who caused the uncertainty). The Supreme Court
-          has applied these principles to insurance in <em>AIU Insurance Co. v. Superior Court</em>
+          has applied these principles to insurance in <em>AIU Insurance Co. v. Superior Court</em>{' '}
           (1990) 51 Cal.3d 807, <em>Bank of the West v. Superior Court</em> (1992) 2 Cal.4th 1254,
           and <em>MacKinnon v. Truck Insurance Exchange</em> (2003) 31 Cal.4th 635. This principle
           applies to both the insuring agreement and the exclusions. If an exclusion is ambiguous,

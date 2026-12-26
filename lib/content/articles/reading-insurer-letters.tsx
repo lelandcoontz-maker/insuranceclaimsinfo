@@ -87,7 +87,7 @@ export default function Content() {
         before the claim investigation has even begun. The same conduct also appears in the
         list of unfair claims settlement practices at California Insurance Code &sect;
         790.03(h)(2) (failure to &ldquo;acknowledge and act reasonably promptly upon
-        communications&rdquo;). Under <em>Moradi-Shalal v. Fireman&rsquo;s Fund Ins. Cos.</em>
+        communications&rdquo;). Under <em>Moradi-Shalal v. Fireman&rsquo;s Fund Ins. Cos.</em>{' '}
         (1988) 46 Cal.3d 287, &sect; 790.03 does not create a private cause of action for an
         insured; the standards it identifies are enforced by the Commissioner and serve as
         evidence of the standard of care in common-law bad-faith claims. This is one of the
@@ -529,7 +529,7 @@ export default function Content() {
         to tell it to send this letter; the policy contract itself creates the right. But the
         formal demand letter is essential for a different reason: if the insurer later wants to
         deny the claim based on the policyholder&rsquo;s refusal to submit to the EUO, it must
-        prove that it <em>formally demanded</em> the examination and that the policyholder
+        prove that it <em>formally demanded</em> the examination and that the policyholder{' '}
         <em>unreasonably refused</em>. A casual request or verbal mention is not enough.
         California courts examine whether the demand was reasonable in its scheduling, scope,
         and notice period. The written EUO demand creates the evidentiary record the insurer
@@ -777,7 +777,7 @@ export default function Content() {
       </p>
       <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-6">
         <li>
-          <strong>Policies of residential property insurance as defined in Section 10087</strong>
+          <strong>Policies of residential property insurance as defined in Section 10087</strong>{' '}
           &mdash; the narrow, policy-form-based definition. Section 10087 covers individually owned
           residential structures of four or fewer dwelling units used exclusively for residential
           purposes. It explicitly excludes &ldquo;insurance for real property or its contents used

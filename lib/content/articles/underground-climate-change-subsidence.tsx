@@ -136,7 +136,7 @@ export default function Content() {
           fact that creates enormous complications for insurance coverage triggers.
         </li>
         <li>
-          <strong>It is driven by atmospheric change, not geological activity.</strong>
+          <strong>It is driven by atmospheric change, not geological activity.</strong>{' '}
           Traditional earth movement exclusions in insurance policies were drafted to
           address geological events &mdash; earthquakes, landslides, mudflows, volcanic
           eruptions, sinkholes. Underground climate change is an atmospheric and thermal

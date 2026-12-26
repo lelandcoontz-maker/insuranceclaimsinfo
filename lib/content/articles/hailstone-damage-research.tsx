@@ -29,7 +29,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Between 2012 and 2014, the Insurance Institute for Business &amp; Home Safety (IBHS)
         ran the most comprehensive hailstone measurement program of its kind, deploying a
-        mobile field team that collected and measured <strong>2,557 individual hailstones</strong>
+        mobile field team that collected and measured <strong>2,557 individual hailstones</strong>{' '}
         from <strong>33 separate thunderstorms</strong> across the Great Plains. What they found
         should change how every insurance adjuster, engineer, and homeowner thinks about hail
         damage.
@@ -42,7 +42,7 @@ export default function Content() {
         When you picture a hailstone, you probably imagine a round ball of ice &mdash; like a
         marble or a golf ball. That is not what falls from the sky. The IBHS research documented
         that the great majority of measured hailstones were <strong>spheroidal</strong> (roughly
-        egg-shaped or slightly flattened), with smaller proportions <strong>conical</strong>
+        egg-shaped or slightly flattened), with smaller proportions <strong>conical</strong>{' '}
         (pointed on one end) and <strong>fully irregular</strong> (jagged, lobed, or asymmetric).
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">

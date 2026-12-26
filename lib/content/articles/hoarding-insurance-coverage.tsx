@@ -47,7 +47,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Before the DSM-5 was published in 2013, hoarding was generally classified as a symptom
         of obsessive-compulsive disorder (OCD). The DSM-5 elevated hoarding to its own
-        diagnostic category &mdash; <strong>Hoarding Disorder (HD), code 300.3 (F42.3)</strong>
+        diagnostic category &mdash; <strong>Hoarding Disorder (HD), code 300.3 (F42.3)</strong>{' '}
         &mdash; recognizing that it is a distinct condition with its own diagnostic criteria,
         neurobiological basis, and treatment protocols. The DSM-5 defines hoarding disorder as a
         persistent difficulty discarding or parting with possessions, regardless of their actual
@@ -632,7 +632,7 @@ export default function Content() {
         </li>
         <li>
           <strong>If the policy has been non-renewed or cancelled due to hoarding and the
-          policyholder obtained coverage elsewhere without disclosing the prior cancellation</strong>
+          policyholder obtained coverage elsewhere without disclosing the prior cancellation</strong>{' '}
           &mdash; a prior cancellation for hoarding, if not disclosed on the new application,
           may constitute concealment. But again, the new application must have asked the question.
         </li>
@@ -993,7 +993,7 @@ export default function Content() {
           disability-rights framing.
         </li>
         <li>
-          <strong><em>Egan v. Mutual of Omaha Ins. Co.</em>, 24 Cal. 3d 809 (1979):</strong>
+          <strong><em>Egan v. Mutual of Omaha Ins. Co.</em>, 24 Cal. 3d 809 (1979):</strong>{' '}
           Established that the insurer&rsquo;s duty of good faith and fair dealing includes a
           duty to thoroughly investigate before denying a claim. An insurer that denies a hoarding
           claim without evaluating all available defenses to the denial &mdash; including the

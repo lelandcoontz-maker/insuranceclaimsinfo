@@ -193,7 +193,7 @@ export default function Content() {
           and related government orders did not cause direct physical loss or damage.
         </li>
         <li>
-          <strong><em>Santo&rsquo;s Italian Caf&eacute; LLC v. Acuity Ins. Co.</em></strong>
+          <strong><em>Santo&rsquo;s Italian Caf&eacute; LLC v. Acuity Ins. Co.</em></strong>{' '}
           (2021, 6th Cir.) &mdash; The Sixth Circuit held that the virus did not cause direct
           physical loss and that the virus exclusion independently barred coverage.
         </li>
@@ -213,7 +213,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong><em>Erik&rsquo;s DeliCaf&eacute; v. Zurich American Ins. Co.</em></strong>
+          <strong><em>Erik&rsquo;s DeliCaf&eacute; v. Zurich American Ins. Co.</em></strong>{' '}
           (N.D. Cal. 2020) &mdash; An early decision where the court found that the policyholder
           had adequately alleged that COVID-19 caused direct physical loss, allowing the case to
           survive a motion to dismiss. However, this was a procedural holding that did not resolve

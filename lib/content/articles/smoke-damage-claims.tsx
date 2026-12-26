@@ -123,7 +123,7 @@ export default function Content() {
         change&rdquo; visible to the unaided eye. The court held the restrictive policy
         language was narrower than the coverage required by California Insurance Code
         &sect;&sect; 2070&ndash;2071 (the standard fire policy framework, with the form text
-        codified at &sect; 2071) and therefore unenforceable, citing <em>Another Planet</em>
+        codified at &sect; 2071) and therefore unenforceable, citing <em>Another Planet</em>{' '}
         for the proposition that physical alteration &ldquo;need not be visible to the naked
         eye.&rdquo; <em>Aliff</em> is a Superior Court decision and is not binding appellate
         precedent &mdash; it is persuasive authority that applies the binding{' '}

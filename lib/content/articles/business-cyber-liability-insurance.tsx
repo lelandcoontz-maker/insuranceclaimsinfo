@@ -75,7 +75,7 @@ export default function Content() {
           Advertising Injury&rdquo; &mdash; includes offenses like &ldquo;oral or written
           publication, in any manner, of material that violates a person&rsquo;s right of
           privacy,&rdquo; which some policyholders have argued covers data breaches. Courts
-          have largely rejected this argument, and ISO added exclusion <strong>CG 21 06</strong>
+          have largely rejected this argument, and ISO added exclusion <strong>CG 21 06</strong>{' '}
           (Exclusion &mdash; Access or Disclosure of Confidential or Personal Information) and{' '}
           <strong>CG 21 07</strong> (Exclusion &mdash; Recording and Distribution of Material
           or Information in Violation of Law) to eliminate any ambiguity.

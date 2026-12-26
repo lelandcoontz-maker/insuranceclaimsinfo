@@ -351,7 +351,7 @@ export default function Content() {
         The no-change-order bluff strips away that pretense in the cleanest possible way.
         It does not require the policyholder to argue about industry norms or carrier
         incentive structures or backroom arrangements. It just requires the policyholder to
-        say: <em>I want to hire your guy. At his price. Let&rsquo;s sign the contract.</em>
+        say: <em>I want to hire your guy. At his price. Let&rsquo;s sign the contract.</em>{' '}
         The vendor backs out, and the estimate that was supposed to define the loss now has
         nobody standing behind it.
       </p>

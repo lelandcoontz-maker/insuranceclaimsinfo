@@ -146,7 +146,7 @@ export default function Content() {
         to institute suit &mdash; is preserved by ending the tolling at denial.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The published Court of Appeal decisions that have addressed extending <em>Prudential-LMI</em>
+        The published Court of Appeal decisions that have addressed extending <em>Prudential-LMI</em>{' '}
         beyond the notice-to-denial window have consistently <strong>refused</strong> to extend it.
         That pattern matters because it is the doctrinal foundation any pro-tolling argument has to
         get past.
@@ -165,7 +165,7 @@ export default function Content() {
         limitations purposes&rdquo; &mdash; tolling stops, and the clock runs.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <em>Singh</em> has been applied repeatedly to reject attempts to push <em>Prudential-LMI</em>
+        <em>Singh</em> has been applied repeatedly to reject attempts to push <em>Prudential-LMI</em>{' '}
         beyond its narrow scope. Federal courts applying California law continue to cite it for
         the rule that &ldquo;once an unequivocal denial has been made, the insured&apos;s later
         requests for reconsideration ... do not extend the period of equitable tolling.&rdquo;
@@ -177,7 +177,7 @@ export default function Content() {
         <em>Marselis v. Allstate Ins. Co.</em> (2004) 121 Cal.App.4th 122 &mdash; The Court Rejected an Effort to Extend Tolling
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <em>Marselis</em> is even more direct on the question of whether <em>Prudential-LMI</em>
+        <em>Marselis</em> is even more direct on the question of whether <em>Prudential-LMI</em>{' '}
         should be expanded. The insured argued the limitation period should be tolled even after
         the insurer paid the claim, on the theory that no unequivocal written denial had ever
         issued. The Court of Appeal rejected the argument and affirmed judgment for Allstate,
@@ -209,7 +209,7 @@ export default function Content() {
         reasonably relied on.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        For appraisal tolling, the takeaway is that <em>Doheny Park</em>, like <em>Singh</em>
+        For appraisal tolling, the takeaway is that <em>Doheny Park</em>, like <em>Singh</em>{' '}
         and <em>Marselis</em>, treats <em>Prudential-LMI</em>&apos;s tolling rule as having
         fixed endpoints &mdash; it does not get re-engaged by later events.
       </p>
@@ -302,7 +302,7 @@ export default function Content() {
         &ldquo;agreements providing for valuations, appraisals and similar proceedings,&rdquo;
         applied to insurance appraisal in <em>Appalachian Ins. Co. v. Rivcom Corp.</em> (1982)
         130 Cal.App.3d 818. Policyholder-side attorneys sometimes argue that this classification
-        supports tolling by analogy to arbitration. The weakness is that the <em>Appalachian</em>
+        supports tolling by analogy to arbitration. The weakness is that the <em>Appalachian</em>{' '}
         framework concerns procedural rules for enforcing and confirming appraisal awards
         &mdash; it does not by its terms create a tolling rule, and no published decision has
         used it to override the <em>Singh / Marselis</em> limits.
@@ -393,7 +393,7 @@ export default function Content() {
       <CalloutBox variant="important" title="The Bottom Line">
         <p>
           California courts have consistently declined to extend equitable tolling beyond the
-          notice-to-denial window <em>Prudential-LMI</em> defined. Treat appraisal as <strong>not</strong>
+          notice-to-denial window <em>Prudential-LMI</em> defined. Treat appraisal as <strong>not</strong>{' '}
           tolling the suit limitation. Protect the deadline by filing a protective lawsuit and
           requesting a stay pending appraisal &mdash; the procedure California courts treat as
           the answer to this problem. Do not rely on equitable tolling as your only protection.
@@ -431,7 +431,7 @@ export default function Content() {
         <em>Safeco Ins. Co. of America v. Sharma</em> (1984) 160 Cal.App.3d 1060
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <em>Sharma</em> defines the scope of appraisal: appraisers determine the <em>amount</em>
+        <em>Sharma</em> defines the scope of appraisal: appraisers determine the <em>amount</em>{' '}
         of loss and cannot resolve coverage questions. That matters for the tolling analysis
         only indirectly &mdash; because appraisal is narrowly limited to valuation, a
         policyholder with broader claims (coverage disputes, causation issues, bad faith)
@@ -466,9 +466,9 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         <em>Brehm</em> was an underinsured-motorist arbitration case, not a property appraisal
         case. It addressed the insurer&apos;s good-faith duties during arbitration but did not
-        decide a suit-limitation tolling question. Policyholder-side attorneys sometimes argue
+        decide a suit-limitation tolling question. Policyholder-side attorneys sometimes argue{' '}
         <em>Brehm</em>&apos;s good-faith framework supports a fairness argument that appraisal
-        should toll the limitations period, but the analogy is contested and <em>Brehm</em>
+        should toll the limitations period, but the analogy is contested and <em>Brehm</em>{' '}
         has not been cited by any published California decision to extend tolling to appraisal.
       </p>
 
@@ -532,7 +532,7 @@ export default function Content() {
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The key difference for California policyholders is that the <em>Appalachian</em>
+        The key difference for California policyholders is that the <em>Appalachian</em>{' '}
         decision classifies appraisal as arbitration, which gives the tolling argument
         additional doctrinal support not available in most other jurisdictions. But this also
         means California precedent on appraisal tolling may not be persuasive in states that
@@ -559,7 +559,7 @@ export default function Content() {
         </li>
         <li>
           <strong>&ldquo;Tolling during appraisal&rdquo;</strong> is not an established
-          California rule. Published Court of Appeal authority has gone the other way &mdash;
+          California rule. Published Court of Appeal authority has gone the other way &mdash;{' '}
           <em>Singh</em>, <em>Marselis</em>, and <em>Doheny Park Terrace</em> all declined to
           extend <em>Prudential-LMI</em>&apos;s tolling beyond its notice-to-denial window.
           Treating appraisal as tolling is a litigation argument with weak support, not a
@@ -767,7 +767,7 @@ export default function Content() {
         <li>
           <strong>Calculate the suit-limitation deadline.</strong> Start with the date of loss
           and count forward twelve months &mdash; or twenty-four months if the loss is related
-          to a Governor-declared state of emergency under &sect;&nbsp;2071. Then apply
+          to a Governor-declared state of emergency under &sect;&nbsp;2071. Then apply{' '}
           <em>Prudential-LMI</em> tolling for the period from timely notice of claim to formal
           written denial. The calculation is not always straightforward; consult an attorney
           for the specific tolled deadline.
@@ -808,7 +808,7 @@ export default function Content() {
           the tolling question, ask about it.
         </li>
         <li>
-          <strong>If an attorney is handling the claim, confirm the deadline plan.</strong>
+          <strong>If an attorney is handling the claim, confirm the deadline plan.</strong>{' '}
           Experienced insurance attorneys handle the protective-filing question as a matter
           of course. If an attorney was retained after appraisal was already underway, confirm
           they are tracking the limitations deadline and have a plan for the protective
@@ -891,8 +891,8 @@ export default function Content() {
           protective complaint if the agreement does not come.
         </li>
         <li>
-          The policyholder-side arguments for tolling during appraisal &mdash; analogy to
-          <em>Prudential-LMI</em>, implied waiver from insurer participation, the
+          The policyholder-side arguments for tolling during appraisal &mdash; analogy to{' '}
+          <em>Prudential-LMI</em>, implied waiver from insurer participation, the{' '}
           <em>Appalachian</em> arbitration-overlay framework, the impracticality of parallel
           proceedings &mdash; are not frivolous, but no published California decision has
           adopted them. They are litigation positions, not deadline planning.

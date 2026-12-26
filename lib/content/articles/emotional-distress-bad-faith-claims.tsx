@@ -101,7 +101,7 @@ export default function Content() {
         contract-law principles applied to the unique insurance relationship; it did not
         characterize the relationship as fiduciary. (Cf. <em>Vu v. Prudential Property &amp;
         Casualty Ins. Co.</em> (2001) 26 Cal.4th 1142, expressly holding the relationship
-        is contractual, not fiduciary.) Because of the tort framing, <em>Gruenberg</em>
+        is contractual, not fiduciary.) Because of the tort framing, <em>Gruenberg</em>{' '}
         allowed recovery of damages for emotional distress &mdash; even without a separate
         showing of physical injury or outrageous conduct.
       </p>
@@ -210,7 +210,7 @@ export default function Content() {
         alone&rdquo; and must be predicated on some economic loss attributable to the
         insurer&rsquo;s conduct. Outrageous conduct, physical manifestations, or
         medical treatment are not separately required for the bad-faith-tort pathway
-        (those elements belong to IIED), but the <em>Gourley</em>/<em>Waters</em>
+        (those elements belong to IIED), but the <em>Gourley</em>/<em>Waters</em>{' '}
         economic-loss predicate is. The threshold
         is generally easy to meet: <em>Delos v. Farmers Group, Inc.</em> (1979) 93
         Cal.App.3d 642 held that attorney fees incurred to recover wrongfully withheld
@@ -415,7 +415,7 @@ export default function Content() {
         U.S. Supreme Court held that &ldquo;few awards exceeding a single-digit ratio
         between punitive and compensatory damages, to a significant degree, will satisfy
         due process.&rdquo; The
-        California Supreme Court applied this in <em>Simon v. San Paolo U.S. Holding Co.</em>
+        California Supreme Court applied this in <em>Simon v. San Paolo U.S. Holding Co.</em>{' '}
         (2005) 35 Cal.4th 1159, 1182, and in <em>Roby v. McKesson Corp.</em> (2009) 47
         Cal.4th 686, 719, where it held that a 1:1 ratio may be the constitutional maximum
         when compensatory damages are substantial. A larger emotional distress award does

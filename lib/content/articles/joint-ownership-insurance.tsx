@@ -240,7 +240,7 @@ export default function Content() {
         </Link>{' '}
         is a sworn statement, signed under penalty of perjury, that documents the claim. Most
         policies require it to be signed by &ldquo;the insured.&rdquo; When there are multiple
-        named insureds, the question is whether <em>all</em> must sign or whether <em>any one</em>
+        named insureds, the question is whether <em>all</em> must sign or whether <em>any one</em>{' '}
         can sign on behalf of all.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
@@ -560,7 +560,7 @@ export default function Content() {
         co-owner is barred. The innocent co-owner is not.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong><em>Borman v. State Farm Fire &amp; Casualty Co.</em>, 446 Mich. 482, 521 N.W.2d 266 (1994)</strong>
+        <strong><em>Borman v. State Farm Fire &amp; Casualty Co.</em>, 446 Mich. 482, 521 N.W.2d 266 (1994)</strong>{' '}
         extended this analysis to domestic situations. The Michigan Supreme Court held that an
         innocent co-insured could recover their share of the proceeds under the severability clause.
         The court reasoned that the severability provision requires the policy to be read as providing
@@ -587,7 +587,7 @@ export default function Content() {
         Not all states follow the innocent co-insured doctrine. Some courts have held that the
         intentional loss exclusion bars recovery by <em>all</em> insureds when <em>any</em> insured
         intentionally causes the loss. The rationale is textual: the exclusion says &ldquo;caused
-        intentionally by <strong>an</strong> insured,&rdquo; not &ldquo;by <strong>the</strong>
+        intentionally by <strong>an</strong> insured,&rdquo; not &ldquo;by <strong>the</strong>{' '}
         insured seeking recovery.&rdquo; Under this reading, the use of the indefinite article
         &ldquo;an&rdquo; means that the intentional act of any one insured triggers the exclusion
         for all.
@@ -929,7 +929,7 @@ export default function Content() {
         5. Consider a Buyout
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        If one co-owner wants to rebuild and the other wants to cash out, a <strong>buyout</strong>
+        If one co-owner wants to rebuild and the other wants to cash out, a <strong>buyout</strong>{' '}
         may be the most practical solution. The co-owner who wants to keep the property offers to
         buy the other co-owner&rsquo;s interest at fair market value (or at an agreed price). The
         insurance proceeds are then used by the remaining owner to fund the repairs. This eliminates

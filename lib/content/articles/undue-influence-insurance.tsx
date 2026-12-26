@@ -159,7 +159,7 @@ export default function Content() {
         principles that apply broadly to transactions involving confidential relationships.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Under California common law, a <strong>presumption of undue influence</strong>
+        Under California common law, a <strong>presumption of undue influence</strong>{' '}
         arises when three conditions are met: (1) the existence of a confidential
         relationship between the parties; (2) the person alleged to have exerted undue
         influence actively participated in procuring the transaction; and (3) the person
@@ -481,7 +481,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 mb-6 space-y-2 text-gray-700">
         <li>
-          <strong>Breach of the implied covenant of good faith and fair dealing</strong>
+          <strong>Breach of the implied covenant of good faith and fair dealing</strong>{' '}
           &mdash; The insurer failed to act in good faith toward its policyholder by
           processing a change that it should have recognized as suspicious.
         </li>
@@ -736,7 +736,7 @@ export default function Content() {
           member before making the change, this supports a finding of undue influence.
         </li>
         <li>
-          <strong>The change was initiated or facilitated by the beneficiary</strong>
+          <strong>The change was initiated or facilitated by the beneficiary</strong>{' '}
           &mdash; When the person who benefits from the change is also the person who
           arranged it &mdash; contacting the insurance agent, filling out the forms,
           driving the elder to the appointment &mdash; this is strong circumstantial
@@ -1121,13 +1121,13 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 mb-6 space-y-2 text-gray-700">
         <li>
-          <strong>Flag sudden changes on long-standing elderly policyholder accounts</strong>
+          <strong>Flag sudden changes on long-standing elderly policyholder accounts</strong>{' '}
           &mdash; Automated systems can identify beneficiary changes, coverage reductions,
           and cancellations that are inconsistent with the policyholder&rsquo;s historical
           pattern.
         </li>
         <li>
-          <strong>Require direct policyholder verification for high-risk changes</strong>
+          <strong>Require direct policyholder verification for high-risk changes</strong>{' '}
           &mdash; For policyholders over 65, beneficiary changes and significant coverage
           reductions should be confirmed through direct contact with the policyholder
           &mdash; not through the third party requesting the change.

@@ -343,7 +343,7 @@ export default function Content() {
           to the appraisal process.
         </li>
         <li>
-          <strong><em>Kacha v. Allstate Insurance Co.</em> (2006) 140 Cal.App.4th 1023</strong>
+          <strong><em>Kacha v. Allstate Insurance Co.</em> (2006) 140 Cal.App.4th 1023</strong>{' '}
           &mdash; The Court of Appeal vacated an appraisal award because the panel had made
           coverage/causation findings (the award&apos;s preamble characterized damage as
           &ldquo;attributable to the fire of October 26, 2003&rdquo;). Appraisal determines
@@ -371,7 +371,7 @@ export default function Content() {
           dollar value, not those legal questions.
         </li>
         <li>
-          <strong><em>Safeco Ins. Co. v. Sharma</em> (1984) 160 Cal.App.3d 1060</strong>
+          <strong><em>Safeco Ins. Co. v. Sharma</em> (1984) 160 Cal.App.3d 1060</strong>{' '}
           &mdash; The foundational California case on the scope of appraisal: appraisers may
           decide the amount of loss for items submitted to them, but may not decide whether
           the insured actually lost what was claimed (a question of identity, credibility, or

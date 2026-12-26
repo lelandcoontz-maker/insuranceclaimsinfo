@@ -286,7 +286,7 @@ export default function Content() {
         or possibly declined to insure the additional structure if it had known.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        This argument has some legitimate basis &mdash; adding a dwelling unit <em>does</em>
+        This argument has some legitimate basis &mdash; adding a dwelling unit <em>does</em>{' '}
         change the risk profile of the property. However, policyholders should be aware that
         California law places significant limits on an insurer&rsquo;s ability to deny coverage
         based on a failure to disclose a material change:
@@ -302,7 +302,7 @@ export default function Content() {
           specific way.
         </li>
         <li>
-          <strong>The duty to disclose typically arises at application or renewal.</strong>
+          <strong>The duty to disclose typically arises at application or renewal.</strong>{' '}
           California concealment law (Ins. Code &sect;&sect; 330&ndash;336) is built around the
           insured&rsquo;s duty to communicate material facts &ldquo;in good faith&rdquo; during
           the contract-formation process. Most homeowners policies do not contain a specific
@@ -323,7 +323,7 @@ export default function Content() {
         The &ldquo;Increase in Hazard&rdquo; Argument
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        A related argument insurers use is the <strong>&ldquo;increase in hazard&rdquo;</strong>
+        A related argument insurers use is the <strong>&ldquo;increase in hazard&rdquo;</strong>{' '}
         provision found in many homeowners policies. Standard policy language typically states that
         the insurer does not provide coverage for a loss if the policyholder has &ldquo;increased
         the hazard&rdquo; by any means within the policyholder&rsquo;s control or knowledge.

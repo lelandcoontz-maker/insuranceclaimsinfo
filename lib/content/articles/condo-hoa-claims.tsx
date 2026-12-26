@@ -83,7 +83,7 @@ export default function Content() {
         The HOA&rsquo;s master policy covers only the structural shell of the building &mdash; the
         concrete, exterior framing, sub-floor, common pipes and wiring inside the walls, and the
         unfinished surface of the drywall. Everything you can see and touch inside the unit &mdash;
-        paint, flooring, cabinets, countertops, fixtures, appliances &mdash; is <em>your</em>
+        paint, flooring, cabinets, countertops, fixtures, appliances &mdash; is <em>your</em>{' '}
         responsibility under your HO-6.
       </p>
 

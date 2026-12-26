@@ -190,7 +190,7 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>The contents advance &mdash; Cal. Ins. Code &sect; 10103.7(b)(1).</strong>
+          <strong>The contents advance &mdash; Cal. Ins. Code &sect; 10103.7(b)(1).</strong>{' '}
           On a total loss during a state-declared emergency, the insurer must offer an advance
           payment of at least 60% of the personal property coverage limit, capped at $350,000,
           without requiring an itemized claim. This replaces the prior 30% / $250,000 floor.

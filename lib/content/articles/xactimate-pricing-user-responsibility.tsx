@@ -128,7 +128,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         In plain English: Xactimate reports a representative point within the range of submitted
         prices. Some actual prices in the market are higher, some are lower. The software is
-        telling the user: this is what was found as a common price &mdash; now <em>you</em>
+        telling the user: this is what was found as a common price &mdash; now <em>you</em>{' '}
         decide whether that price applies to the specific job.
       </p>
 
@@ -385,7 +385,7 @@ export default function Content() {
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
         These are valid concerns about the pricing data itself. But even if every single price in
-        Verisk&apos;s database were perfectly representative of the typical case, the estimate would
+        Verisk&apos;s database were perfectly representative of the typical case, the estimate would{' '}
         <em>still</em> be wrong if the user failed to account for the specific conditions of the
         job in front of them. The base data and the user&apos;s application of it are separate
         issues.

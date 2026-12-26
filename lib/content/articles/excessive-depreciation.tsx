@@ -115,7 +115,7 @@ export default function Content() {
         the time of the loss &mdash; not simply how old it is.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The California authority on this is <em>Doan v. State Farm General Ins. Co.</em>
+        The California authority on this is <em>Doan v. State Farm General Ins. Co.</em>{' '}
         (2011) 195 Cal.App.4th 1082, but the case has two layers and they are often
         conflated. The <strong>binding appellate holding</strong> is procedural: a
         policyholder may challenge the insurer&rsquo;s depreciation methodology in court
@@ -729,7 +729,7 @@ export default function Content() {
         <li>
           <strong>Document actual condition.</strong> Photographs of the property before the loss
           (if available), maintenance records, and contractor assessments of the pre-loss
-          condition all support a lower depreciation rate. Under &sect; 2051(b) and the
+          condition all support a lower depreciation rate. Under &sect; 2051(b) and the{' '}
           <em>Doan</em> trial-court ruling, condition is what matters, and evidence of good
           condition directly undermines the insurer&rsquo;s depreciation.
         </li>

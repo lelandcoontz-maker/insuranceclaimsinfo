@@ -384,7 +384,7 @@ export default function Content() {
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
           <strong>Prejudice requirement for late notice.</strong> Under California Insurance Code
-          &sect; 554 and the holding in <em>Shell Oil Co. v. Winterthur Swiss Insurance Co.</em>
+          &sect; 554 and the holding in <em>Shell Oil Co. v. Winterthur Swiss Insurance Co.</em>{' '}
           (1993) 12 Cal.App.4th 715, an insurer must demonstrate actual prejudice from late
           notice before disclaiming coverage. This significantly limits the late-notice defense
           for umbrella carriers.

@@ -779,7 +779,7 @@ export default function Content() {
       </h2>
       <ol className="list-decimal pl-6 mb-4 text-gray-700 space-y-2">
         <li>
-          <strong>Retain limited-scope EUO counsel as soon as the EUO is scheduled.</strong>
+          <strong>Retain limited-scope EUO counsel as soon as the EUO is scheduled.</strong>{' '}
           Do not wait until the week of the examination. Most attorneys need at least one
           preparation session before the EUO, and the best ones book up.
         </li>
@@ -794,7 +794,7 @@ export default function Content() {
           framework the carrier is operating under.
         </li>
         <li>
-          <strong>Refresh your memory on dates, dollar figures, and timelines.</strong>
+          <strong>Refresh your memory on dates, dollar figures, and timelines.</strong>{' '}
           Pull tax returns for the relevant years, mortgage statements, bank statements,
           utility records, and any logs you kept during the claim. You do not need to
           memorize these &mdash; but you should know where each document is so that if

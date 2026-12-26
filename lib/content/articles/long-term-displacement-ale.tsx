@@ -376,7 +376,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Involuntary displacement:</strong> Courts that have applied the proscriptive
-          interpretation have generally done so where the policyholder <em>voluntarily</em>
+          interpretation have generally done so where the policyholder <em>voluntarily</em>{' '}
           relocated &mdash; moved to another state, rented out the property, or never lived
           there. A policyholder displaced by a covered fire did not voluntarily leave. They were
           forced out by the loss. The distinction between voluntary and involuntary absence is

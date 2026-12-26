@@ -397,7 +397,7 @@ export default function Content() {
         Tenant Insurance Programs and Their Limitations
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Most self-storage facilities offer a <strong>tenant insurance program</strong>
+        Most self-storage facilities offer a <strong>tenant insurance program</strong>{' '}
         (sometimes called a &ldquo;protection plan&rdquo; or &ldquo;storage protection&rdquo;)
         to customers at lease signing. These programs are typically underwritten by specialty
         insurers and sold through the facility operator, who earns a commission on each

@@ -75,13 +75,13 @@ export default function Content() {
         Strict Liability &mdash; With a Substantial-Cause / Inherent-Risk Requirement
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Inverse condemnation in California is often described as a <strong>strict-liability</strong>
+        Inverse condemnation in California is often described as a <strong>strict-liability</strong>{' '}
         cause of action, meaning the plaintiff does not have to prove the public entity or utility
-        was negligent or violated a duty of care. <em>Barham v. Southern California Edison Co.</em>
-        (1999) 74 Cal.App.4th 744 and <em>Pacific Bell Tel. Co. v. Southern California Edison Co.</em>
+        was negligent or violated a duty of care. <em>Barham v. Southern California Edison Co.</em>{' '}
+        (1999) 74 Cal.App.4th 744 and <em>Pacific Bell Tel. Co. v. Southern California Edison Co.</em>{' '}
         (2012) 208 Cal.App.4th 1400 are the foundational authorities applying inverse condemnation to
         investor-owned utilities; the Court of Appeal reaffirmed the doctrine&apos;s continued
-        application to IOUs in <em>Simple Avo Paradise Ranch, LLC v. Southern California Edison Co.</em>
+        application to IOUs in <em>Simple Avo Paradise Ranch, LLC v. Southern California Edison Co.</em>{' '}
         (2024).
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
@@ -344,7 +344,7 @@ export default function Content() {
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-6">
-        Having both can help an insured pursue the maximum from the insurance policy <em>and</em>
+        Having both can help an insured pursue the maximum from the insurance policy <em>and</em>{' '}
         the responsible party for damages beyond policy limits.
       </p>
 

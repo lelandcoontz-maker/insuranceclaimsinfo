@@ -257,7 +257,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The court held that this restriction unlawfully narrowed coverage below the
         California standard form fire policy prescribed by Insurance Code
-        &sect;&sect;&nbsp;2070&ndash;2071. Reasoning from the <em>Another Planet</em>
+        &sect;&sect;&nbsp;2070&ndash;2071. Reasoning from the <em>Another Planet</em>{' '}
         standard, the court explained that a physical alteration detectable by
         laboratory testing &mdash; a microscopic alteration &mdash; can qualify as
         physical loss, so a policy that excluded exactly that category was offering less

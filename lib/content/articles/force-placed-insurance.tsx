@@ -287,7 +287,7 @@ export default function Content() {
             now generally filed under Prop 103&rsquo;s prior-approval regime.
           </li>
           <li>
-            <strong>The Unfair Insurance Practices Act (Insurance Code &sect; 790.03)</strong>
+            <strong>The Unfair Insurance Practices Act (Insurance Code &sect; 790.03)</strong>{' '}
             &mdash; particularly the unfair claim settlement practices and misrepresentation
             provisions &mdash; applies to market-conduct issues, including tying arrangements
             between mortgage servicers and affiliated insurers.

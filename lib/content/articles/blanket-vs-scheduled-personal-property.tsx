@@ -365,7 +365,7 @@ export default function Content() {
           California Insurance Code &sect; 10103.7 (added by AB 3012, effective July 2021;
           amended by SB 495, effective January 2026), when a total loss occurs to the
           dwelling in a declared state of emergency, the carrier must offer an advance
-          payment of at least <strong>60% of the contents coverage limit, up to $350,000</strong>
+          payment of at least <strong>60% of the contents coverage limit, up to $350,000</strong>{' '}
           (under SB 495; previously 30% / $250,000 under AB 3012), without requiring a
           room-by-room inventory for at least 100 days. The advance is not the full Coverage
           C limit, and policyholders should pursue a complete inventory afterward to recover

@@ -234,7 +234,7 @@ export default function Content() {
           records
         </li>
         <li>
-          <strong>Engineering and architectural drawings:</strong>
+          <strong>Engineering and architectural drawings:</strong>{' '}
           Blueprints, structural calculations, site plans, as-built
           drawings, mechanical and electrical schematics
         </li>

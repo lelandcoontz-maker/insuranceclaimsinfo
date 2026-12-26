@@ -77,7 +77,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The phrase &ldquo;direct physical loss <em>of</em>&rdquo; property refers to situations
         where the property is rendered unusable or inaccessible &mdash; a loss of the property&rsquo;s
-        functionality &mdash; even without visible structural damage. The phrase &ldquo;damage
+        functionality &mdash; even without visible structural damage. The phrase &ldquo;damage{' '}
         <em>to</em>&rdquo; property refers to a tangible alteration of the property&rsquo;s physical
         condition. Wildfire smoke contamination can satisfy both prongs, depending on the
         circumstances.
@@ -173,7 +173,7 @@ export default function Content() {
         reasoning of the underlying opinion (Cal. Rules of Court 8.1125(d)), and modern
         depublication denials cannot be read as merits endorsement because the Court denies
         essentially all such requests as a matter of routine practice. The depublication
-        record is itself useful evidence that the consumer-side bar views <em>Gharibian</em>
+        record is itself useful evidence that the consumer-side bar views <em>Gharibian</em>{' '}
         as wrongly decided, even if the case remains citable. Insurer counsel relying on{' '}
         <em>Gharibian</em> as if it were a settled doctrinal anchor for denying smoke claims
         is overreading both the opinion and its precedential reception.

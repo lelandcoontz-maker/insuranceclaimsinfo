@@ -301,10 +301,10 @@ export default function Content() {
         772 F. Supp. 2d 825 (N.D. Tex. 2011) is the canonical pro-depreciation Texas
         federal decision, treating the policy&apos;s use of &ldquo;depreciation&rdquo;
         without express labor carve-out as unambiguously permitting depreciation of the
-        whole. More recently, however, <em>Sims v. Allstate Fire &amp; Cas. Ins. Co.</em>
+        whole. More recently, however, <em>Sims v. Allstate Fire &amp; Cas. Ins. Co.</em>{' '}
         (W.D. Tex. Jan. 11, 2023) reached the opposite conclusion on similar policy
         language, holding the undefined &ldquo;actual cash value&rdquo; ambiguous and
-        construing it against the insurer to prohibit labor depreciation. <em>Sims</em>
+        construing it against the insurer to prohibit labor depreciation. <em>Sims</em>{' '}
         is a non-binding trial-court decision but reflects the current split in Texas
         federal courts. The Oklahoma Supreme Court&apos;s 2002 decision in <em>Redcorn
         v. State Farm Fire &amp; Cas. Co.</em>, 55 P.3d 1017 is another leading

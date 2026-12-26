@@ -119,7 +119,7 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The two main types are <strong>yield-based policies</strong> (which pay when actual
-        production falls below a guaranteed yield level) and <strong>revenue-based policies</strong>
+        production falls below a guaranteed yield level) and <strong>revenue-based policies</strong>{' '}
         (which pay when revenue falls below a guaranteed level, accounting for both yield and price).
         California&rsquo;s specialty crops &mdash; grapes, almonds, citrus, avocados &mdash; have
         crop-specific policies with adjustment procedures tailored to each commodity.
@@ -218,7 +218,7 @@ export default function Content() {
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         On a farm policy, outbuildings can be insured on a <strong>scheduled basis</strong> (each
-        structure listed individually with its own limit) or on a <strong>blanket basis</strong>
+        structure listed individually with its own limit) or on a <strong>blanket basis</strong>{' '}
         (a single limit covering all structures). Scheduled coverage is more precise but requires
         updating whenever you build, modify, or demolish a structure. Blanket coverage is more
         flexible but often triggers{' '}

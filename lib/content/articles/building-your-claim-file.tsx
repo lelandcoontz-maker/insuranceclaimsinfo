@@ -309,7 +309,7 @@ export default function Content() {
         </li>
         <li>
           <strong>Understand the limits of this protection.</strong> Attorney work product
-          protection is strong but not absolute. If the expert is later designated as a
+          protection is strong but not absolute. If the expert is later designated as a{' '}
           <em>testifying</em> expert in litigation &mdash; meaning they will take the stand
           and offer opinions at trial &mdash; their opinions and the basis for them can
           generally be obtained by the insurer&apos;s defense attorneys regardless of who

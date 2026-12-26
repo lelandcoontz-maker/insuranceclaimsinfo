@@ -34,7 +34,7 @@ export default function Content() {
         foundation of understanding the claim.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Higher-value California homes are increasingly written on the <strong>HO-5</strong>
+        Higher-value California homes are increasingly written on the <strong>HO-5</strong>{' '}
         (sometimes called the comprehensive form). The HO-5 inverts the HO-3&apos;s
         named-perils split on personal property: an HO-5 covers BOTH the dwelling and
         personal property on an open-perils basis, so personal property is covered for any

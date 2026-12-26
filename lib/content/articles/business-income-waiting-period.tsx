@@ -160,7 +160,7 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The phrase &ldquo;should be&rdquo; is where most disputes arise. The policy does not say
-        &ldquo;when repairs are actually completed.&rdquo; It says when they <em>should be</em>
+        &ldquo;when repairs are actually completed.&rdquo; It says when they <em>should be</em>{' '}
         completed &mdash; meaning the insurer can argue that if repairs took eight months but
         &ldquo;should have&rdquo; taken five months with due diligence, your coverage ends at
         month five.

@@ -461,7 +461,7 @@ export default function Content() {
           (Section III.B paragraphs 7&ndash;9) and Bulletin W-14059 treat tenant improvements
           and betterments as part of the tenant&apos;s contents coverage &mdash; not as a
           separate building coverage &mdash; subject to a sublimit of <strong>up to 10% of the
-          Coverage B (contents) limit</strong>. Critically, that 10% is taken <em>out of</em>
+          Coverage B (contents) limit</strong>. Critically, that 10% is taken <em>out of</em>{' '}
           the contents limit, not added on top of it: using the improvements sublimit reduces
           the dollars available for actual business personal property. This is materially
           narrower than the $500,000 standalone building-coverage figure sometimes assumed.
@@ -709,7 +709,7 @@ export default function Content() {
         The Mutual Waiver of Subrogation
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Many commercial leases also include a <strong>mutual waiver of subrogation</strong>
+        Many commercial leases also include a <strong>mutual waiver of subrogation</strong>{' '}
         clause. This means that neither the landlord nor the tenant (nor their insurers) can
         pursue the other party for damages that are covered by insurance. The intent is to keep
         the landlord/tenant relationship out of insurance litigation &mdash; each party carries

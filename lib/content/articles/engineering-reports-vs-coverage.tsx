@@ -112,7 +112,7 @@ export default function Content() {
           &lsquo;efficient proximate cause&rsquo; of the loss, regardless of other contributing
           causes.&rdquo; This rests on the doctrine established in <em>Sabella</em> and{' '}
           <em>Garvey</em> and codified in Insurance Code &sect; 530. The California Supreme
-          Court restated the general rule in <em>Julian v. Hartford Underwriters Ins. Co.</em>
+          Court restated the general rule in <em>Julian v. Hartford Underwriters Ins. Co.</em>{' '}
           (2005) 35 Cal.4th 747, although on <em>Julian</em>&rsquo;s facts the Court enforced
           the carrier&rsquo;s exclusion as targeting a distinct excluded peril. The bottom
           line: insurers cannot use ACC language to override the EPC analysis. If a covered

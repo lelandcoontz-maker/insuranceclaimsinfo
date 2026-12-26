@@ -361,7 +361,7 @@ export default function Content() {
           deceive.
         </li>
         <li>
-          <strong>Breach of the implied covenant of good faith and fair dealing:</strong>
+          <strong>Breach of the implied covenant of good faith and fair dealing:</strong>{' '}
           Every California contract includes an implied covenant of good faith and fair
           dealing &mdash; a long-standing common-law doctrine (it is not codified at Civil
           Code &sect; 1654, which addresses contract ambiguity construction). A landlord who
@@ -402,7 +402,7 @@ export default function Content() {
           hidden.
         </li>
         <li>
-          <strong>Commercial tenants are not required to hire experts before leasing.</strong>
+          <strong>Commercial tenants are not required to hire experts before leasing.</strong>{' '}
           While commercial tenants are generally assumed to be more sophisticated than
           residential tenants, California courts have not imposed a blanket requirement that
           commercial tenants hire environmental consultants, structural engineers, or

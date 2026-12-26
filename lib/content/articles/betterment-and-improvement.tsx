@@ -136,7 +136,7 @@ export default function Content() {
         optional improvement. The cost of complying with current codes is what an
         <Link href="/resources/code-upgrade-coverage" className="text-blue-700 underline hover:text-blue-900">
           {' '}ordinance or law coverage{' '}
-        </Link>
+        </Link>{' '}
         endorsement is designed for &mdash; not a betterment deduction. <em>Whether</em> the
         base policy reaches code-required upgrades absent an ordinance-or-law endorsement
         depends on the policy form. The &sect; 2071 standard fire policy and many homeowner

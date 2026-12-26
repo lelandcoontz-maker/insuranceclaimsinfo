@@ -168,7 +168,7 @@ export default function Content() {
         It dries. It breaks down at the molecular level. And its ignition temperature drops.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Pyrolyzed wood can ignite at temperatures as low as 200 degrees Fahrenheit</strong>
+        <strong>Pyrolyzed wood can ignite at temperatures as low as 200 degrees Fahrenheit</strong>{' '}
         &mdash; roughly half the normal threshold.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
