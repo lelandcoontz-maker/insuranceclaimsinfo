@@ -6,7 +6,7 @@ export const meta = {
   description:
     'How to handle a smoke damage insurance claim — testing, remediation standards, coverage, the new Smoke Damage Recovery Act, and common insurer tactics.',
   summary:
-    'Smoke damage is covered. CDI Bulletin 2025-7 and the CDI Smoke Claims Task Force findings (plus the pending Smoke Damage Recovery Act, AB 1795) confirm carriers cannot dismiss it as merely cosmetic. Insist on proper testing and remediation standards, and document contamination to counter minimizing tactics.',
+    'Smoke damage is covered. CDI Bulletin 2025-7 and the CDI Smoke Claims Task Force findings (plus the Smoke Damage Recovery Act, AB 1795, effective January 1, 2027) confirm carriers cannot dismiss it as merely cosmetic. Insist on proper testing and remediation standards, and document contamination to counter minimizing tactics.',
 }
 
 export default function Content() {
@@ -295,14 +295,43 @@ export default function Content() {
           testing, and remediation standards.
         </li>
         <li>
-          <strong>AB 1795 &mdash; The Smoke Damage Recovery Act</strong> (Asm. Mike Gipson,
-          with Commissioner Ricardo Lara as primary backer). This proposed legislation would
-          create the nation&apos;s first statewide framework for smoke-damage claims,
-          including a 30-day inspection deadline, insurer responsibility for the cost of
-          California EPA-guided sampling and testing, ALE continuation until the property has
-          been cleared, and uniform timelines for claim payments. As of this writing
-          (mid-2026), AB 1795 remains in the legislative process and has not been enacted;
-          confirm the bill&rsquo;s current status before relying on its provisions.
+          <strong>AB 1795 &mdash; The Smoke Damage Recovery Act</strong> (Asm. Mike Gipson).
+          Governor Newsom signed this bill on September 15, 2026 (Stats. 2026, ch. 240), along
+          with its companion, AB 1642 (ch. 239), which directs the state to set wildfire
+          contamination standards. It takes effect January 1, 2027. For homes in the
+          &ldquo;wildfire impact zone&rdquo; (any ZIP Code wholly or partly inside the fire
+          perimeter), new Insurance Code &sect;&sect; 2060.1 and 2060.2 provide:
+          <ul className="list-disc pl-6 mt-2 space-y-1">
+            <li>
+              If wildfire smoke, soot, ash or char is present in a home still standing after
+              the fire, the law presumes that smoke damage in the home came from that fire.
+              The insurance company can try to rebut the presumption.
+            </li>
+            <li>
+              The insurance company must cover the cost of the sampling and testing needed to
+              restore the property and clear it for occupancy, subject to the terms of the policy.
+            </li>
+            <li>
+              If the insurance company chooses to inspect, it must do so within 30 calendar
+              days after notice of the claim. If the government has closed the area, the 30 days run
+              from the date access is granted.
+            </li>
+            <li>
+              On a covered smoke claim, additional living expense coverage cannot be ended until
+              the home is restored and cleared for occupancy, up to the policy limit.
+            </li>
+            <li>There are 30-day deadlines for paying undisputed amounts.</li>
+          </ul>
+          <span className="block mt-2">
+            Section 2060.2, which contains the testing, inspection and payment rules, applies
+            only to claims that occur on or after the date it takes effect. It does not reach
+            back to the January 2025 Los Angeles fires. Those claims are still governed by the policy,
+            the Insurance Code and the Fair Claims Settlement Practices Regulations. State
+            agencies also still have to write the testing and clearance standards. Read the{' '}
+            <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1795" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+              text of AB 1795
+            </a>.
+          </span>
         </li>
         <li>
           <strong>CDI Bulletin 2025-7</strong> (March 7, 2025). This bulletin directs all
@@ -566,12 +595,12 @@ export default function Content() {
         <li>Carriers were not advising policyholders of their right to independent testing or their right to choose their own remediation contractor</li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        These findings contributed to the introduction of California&apos;s proposed{' '}
-        <strong>Smoke Damage Recovery Act (AB 1795)</strong>, which would establish that smoke
-        damage is a covered peril requiring proper investigation and that insurers cannot deny
-        smoke claims without scientific testing. As of the date of this writing, AB 1795 remains
-        in the legislative process and has not been enacted. Readers should verify the
-        bill&rsquo;s current status before relying on its provisions. The CDI&apos;s task force work also informed subsequent{' '}
+        Smoke claims like these also led to California&apos;s{' '}
+        <strong>Smoke Damage Recovery Act (AB 1795)</strong>, signed on September 15, 2026 and
+        effective January 1, 2027. For homes in the wildfire impact zone, it presumes that smoke
+        damage came from the wildfire and makes the insurance company responsible for the cost
+        of necessary sampling and testing, subject to the policy. The testing rules apply only to
+        claims that occur on or after the effective date. The CDI&apos;s task force work also informed subsequent{' '}
         <Link href="/resources/california-fair-claims" className="text-[#2E74B5] hover:underline">
           Fair Claims Settlement Practices
         </Link>{' '}

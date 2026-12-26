@@ -1176,10 +1176,12 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
               after the Palisades and Eaton fires, emphasizing that insurers must fully investigate
               smoke claims and that the mere presence of debris does not end the inquiry. CDI has
               also convened a Smoke Claims &amp; Remediation Task Force to develop uniform testing
-              and remediation standards. Legislation (AB 1795) is working through the California
-              Legislature as of 2026 and would create the nation's first statewide framework for
-              smoke damage claims, including mandatory inspection timelines, science-based testing
-              protocols, and uniform remediation standards.
+              and remediation standards. The Smoke Damage Recovery Act (AB 1795),
+              signed on September 15, 2026, takes effect January 1, 2027. For homes in the
+              wildfire impact zone, it presumes that smoke damage came from the wildfire. For
+              claims that occur on or after that date, it also makes the insurance company
+              responsible for necessary sampling and testing, subject to the policy, and sets a
+              30-day limit for the insurance company&apos;s inspection if it chooses to inspect.
             </p>
             <p>
               The key distinction is between <strong>toxic contamination</strong> — mercury,

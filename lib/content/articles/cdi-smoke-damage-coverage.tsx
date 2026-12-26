@@ -213,14 +213,43 @@ export default function Content() {
           report in March 2026.
         </li>
         <li>
-          <strong>AB 1795 &mdash; The Smoke Damage Recovery Act</strong> (Asm. Mike Gipson,
-          backed by Commissioner Lara). This proposed legislation would create the
-          nation&rsquo;s first statewide framework for smoke-damage claims, including a
-          30-day inspection deadline, insurer responsibility for the cost of California EPA-
-          guided sampling and testing, ALE continuation until the property has been cleared,
-          and uniform timelines for claim payments. As of mid-2026 the bill remains in the
-          legislative process and has not been enacted; confirm current status before
-          relying on its provisions.
+          <strong>AB 1795 &mdash; The Smoke Damage Recovery Act</strong> (Asm. Mike Gipson).
+          Governor Newsom signed this bill on September 15, 2026 (Stats. 2026, ch. 240), along
+          with its companion, AB 1642 (ch. 239), which directs the state to set wildfire
+          contamination standards. It takes effect January 1, 2027. For homes in the
+          &ldquo;wildfire impact zone&rdquo; (any ZIP Code wholly or partly inside the fire
+          perimeter), new Insurance Code &sect;&sect; 2060.1 and 2060.2 provide:
+          <ul className="list-disc pl-6 mt-2 space-y-1">
+            <li>
+              If wildfire smoke, soot, ash or char is present in a home still standing after
+              the fire, the law presumes that smoke damage in the home came from that fire.
+              The insurance company can try to rebut the presumption.
+            </li>
+            <li>
+              The insurance company must cover the cost of the sampling and testing needed to
+              restore the property and clear it for occupancy, subject to the terms of the policy.
+            </li>
+            <li>
+              If the insurance company chooses to inspect, it must do so within 30 calendar
+              days after notice of the claim. If the government has closed the area, the 30 days run
+              from the date access is granted.
+            </li>
+            <li>
+              On a covered smoke claim, additional living expense coverage cannot be ended until
+              the home is restored and cleared for occupancy, up to the policy limit.
+            </li>
+            <li>There are 30-day deadlines for paying undisputed amounts.</li>
+          </ul>
+          <span className="block mt-2">
+            Section 2060.2, which contains the testing, inspection and payment rules, applies
+            only to claims that occur on or after the date it takes effect. It does not reach
+            back to the January 2025 Los Angeles fires. Those claims are still governed by the policy,
+            the Insurance Code and the Fair Claims Settlement Practices Regulations. State
+            agencies also still have to write the testing and clearance standards. Read the{' '}
+            <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1795" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+              text of AB 1795
+            </a>.
+          </span>
         </li>
       </ul>
 

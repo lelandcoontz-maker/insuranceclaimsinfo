@@ -4,9 +4,9 @@ import { CalloutBox } from '@/components/content/CalloutBox'
 export const meta = {
   title: "New California Insurance Laws for 2025 and 2026",
   description:
-    "SB 495, SB 547, AB 226, SB 876, SB 877, SB 878, AB 1680, and SB 1301 reshape California insurance in 2025-2026. Here is what every policyholder needs to know.",
+    "California insurance laws signed in 2025 and 2026: SB 495, SB 547, AB 226, SB 876, AB 1795, AB 1680, and SB 1301, plus the bills that were vetoed.",
   summary:
-    'California enacted and proposed major insurance laws in 2025-2026, including SB 495 (contents), SB 547 (non-renewal), AB 1680 and AB 226 (FAIR Plan), and SB 876-878 (disaster recovery, transparency, payment penalties). Know the ones that affect your claim.',
+    'California enacted major insurance laws in 2025-2026, including SB 495 (contents), SB 547 (non-renewal), AB 226 and AB 1680 (FAIR Plan), AB 1795 (smoke damage), SB 876 (disaster claims) and SB 1301 (nonrenewal notices). SB 877 and SB 878 were vetoed. Know the ones that affect your claim.',
 }
 
 export default function Content() {
@@ -243,185 +243,123 @@ export default function Content() {
         </Link>.
       </p>
 
-      {/* ====== Pending Legislation ====== */}
+      {/* ====== Signed and vetoed in 2026 ====== */}
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        Pending Legislation: Bills That Could Reshape Insurance in California
+        The 2026 Bills: What Was Signed and What Was Vetoed
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The following bills have advanced through committee and are actively moving through the
-        legislature. None are yet signed into law, and their final form may change. But their scope
-        signals a legislative intent to fundamentally restructure the insurer-policyholder relationship
-        in California.
+        The Governor acted on the major 2026 insurance bills in September 2026. Four of the
+        bills covered here were signed: AB 1795, SB 876, AB 1680, and SB 1301. Two were vetoed:
+        SB 877 and SB 878. Several of the signed bills were narrowed before they passed, and
+        two of them do not take effect until January 1, 2028.
+      </p>
+
+      {/* ====== AB 1795 ====== */}
+      <h3 className="text-xl font-bold text-[#1F3964] mb-3">
+        AB 1795: The Smoke Damage Recovery Act (Signed)
+      </h3>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <strong>Author:</strong> Assembly Member Mike Gipson
+        <br />
+        <strong>Status:</strong> Signed September 15, 2026 (Stats. 2026, ch. 240). Effective
+        January 1, 2027. Read the{' '}
+        <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1795" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+          bill text
+        </a>.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        For homes in a wildfire impact zone, this law presumes that smoke damage came from the
+        wildfire if smoke, soot, ash or char is present in a home still standing after the fire.
+        It also makes the insurance company responsible for the cost of necessary sampling and
+        testing, subject to the policy, and sets 30-day deadlines for inspections and undisputed
+        payments. The testing, inspection and payment rules apply only to claims that occur on
+        or after the effective date. For more, see the full article on{' '}
+        <Link href="/resources/smoke-damage-claims" className="text-[#2E74B5] underline">
+          smoke damage claims
+        </Link>.
       </p>
 
       {/* ====== SB 876 ====== */}
       <h3 className="text-xl font-bold text-[#1F3964] mb-3">
-        SB 876: The Disaster Recovery Reform Act
+        SB 876: Disaster Claims and Homeowners Coverage (Signed)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Author:</strong> Senator Steve Padilla (D-San Diego), Chair, Senate
-        Insurance Committee &mdash; in partnership with Insurance Commissioner Ricardo Lara.
+        <strong>Author:</strong> Senator Steve Padilla
         <br />
-        <strong>Status (last update available to us):</strong> Passed the Senate (30&ndash;9)
-        and advanced to the Assembly; in the Assembly Appropriations Committee as of June
-        2026. Not yet enacted. Verify current status at{' '}
+        <strong>Status:</strong> Signed September 27, 2026 (Stats. 2026, ch. 656). The changes
+        described below start January 1, 2028. Read the{' '}
         <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB876" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
-          leginfo.legislature.ca.gov
+          bill text
         </a>.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        SB 876 would impose new requirements on insurers to plan for and respond to large-scale
-        disasters. The bill has two primary components: proactive planning requirements and
-        enhanced penalty provisions.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Insurer disaster recovery plans.</strong> SB 876 would require every insurer
-        writing property insurance in California to develop, maintain, and file a disaster
-        recovery plan with the California Department of Insurance. Plans would have to address:
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>Staffing surge capacity.</strong> How the insurer would scale up its claims
-          handling workforce after a large-scale event, including the use of independent
-          adjusters and catastrophe response teams.
+          <strong>Extended replacement cost.</strong> Insurance companies must offer extended
+          replacement cost coverage of at least 50% above the dwelling limit when the home is
+          eligible for replacement cost coverage. It is an offer, with its own premium. You
+          decide whether to buy it.
         </li>
         <li>
-          <strong>Communication protocols.</strong> How the insurer would reach affected
-          policyholders, including provisions for situations where normal communication
-          infrastructure (mail, phone, internet) may be disrupted.
+          <strong>Additional living expense.</strong> If the policy has a dollar limit for
+          additional living expense, the insurance company must offer at least 50% more. Coverage
+          is defined to include all reasonable additional expenses needed to maintain a
+          comparable standard of living.
         </li>
         <li>
-          <strong>Advance payment procedures.</strong> How the insurer would expedite initial
-          payments and emergency funds to disaster-affected policyholders.
+          <strong>One point of contact.</strong> On a residential claim from a state of emergency,
+          the insurance company must assign a primary point of contact within 30 calendar days
+          after notice of the claim. If that person changes, a written report is due within 15
+          calendar days.
         </li>
         <li>
-          <strong>Claims handling timelines.</strong> Specific commitments for inspection
-          timelines, initial contact, and payment benchmarks during catastrophe events.
+          <strong>Payment when you sign a contract.</strong> The undisputed replacement cost of
+          the structure is due within 30 days after you have a signed contract with a licensed
+          contractor to rebuild, or a contract or escrow to buy a replacement home. The actual cash
+          value must already have been paid, and the insurance company must have adequate proof
+          of loss and documentation of the amount. Late payment accrues interest.
+        </li>
+        <li>
+          <strong>Disaster response plans.</strong> Residential insurance companies must file a
+          disaster response plan with the Department of Insurance before April 1, 2028 and
+          update it every two years. The plans are confidential.
+        </li>
+        <li>
+          <strong>Higher penalties in emergencies.</strong> For unfair practices relating to a
+          state of emergency, the penalty range is $5,000 to $10,000 for each act, and $10,000 to
+          $20,000 if willful. That doubles the usual maximums of $5,000 and $10,000. These
+          penalties are paid to the state, not to you.
+        </li>
+        <li>
+          <strong>Restitution.</strong> The Commissioner may also order an insurance company to
+          repay an individual claimant for direct financial loss caused by an unfair claims
+          practice.
         </li>
       </ul>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Doubled penalties during declared emergencies.</strong> SB 876 would double the
-        administrative penalties that CDI can impose on insurers for violations of California
-        insurance laws during a declared state of emergency. Under existing law, CDI already has
-        authority to fine insurers for unfair claims settlement practices. SB 876 would increase
-        the financial consequences during the specific window when policyholders are most
-        vulnerable and insurer misconduct is most harmful &mdash; counteracting the cost-cutting
-        pressure carriers face when handling tens of thousands of simultaneous claims after a
-        disaster.
-      </p>
-
-      {/* ====== SB 877 ====== */}
-      <h3 className="text-xl font-bold text-[#1F3964] mb-3">
-        SB 877: Residential Property Insurance: Loss Estimate Transparency
-      </h3>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Author:</strong> Senator Sasha Ren&eacute;e P&eacute;rez (D-Pasadena)
-        <br />
-        <strong>Status (last update available to us):</strong> Passed Senate Insurance
-        Committee (April 2026); in Senate Appropriations as of mid-2026. Verify current
-        status at{' '}
-        <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB877" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
-          leginfo.legislature.ca.gov
-        </a>.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        SB 877 targets the opacity of the claims adjustment process. If enacted, it would require insurers to:
-      </p>
-      <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-        <li>
-          Disclose to claimants <strong>every version of every claims-related document</strong> within
-          15 calendar days of creating it.
-        </li>
-        <li>
-          Include <strong>what changed between versions, who approved the change, and why</strong>.
-        </li>
-        <li>
-          Disclose the <strong>full name and title</strong> of every person who created, ordered,
-          reviewed, or approved a document.
-        </li>
-      </ul>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        This directly addresses the &ldquo;black box&rdquo; problem &mdash; where the insurer produces
-        a number, the policyholder disagrees, and there is no way to see how the number was derived, who
-        approved it, or what changed between the initial estimate and the final offer. When an
-        insurer&rsquo;s estimate drops between versions, the policyholder would know who made the change
-        and what justification was given.
-      </p>
-
-      {/* ====== SB 878 ====== */}
-      <h3 className="text-xl font-bold text-[#1F3964] mb-3">
-        SB 878: Insurance Business Practices (Payment Accountability Act)
-      </h3>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Author:</strong> Senator Sasha Ren&eacute;e P&eacute;rez
-        <br />
-        <strong>Status (last update available to us):</strong> Recommended &ldquo;do pass
-        as amended&rdquo; by committee (4&ndash;2) on April 22, 2026; re-referred to Senate
-        Appropriations. Verify current status at{' '}
-        <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB878" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
-          leginfo.legislature.ca.gov
-        </a>.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        This bill gives California&rsquo;s claims handling deadlines real financial consequences:
-      </p>
-      <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
-        <li>
-          Codifies existing regulatory deadlines for insurer response, acceptance/denial, and payment.
-        </li>
-        <li>
-          Imposes a <strong>20% annual penalty</strong> on insurers who miss deadlines.
-        </li>
-        <li>
-          Penalty includes the overdue claim amount plus 20% annual interest plus{' '}
-          <strong>reasonable and necessary attorney&rsquo;s fees</strong>.
-        </li>
-      </ul>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        California&rsquo;s fair claims settlement regulations already impose deadlines &mdash; 15 days
-        to acknowledge a claim, 40 days to accept or deny, 30 days to pay after acceptance. But the
-        consequences for violation are diffuse: a CDI complaint, a potential bad faith lawsuit,
-        regulatory action that may or may not materialize. SB 878 would attach a direct, automatic
-        financial penalty. An insurer that sits on your claim for six months would owe the claim amount
-        plus 10% in interest penalties plus your attorney&rsquo;s fees.
-      </p>
 
       {/* ====== AB 1680 ====== */}
       <h3 className="text-xl font-bold text-[#1F3964] mb-3">
-        AB 1680: Make It FAIR Act
+        AB 1680: FAIR Plan Oversight (Signed)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        <strong>Author:</strong> Assembly Member Lisa Calderon (Chair, Assembly Insurance Committee)
+        <strong>Author:</strong> Assembly Member Lisa Calderon
         <br />
-        <strong>Sponsor:</strong> Insurance Commissioner Ricardo Lara
-        <br />
-        <strong>Status (last update available to us):</strong> Passed the Assembly
-        Third Reading 62&ndash;8 on May 21, 2026 and has moved to the Senate. Verify
-        current status at{' '}
+        <strong>Status:</strong> Signed September 27, 2026 (Stats. 2026, ch. 540). Read the{' '}
         <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1680" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
-          leginfo.legislature.ca.gov
+          bill text
         </a>.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The FAIR Plan currently offers bare-bones fire coverage. Policyholders who need water damage
-        coverage, personal injury liability, theft protection, or other standard homeowner&rsquo;s
-        coverages must purchase a separate &ldquo;difference in conditions&rdquo; (DIC) policy &mdash;
-        often at significant additional cost and from a different carrier. AB 1680 would require the
-        FAIR Plan to offer <strong>comprehensive homeowner&rsquo;s coverage</strong> comparable to
-        standard HO-3 policies.
+        An earlier version of this bill was described as requiring the FAIR Plan to offer full
+        homeowner&rsquo;s coverage. The version that was signed is narrower. It requires the FAIR
+        Plan to correct violations found in the Department of Insurance&rsquo;s examinations, with a
+        penalty of up to $20,000 for each failure to do so on time. It also allows the
+        Commissioner to require the FAIR Plan to change its policy limits and to offer more fair
+        rental value coverage in its renters&rsquo; program.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Additional provisions include climate risk assessments, public access to Governing Committee
-        meetings, annual reporting requirements, and implementation of reforms identified in CDI&rsquo;s
-        Report of Examination, which found the FAIR Plan failed to comply with 17 recommendations
-        regarding financial condition, corporate governance, and consumer protections.
-      </p>
-      <p className="text-gray-700 leading-relaxed mb-4">
-        Over 450,000 California homeowners are now on the FAIR Plan &mdash; many involuntarily, after
-        being nonrenewed by their standard carrier. Requiring them to buy a second policy to get
-        coverage that standard market policyholders receive in a single policy is an additional financial
-        burden on families who are already paying more for less. For more on the FAIR Plan&rsquo;s
-        current coverage and limitations, see the full article on{' '}
+        If you have a FAIR Plan policy, you might still need a separate &ldquo;difference in
+        conditions&rdquo; (DIC) policy for water damage, theft, and liability. For more on what the
+        FAIR Plan covers, see the full article on{' '}
         <Link href="/resources/california-fair-plan" className="text-[#2E74B5] underline">
           FAIR Plan claims
         </Link>.
@@ -429,43 +367,86 @@ export default function Content() {
 
       {/* ====== SB 1301 ====== */}
       <h3 className="text-xl font-bold text-[#1F3964] mb-3">
-        SB 1301: Nonrenewal Guardrails to Preserve Coverage Act
+        SB 1301: Nonrenewal Notices and Reasons (Signed)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         <strong>Author:</strong> Senator Ben Allen
         <br />
-        <strong>Status:</strong> Passed Senate Insurance Committee (April 2026); now in Senate Appropriations
-        <br />
-        <strong>Would take effect:</strong> July 1, 2027
+        <strong>Status:</strong> Signed September 27, 2026 (Stats. 2026, ch. 693). The changes
+        below start January 1, 2028. Read the{' '}
+        <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1301" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+          bill text
+        </a>.
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>180-day nonrenewal notice</strong> &mdash; up from the current 75 days for most
-          homeowner&rsquo;s policies.
+          <strong>90 days&rsquo; notice.</strong> Notice of nonrenewal goes from 75 days to 90
+          days before the policy expires. An earlier version of the bill called for 180 days.
         </li>
         <li>
-          Insurers must provide <strong>detailed, specific explanations</strong> for nonrenewals,
-          referencing the specific underwriting guideline provision justifying the decision.
+          <strong>A plain-language explanation</strong> of the reasons, with the non-aerial
+          photos the insurance company relied on. You can also request the inspection findings and
+          reports, which are due within 15 days.
         </li>
         <li>
-          Must <strong>disclose all information used</strong> in the nonrenewal decision.
+          <strong>Time to fix the problem.</strong> If the reason is a condition you can fix, the
+          insurance company must give you at least 90 days to fix it or provide more information.
         </li>
         <li>
-          <strong>Prohibits nonrenewal or cancellation</strong> for merely inquiring about filing a
-          claim or for filing claims within the deductible amount.
+          <strong>A right to dispute wrong information.</strong> The insurance company must
+          acknowledge your dispute within 10 days and give you a written decision within 30 days
+          after that. If the dispute is about the condition of the property, you can request an
+          in-person inspection.
+        </li>
+        <li>
+          <strong>No nonrenewal for asking questions.</strong> An insurance company cannot refuse
+          to renew because you asked about your coverage. It also cannot refuse to renew solely
+          because of certain claims, such as a claim that was not paid or was within your
+          deductible. An exception applies to unpaid and within-deductible claims if there were at
+          least three claims about the same condition in three years.
+        </li>
+        <li>
+          <strong>Roof age.</strong> An insurance company cannot refuse to renew solely because of
+          the age of the roof if an independent inspection that you pay for confirms at least five
+          years of useful life remaining.
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The current 75-day nonrenewal notice is often insufficient for homeowners in fire-prone areas to
-        find replacement coverage &mdash; particularly when multiple carriers are simultaneously pulling
-        out of the same regions. Six months gives families meaningful time to shop alternatives, harden
-        their homes, or pursue regulatory relief. The prohibition on retaliation for claim inquiries
-        addresses a real and documented practice: policyholders who call to ask whether something is
-        covered, without filing a claim, and then receive a nonrenewal notice. For more on your rights
-        when your carrier drops you, see the full article on{' '}
+        Until January 1, 2028, the 75-day notice rule still applies. For more on your rights
+        when your insurance company drops you, see the full article on{' '}
         <Link href="/resources/nonrenewal-cancellation" className="text-[#2E74B5] underline">
           non-renewal and cancellation
         </Link>.
+      </p>
+
+      {/* ====== SB 877 and SB 878 ====== */}
+      <h3 className="text-xl font-bold text-[#1F3964] mb-3">
+        SB 877 and SB 878 (Vetoed)
+      </h3>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <strong>Author:</strong> Senator Sasha Ren&eacute;e P&eacute;rez
+        <br />
+        <strong>Status:</strong> Both passed the Legislature and were vetoed by the Governor on
+        September 27, 2026. <strong>Neither one is law.</strong> Read{' '}
+        <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB877" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+          SB 877
+        </a>{' '}
+        and{' '}
+        <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB878" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+          SB 878
+        </a>.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        SB 877 was about loss estimate transparency. It was meant to show policyholders how
+        the insurance company&rsquo;s estimate changed from one version to the next. SB 878 would
+        have added financial consequences for insurance companies that miss payment deadlines.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The existing rules still apply. Under Insurance Code &sect; 2071, you can request copies
+        of claim-related documents, and the insurance company has 15 calendar days to provide
+        them. The Fair Claims Settlement Practices Regulations still set the deadlines: 15 days to
+        acknowledge a claim, 40 days after proof of claim to accept or deny it, and 30 days to pay
+        undisputed amounts after acceptance.
       </p>
 
       {/* ====== SB 1076 ====== */}
@@ -500,12 +481,13 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         <strong>Author:</strong> Assembly Member John Harabedian
         <br />
-        <strong>Status:</strong> Held in committee (status uncertain)
+        <strong>Status:</strong> Not enacted. Held in the Senate Appropriations Committee on August 29,
+        2025, and the two-year session ended without it passing.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        AB 597 would cap Public Adjuster fees at 15% of insurance payouts for claims arising from
-        declared disasters and prohibit Public Adjuster solicitation while emergency conditions are
-        present. It also includes a right to rescind contracts solicited during prohibited periods.
+        AB 597 would have capped Public Adjuster fees at 15% of insurance payouts for claims arising from
+        declared disasters and prohibited Public Adjuster solicitation while emergency conditions are
+        present. It also included a right to rescind contracts solicited during prohibited periods.
         For more on this bill, see the full article on{' '}
         <Link href="/resources/ab-597-public-adjuster-regulations" className="text-[#2E74B5] underline">
           AB 597 and Public Adjuster regulations
@@ -567,8 +549,8 @@ export default function Content() {
           reduces future losses and improves insurability.
         </li>
         <li>
-          <strong>Accountability (pending).</strong> SB 876 would require insurers to plan for
-          disasters and double the consequences for misconduct during emergencies.
+          <strong>Accountability.</strong> Starting in 2028, SB 876 requires disaster response
+          plans and doubles the maximum penalties for unfair practices in an emergency.
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
@@ -604,28 +586,27 @@ export default function Content() {
           high-risk areas and lower-income homeowners.
         </li>
         <li>
-          <strong>SB 876</strong> (pending) would require insurer disaster recovery plans and
-          double penalties for claims handling violations during declared emergencies.
+          <strong>SB 876</strong> (starting January 1, 2028) requires larger coverage offers, a
+          primary point of contact on disaster claims, and higher penalties in emergencies.
         </li>
         <li>
           <strong>Building code upgrade coverage</strong> of at least 10% of the dwelling limit
           is mandatory on all homeowner policies issued or renewed after July 1, 2026.
         </li>
         <li>
-          <strong>SB 877</strong> (pending) would require insurers to disclose every version of every
-          claims document within 15 days, including who approved changes and why.
+          <strong>AB 1795</strong> (starting January 1, 2027) presumes that smoke damage in a
+          wildfire impact zone came from the wildfire, and covers necessary testing.
         </li>
         <li>
-          <strong>SB 878</strong> (pending) would impose a 20% annual penalty plus attorney&rsquo;s
-          fees on insurers who miss claims handling deadlines.
+          <strong>AB 1680</strong> requires the FAIR Plan to correct violations found in state
+          examinations. It does not require full homeowner&rsquo;s coverage.
         </li>
         <li>
-          <strong>AB 1680</strong> (pending) would require the FAIR Plan to offer comprehensive
-          homeowner&rsquo;s coverage comparable to standard HO-3 policies.
+          <strong>SB 1301</strong> (starting January 1, 2028) extends nonrenewal notice to 90 days
+          and requires a detailed explanation.
         </li>
         <li>
-          <strong>SB 1301</strong> (pending) would extend nonrenewal notice to 180 days and require
-          specific written justifications.
+          <strong>SB 877 and SB 878</strong> were vetoed and are not law.
         </li>
         <li>
           Policyholders should review their current policies to understand how these laws affect
