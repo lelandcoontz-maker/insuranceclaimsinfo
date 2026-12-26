@@ -106,8 +106,8 @@ class InsuranceGuidePDF:
             PageBreak(), Spacer(1, 90),
             _p('Need Help With Your Claim?', _bold('help', 22, spaceAfter=16)),
             _p("If you're dealing with an insurance company that isn't treating you fairly, you don't have to "
-               "fight alone. A licensed public adjuster works for you — not the insurance company — to make sure "
-               "you receive every dollar you're entitled to under your policy.", BODY),
+               "fight alone. A licensed Public Adjuster works for you, not the insurance company, to help you "
+               "pursue what you're owed under your policy.", BODY),
             Spacer(1, 14),
             _p('Visit: insuranceclaimsinfo.com', _bold('visit', 14, spaceAfter=4)),
             _p('Free resources, guides, and expert help for policyholders', _style('g3', textColor=GRAY)),

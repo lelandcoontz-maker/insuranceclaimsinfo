@@ -3681,10 +3681,10 @@ export const CATEGORIES: Category[] = [
       },
       {
         icon: '📋',
-        title: 'AB 597: New Public Adjuster Regulations',
-        desc: 'New California rules for PA contracts, fees, and solicitation — what consumers should look for and how these rules protect you.',
+        title: 'AB 597: The Public Adjuster Fee Cap Bill That Did Not Pass',
+        desc: 'What AB 597 would have changed about Public Adjuster contracts, fees, and solicitation, and what current California law says.',
         href: '/resources/ab-597-public-adjuster-regulations',
-        tag: 'New Law',
+        tag: 'Not Law',
         tagColor: 'bg-red-100 text-red-700',
       },
       {

@@ -42,7 +42,7 @@ export default function Content() {
         FAIR Plan does and does not cover, the $3 million residential cap, how
         to apply, how the claims process actually works, the CDI examination
         findings on systemic claims-handling failures, the 2025 <em>Aliff</em>{' '}
-        smoke-damage ruling, the pending AB 1680 and enacted AB 226 reforms, and
+        smoke-damage ruling, the AB 1680 and AB 226 reforms, and
         why a Difference in Conditions (DIC) policy is almost always essential.
       </p>
 
@@ -621,44 +621,39 @@ export default function Content() {
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
-        AB 1680: The Make It FAIR Act (pending)
+        AB 1680: The Make It FAIR Act (enacted)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Assembly Bill 1680, known as the Make It FAIR Act and authored by
-        Assemblymember Lisa Calderon (D-Whittier) with Commissioner Ricardo
-        Lara as sponsor, represents a significant effort to reform the FAIR
-        Plan and expand its coverage options. The legislation would address
-        several of the most critical gaps in FAIR Plan coverage, including:
+        Assembly Bill 1680, authored by Assemblymember Lisa Calderon, was signed on
+        September 27, 2026 (<strong>Chapter 540, Statutes of 2026</strong>). The final law is
+        narrower than the earlier proposal. It does <strong>not</strong> require the FAIR Plan
+        to offer a full homeowner policy. It does the following:
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          Requiring the FAIR Plan to offer a comprehensive homeowner policy
-          option that more closely resembles standard market coverage
+          Requires the FAIR Plan to correct violations found in the Department of
+          Insurance&rsquo;s examinations, with a penalty of up to $20,000 for each failure to
+          do so on time
         </li>
         <li>
-          Expanding coverage to include perils currently excluded from the
-          basic FAIR Plan form
+          Allows the Insurance Commissioner to require the FAIR Plan to change its policy limits
         </li>
         <li>
-          Strengthening claims handling standards and timelines specific to
-          the FAIR Plan
+          Allows the Commissioner to require more fair rental value coverage in the FAIR
+          Plan&rsquo;s renters&rsquo; program
         </li>
         <li>
-          Addressing the FAIR Plan&rsquo;s governance structure and
-          accountability to policyholders
+          Requires reports on how many FAIR Plan policyholders move to regular insurance
+          companies through the clearinghouse programs, starting May 1, 2027
         </li>
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
-        As of mid-2026, AB 1680 remains in the Assembly Appropriations
-        suspense file and has not been enacted. If enacted as proposed, AB
-        1680 would fundamentally change the FAIR Plan from a bare-bones fire
-        policy into something closer to actual homeowner insurance. That
-        would reduce (though not eliminate) the need for a separate DIC
-        policy and would provide meaningful additional protection for the
-        hundreds of thousands of families currently relying on the FAIR Plan
-        as their only fire coverage. Verify the bill&rsquo;s current status
-        at the California Legislature website before relying on its
-        provisions.
+        AB 1680 does not add water damage, theft or liability coverage to a FAIR Plan policy, so
+        most homeowners still need a separate DIC policy. You can read the{' '}
+        <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1680" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">
+          text of AB 1680
+        </a>{' '}
+        at the California Legislature website.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
@@ -740,10 +735,8 @@ export default function Content() {
           AB 226 (FAIR Plan Stabilization Act) was enacted in October 2025
           and provides the FAIR Plan with bond financing and longer
           assessment timelines, but it does not change consumer coverage
-          forms. AB 1680 (Make It FAIR Act), which would expand coverage
-          options, remains pending. Current policyholders should plan based
-          on the FAIR Plan as it exists today, not on what reforms may
-          eventually bring.
+          forms. AB 1680 was signed in September 2026. It adds oversight of
+          the FAIR Plan but does not require full homeowner coverage.
         </li>
         <li>
           A DIC policy is not optional for most homeowners. Without one, a

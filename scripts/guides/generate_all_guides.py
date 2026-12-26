@@ -2672,7 +2672,7 @@ def build_bad_faith_kit():
     pdf.body_text(
         "A consulting engineer, often called a forensic engineer, inspects damage and writes reports with "
         "opinions about what caused it. In my experience, many of the engineers insurance companies hire are "
-        "this kind of consultant. They do not design projects, and they are not the engineer of record on new "
+        "this kind of consultant. Many of them do not design projects, and are not the engineer of record on new "
         "buildings or repairs. Many of their firms do most of their work for insurance companies, so they "
         "depend on those companies for future assignments."
     )
@@ -2790,8 +2790,8 @@ def build_bad_faith_kit():
     ])
     pdf.body_text(
         "If the emotional distress is severe enough to warrant professional help — therapy, counseling, or "
-        "medication — seek it and document it. Treatment records from a mental health professional are powerful "
-        "evidence in a bad faith case. They show that the carrier's conduct caused real, clinically significant harm."
+        "medication — seek it and document it. Treatment records from a mental health professional can be "
+        "important evidence in a bad faith case. They can help show that the insurance company's conduct caused real harm."
     )
     pdf.callout_box(
         "Courts have gone both ways. In Major v. Western Home Insurance Co. (2009) 169 Cal.App.4th 1197, a "

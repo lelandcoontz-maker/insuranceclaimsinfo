@@ -289,7 +289,7 @@ export default function Content() {
         },
         {
           question: 'How do Public Adjuster fees work?',
-          answer: "Public Adjusters typically work on contingency — paid a percentage of the settlement they help recover, with no upfront cost. The PA only gets paid when you get paid. In California, contract percentages typically run 10–15% depending on size and complexity. California has no statutory percentage cap on PA fees; the commonly cited 10% catastrophe figure is industry contract practice, not statutory law (the contract itself sets the fee, subject to Insurance Code §15027's written-disclosure requirements). AB 597 (2025–2026 session) is pending legislation that would impose a 15% cap on catastrophic-disaster claims if enacted, but it has not been enacted — it is currently held in Senate Appropriations.",
+          answer: "Public Adjusters typically work on contingency — paid a percentage of the settlement they help recover, with no upfront cost. The PA only gets paid when you get paid. In California, contract percentages typically run 10–15% depending on size and complexity. California has no statutory percentage cap on PA fees; the commonly cited 10% catastrophe figure is industry contract practice, not statutory law (the contract itself sets the fee, subject to Insurance Code §15027's written-disclosure requirements). A 2025–2026 bill, AB 597, would have imposed a 15% cap on catastrophic-disaster claims, but it did not pass.",
         },
         {
           question: 'When should I hire a Public Adjuster versus an attorney or contractor?',

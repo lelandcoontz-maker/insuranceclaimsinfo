@@ -73,11 +73,9 @@ export default function Content() {
         with the claim.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Pending legislation (AB 597, 2025&ndash;2026 session) would, if enacted, impose a
-        statutory cap on Public Adjuster fees for catastrophic-disaster claims at{' '}
-        <strong>15%</strong> of the amount paid by the insurer after the contract date.
-        AB 597 has not been enacted as of this writing; the 15% cap is a proposal, not
-        current law.
+        A 2025&ndash;2026 bill, AB 597, would have capped Public Adjuster fees on
+        catastrophic-disaster claims at <strong>15%</strong> of the amount paid by the insurer
+        after the contract date. It did not pass, and it is not law.
       </p>
 
       <CalloutBox variant="legal" title="California Insurance Code §§15027 and 15027.5 — What They Actually Say">
@@ -276,7 +274,7 @@ export default function Content() {
         },
         {
           question: 'Does California cap Public Adjuster fees by statute?',
-          answer: "No. California Insurance Code §15027.5 governs the agency relationship between the PA and the insured and requires disclosure of any third-party compensation, but it does not impose a numerical fee cap — there is no statutory 10% disaster cap. The 10% figure often seen on catastrophe contracts is industry contract practice, not statutory law. The contract itself sets the fee, subject to §15027's requirements that the percentage be stated in writing and disclosed up front. Pending legislation AB 597 (2025–2026 session) would, if enacted, impose a 15% cap for catastrophic-disaster claims, but AB 597 has not been enacted as of this writing.",
+          answer: "No. California Insurance Code §15027.5 governs the agency relationship between the PA and the insured and requires disclosure of any third-party compensation, but it does not impose a numerical fee cap — there is no statutory 10% disaster cap. The 10% figure often seen on catastrophe contracts is industry contract practice, not statutory law. The contract itself sets the fee, subject to §15027's requirements that the percentage be stated in writing and disclosed up front. A 2025–2026 bill, AB 597, would have imposed a 15% cap for catastrophic-disaster claims, but it did not pass.",
         },
         {
           question: 'When is hiring a PA worth the fee?',

@@ -2,11 +2,11 @@ import Link from 'next/link'
 import { CalloutBox } from '@/components/content/CalloutBox'
 
 export const meta = {
-  title: "AB 597: Proposed Public Adjuster Regulations in California",
+  title: "AB 597: The Public Adjuster Fee Cap Bill That Did Not Pass",
   description:
-    "AB 597 would cap California Public Adjuster fees at 15% for catastrophe claims and add new contract and solicitation rules. Held in Senate Appropriations.",
+    "AB 597 would have capped California Public Adjuster fees at 15% on catastrophe claims. It did not pass. What the bill proposed and what current law says.",
   summary:
-    'AB 597 is a pending California bill that would cap Public Adjuster fees at 15% on catastrophic-disaster claims and add new contract and solicitation rules. As of August 2025 it is held in Senate Appropriations and is not yet law.',
+    'AB 597 was a California bill that would have capped Public Adjuster fees at 15% on catastrophic-disaster claims and added new contract and solicitation rules. It was held in Senate Appropriations in August 2025 and did not pass before the 2025-2026 session ended. It is not law.',
 }
 
 export default function Content() {
@@ -20,28 +20,23 @@ export default function Content() {
         </p>
       </CalloutBox>
 
-      <CalloutBox variant="warning" title="AB 597 Status: Pending — Not Enacted">
+      <CalloutBox variant="warning" title="AB 597 Status: Did Not Pass">
         <p>
           AB 597 (Assemblymember John Harabedian, D-Pasadena, &ldquo;The Insurance Payment
-          Protection Act,&rdquo; sponsored by the California Department of Insurance) is a
-          pending California bill. It is <strong>not law</strong>. As of the last status
-          update available to us (August 29, 2025), the bill was held under submission in the
-          California Senate Appropriations Committee suspense file and had not been signed by
-          the Governor. The 2025&ndash;2026 legislative session continues through September
-          2026, so the status may have changed. Verify current status at the legislature
-          link below before relying on this snapshot.
+          Protection Act,&rdquo; sponsored by the California Department of Insurance) is{' '}
+          <strong>not law</strong>. The Senate Appropriations Committee held the bill on
+          August 29, 2025, and the 2025&ndash;2026 legislative session ended without it passing.
+          A similar bill could be introduced in a later session.
         </p>
       </CalloutBox>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        This page describes a bill that has been introduced in the California Legislature but
-        has not become law. Until AB 597 is enacted, none of the provisions described below
-        are enforceable, and current law continues to govern Public Adjuster contracts and
-        fees.
+        This page describes a bill that did not become law. None of the provisions described
+        below are in effect. Current law continues to govern Public Adjuster contracts and fees.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        What AB 597 Would Do, If Enacted
+        What AB 597 Would Have Done
       </h2>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
@@ -87,7 +82,7 @@ export default function Content() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        Track AB 597
+        Read the Bill
       </h2>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
@@ -97,9 +92,9 @@ export default function Content() {
             rel="noopener noreferrer"
             className="text-[#2E74B5] underline"
           >
-            California Legislative Information AB-597 status page
+            California Legislative Information AB-597 page
           </a>{' '}
-          &mdash; authoritative source for current bill status, amendments, and committee
+          &mdash; the official record of the bill&rsquo;s text, amendments, and committee
           actions.
         </li>
         <li>
@@ -107,20 +102,17 @@ export default function Content() {
             href="/resources/new-california-insurance-laws-2025-2026"
             className="text-[#2E74B5] underline"
           >
-            Omnibus 2025&ndash;2026 California insurance-laws tracker
+            New California insurance laws for 2025 and 2026
           </Link>{' '}
-          &mdash; covers AB 597 alongside other pending insurance legislation.
+          &mdash; covers the bills that were signed, vetoed, or did not pass.
         </li>
       </ul>
 
       <CalloutBox variant="legal" title="Editorial Note">
         <p>
-          This page will be expanded into a full explainer once AB 597 is enacted, killed, or
-          substantially amended. The page was previously published with framing that
-          incorrectly described AB 597 as enacted law taking effect January 1, 2026. That
-          framing was corrected on 2026-05-17 to match the bill&rsquo;s actual status
-          (pending, held in Senate Appropriations) after primary-source verification at the
-          California Legislature&rsquo;s bill information site.
+          This page was once published with wording that incorrectly described AB 597 as enacted
+          law. That was corrected on May 17, 2026. It was updated on December 26, 2026 to show
+          that the session ended without the bill passing.
         </p>
       </CalloutBox>
       <hr className="my-8 border-gray-300" />
