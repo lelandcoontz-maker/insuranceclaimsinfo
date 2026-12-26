@@ -29,12 +29,14 @@ export default function Content() {
         different.
       </p>
 
-      <CalloutBox variant="important" title="Do Not Use the Word &quot;Backup&quot;">
+      <CalloutBox variant="important" title="Be Careful With the Word &quot;Backup&quot;">
         <p>
-          Do not describe what happens when your own plumbing develops a blockage and water overflows
-          from a low fixture in your home as a &quot;backup.&quot; Using that word can trigger a policy
-          exclusion that may not actually apply to your loss. The more precise &mdash; and correct &mdash;
-          terms are <strong>blockage</strong> (or <strong>stoppage</strong>) and <strong>overflow</strong> (or <strong>fill-up</strong>).
+          People often call any toilet or drain overflow a &quot;backup.&quot; In an insurance policy, that
+          word can point to an exclusion that may not apply to your loss. When your own plumbing develops a
+          blockage and water overflows from a low fixture, the more precise terms are{' '}
+          <strong>blockage</strong> (or <strong>stoppage</strong>) and <strong>overflow</strong> (or{' '}
+          <strong>fill-up</strong>). Describe accurately what happened and what the plumber found. If you do
+          not know the cause yet, you might consider saying so.
         </p>
       </CalloutBox>
 
@@ -253,9 +255,10 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         If a homeowner finds fish guts, restaurant napkins, menu fragments, and commercial food waste
         coming out of their toilet or bathtub drain &mdash; waste that clearly did not originate from
-        their household &mdash; that is unmistakable evidence of a <em>true sewer backup</em>. Someone
-        else&apos;s sewage is flowing the wrong direction through the sewer system and coming up through
-        the homeowner&apos;s fixtures.
+        their household &mdash; that is strong evidence of a <em>true sewer backup</em>. It
+        suggests someone else&apos;s sewage is flowing the wrong direction through the sewer system and
+        coming up through the homeowner&apos;s fixtures. A plumber&apos;s camera inspection can help confirm
+        where the blockage is.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         Compare that to the internal blockage scenario: if a homeowner sees their own household waste
@@ -574,11 +577,13 @@ export default function Content() {
         Varela v. State Farm General Insurance Co. (E.D. Cal. 2021)
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        A California federal court <strong>denied State Farm&apos;s motion for summary judgment</strong>,
-        finding that water escaping from a failed plumbing line does not qualify as &quot;water below the
-        surface of the ground&quot; under the policy exclusion. The case later settled &mdash; but the
-        ruling stands as published authority that the exclusion does not apply to domestic plumbing pipe
-        failures under a slab.
+        A California federal court <strong>denied State Farm&apos;s motion for summary judgment</strong>.
+        The question was whether the &quot;water below the surface of the ground&quot; exclusion applied to
+        water from a broken plumbing pipe beneath the home&apos;s slab. The court found the exclusion
+        ambiguous, concluded that a reasonable insured could read it as limited to natural water, and held
+        that it did not apply to the claimed loss. The ruling denied State Farm&apos;s motion and was not a
+        final judgment in the case. It is published at 555 F.Supp.3d 983. A federal trial court decision is not binding on other courts, and the court noted that it had found
+        no binding precedent on this wording. (<a href="https://law.justia.com/cases/federal/district-courts/california/caedce/1:2019cv00617/354883/40/" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Read the opinion</a>.)
       </p>
 
       <h3 className="text-lg font-bold text-[#1F3964] mb-3">
@@ -681,7 +686,7 @@ export default function Content() {
         <li>
           <strong>Be precise with your language.</strong> When reporting a loss to your insurance company,
           describe what happened mechanically: &quot;We had a blockage in our drain pipe that caused water
-          to overflow from the shower drain.&quot; Do not say &quot;the sewer backed up.&quot;
+          to overflow from the shower drain.&quot; If that is what happened, &quot;the sewer backed up&quot; is not an accurate description.
         </li>
         <li>
           <strong>Make sure the plumber&apos;s report is accurate.</strong> Plumbers sometimes use
