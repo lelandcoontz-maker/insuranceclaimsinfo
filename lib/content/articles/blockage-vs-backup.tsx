@@ -397,8 +397,47 @@ export default function Content() {
         <li><strong>Contra proferentem</strong> &mdash; Ambiguous policy provisions are construed against the insurer and in favor of coverage. (<em>AIU Ins. Co. v. Superior Court</em>, 51 Cal. 3d 807 (1990))</li>
         <li><strong>Reasonable expectations</strong> &mdash; Courts interpret ambiguous provisions &quot;in accord with the objectively reasonable expectations of the insured.&quot; (<em>Bank of the West v. Superior Court</em>, 2 Cal. 4th 1254 (1992))</li>
         <li><strong>Strict construction of exclusions</strong> &mdash; Exclusionary clauses are strictly construed in the insured&apos;s favor. (<em>Montrose Chemical Corp. v. Admiral Ins. Co.</em>, 10 Cal. 4th 645 (1995))</li>
-        <li><strong>Burden of proof</strong> &mdash; The insurer bears the burden of proving a policy exclusion applies. Where a court applies the property-line test, that includes proving the blockage was off the property. The California decisions above did not adopt that test.</li>
+        <li><strong>Burden of proof</strong> &mdash; The insured first shows a loss within the policy&apos;s coverage during the policy period. The insurance company then bears the burden of proving that an exclusion applies. Where a court applies the property-line test, that includes proving the blockage was off the property. The California decisions above did not adopt that test.</li>
       </ul>
+
+      <h3 className="text-lg font-bold text-[#1F3964] mb-3">
+        Slow Roots, Sudden Blockage: California&apos;s Efficient Proximate Cause Doctrine
+      </h3>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Fine roots can grow in a drain line for years while the drain keeps working. Then someone flushes
+        a wipe or another product that does not dissolve, it catches on the roots, and the line plugs.
+        The roots are a long-term condition. In my opinion, the blockage and the overflow are sudden.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <strong>That view is consistent with California&apos;s{' '}
+        <Link href="/resources/efficient-proximate-cause-doctrine" className="text-blue-700 underline hover:text-blue-900">
+          efficient proximate cause doctrine
+        </Link>.</strong>{' '}
+        When a covered cause and an excluded cause combine to produce a loss, the question is which one was
+        the <em>predominant</em> cause, not which one came first. (<a href="https://law.justia.com/cases/california/supreme-court/3d/48/395.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Garvey v. State Farm Fire &amp; Casualty Co.</a>{' '}
+        (1989) 48 Cal.3d 395.) Under Insurance Code section 530, a loss proximately caused by a covered
+        peril is covered even if a peril outside the policy was a <em>remote</em> cause. The reverse is also true:
+        there is no coverage if the covered peril was only the remote cause. Roots that sat in
+        a working drain for years may be only a remote cause of an overflow that happened the day the line
+        plugged. Timing alone does not decide it, but years of normal
+        drainage are evidence that the roots were not the predominant cause.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <a href="https://law.justia.com/cases/california/supreme-court/2d/59/21.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900">Sabella v. Wisler</a>{' '}
+        (1963) 59 Cal.2d 21 offers a useful comparison. A house built on poorly compacted fill had almost no
+        settling damage for about four years. Then a negligently installed sewer pipe broke, waste water poured into the fill, and the house settled. The policy excluded settling. The California Supreme Court held that the broken pipe
+        was the predominant cause, and it relied on the lack of earlier damage. The pattern is similar: a
+        long-standing condition that was causing little or no trouble, followed by a sudden event.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The doctrine has limits. It applies when there are two distinct causes, each able to cause the loss on
+        its own, not one cause with two labels. In <em>Penn-America</em>, the court declined to apply it,
+        finding that the only cause of the damage was the backup itself. None of the California
+        decisions discussed here involved roots combined with a flushed item. The doctrine is therefore most useful in answering a denial based on
+        root growth, wear and tear, or lack of maintenance. It does not settle whether the backup exclusion
+        applies. Helpful facts may include how long the line had drained normally and what the plumber
+        pulled out of it. How the doctrine applies to a particular loss is a question for an attorney.
+      </p>
 
       {/* ================================================================ */}
       {/* SECTION: FLOOD OVERRIDE */}
