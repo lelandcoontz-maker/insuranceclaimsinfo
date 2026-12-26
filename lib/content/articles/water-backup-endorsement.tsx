@@ -29,8 +29,8 @@ export default function Content() {
         it covers. Most policyholders who need it do not know they need it until a loss
         happens. And perhaps most importantly, a significant number of claims that get labeled
         as &ldquo;sewer backup&rdquo; by insurance adjusters are not actually sewer backups at
-        all &mdash; they are plumbing blockages, overflows, or accidental discharges that should
-        be covered under the base policy without any endorsement and without any sub-limit.
+        all &mdash; they are plumbing blockages, overflows, or accidental discharges that may be covered under the base policy, without the endorsement or its
+        sub-limit, depending on the policy wording and the state.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         That last point is the most important thing in this article. If you take nothing else
@@ -124,8 +124,8 @@ export default function Content() {
         backup, the sub-limit may be all you get. But if the loss is actually a plumbing
         blockage with overflow &mdash; which is{' '}
         <Link href="/resources/accidental-discharge-overflow" className="text-[#2E74B5] hover:underline">accidental discharge or overflow</Link>{' '}
-        &mdash; the claim should be covered under the base policy&rsquo;s dwelling coverage
-        with no sub-limit. The difference between a $5,000 payment and a $50,000 payment can
+        &mdash; the claim may be covered under the base
+        policy&rsquo;s dwelling coverage with no backup sub-limit. The difference between a $5,000 payment and a $50,000 payment can
         come down entirely to whether the event is correctly classified.
       </p>
 
@@ -208,16 +208,15 @@ export default function Content() {
         <Link href="/resources/accidental-discharge-overflow" className="text-[#2E74B5] hover:underline">accidental discharge or overflow of water from within a plumbing system</Link>
         . On the standard HO-3, the dwelling coverage is written on an open-perils basis &mdash;
         every direct physical loss is covered unless specifically excluded &mdash; and the water
-        exclusion that bars &ldquo;water that backs up through sewers or drains&rdquo; does not
-        bar discharge or overflow that originates from a plumbing system inside the dwelling.
+        exclusion that bars &ldquo;water that backs up through sewers or drains&rdquo; has been read by some courts not to bar overflow that originates in the
+        home&rsquo;s own plumbing system.
         Personal property coverage is often written on a named-perils basis &mdash; though
         not always; some carriers upgrade personal property coverage to open perils by endorsement, and HO-5
         forms write both the dwelling and personal property coverages on an open-perils basis &mdash; and where
         the named-perils form applies to personal property, accidental discharge or overflow is one of the named
-        perils. Either way, the coverage flows from the base policy. It does not require the
-        water backup endorsement. It is not subject to a $5,000 or $10,000 sub-limit. It is
-        covered under the dwelling&rsquo;s full dwelling limit (and personal property coverage for personal
-        property), subject only to the standard deductible.
+        perils. Where a court or an insurance company reads the policy that way,
+        the coverage comes from the base policy. It does not require the water backup endorsement and is not
+        limited to $5,000 or $10,000.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The water backup exclusion in the standard HO-3 policy excludes water that &ldquo;backs
@@ -225,8 +224,9 @@ export default function Content() {
         water to overflow from a low fixture, the water is not &ldquo;backing up through a
         sewer.&rdquo; The municipal sewer has nothing to do with it. The water is overflowing
         from a plumbing system component inside the home because a blockage within that system
-        prevented normal drainage. That is an accidental discharge or overflow &mdash; a covered
-        peril &mdash; not a sewer backup.
+        prevented normal drainage. That is an accidental discharge or overflow &mdash; which has traditionally been
+        adjusted as a covered loss, not a sewer backup. Courts are divided, and California&rsquo;s published
+        decisions on commercial policies have gone the other way.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         Here is what this means in practical terms:
@@ -291,7 +291,7 @@ export default function Content() {
         </li>
       </ul>
 
-      <CalloutBox variant="warning" title="Do Not Call It a &ldquo;Backup&rdquo;">
+      <CalloutBox variant="warning" title="Be Careful With the Word &ldquo;Backup&rdquo;">
         <p>
           When you report a water-from-drain loss to your insurance company, do <strong>not</strong>{' '}
           use the word &ldquo;backup&rdquo; unless you are certain the municipal sewer system is
@@ -412,10 +412,6 @@ export default function Content() {
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>Internal plumbing blockages causing overflow</strong> &mdash; Covered under
-          the base policy as accidental discharge or overflow. No endorsement needed.
-        </li>
-        <li>
           <strong>Burst or leaking drain pipes</strong> &mdash; If a drain pipe cracks, breaks,
           or separates and water leaks from the pipe itself (not from a fixture overflow),
           this is a plumbing system failure covered under the base policy.
@@ -431,6 +427,12 @@ export default function Content() {
           plumbing or heating system &mdash; base policy coverage.
         </li>
       </ul>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Internal plumbing blockages that cause an overflow have traditionally been adjusted under the base
+        policy as accidental discharge or overflow, but courts are divided. It&rsquo;s better to have the
+        endorsement, because then it doesn&rsquo;t become a question. Just keep in mind that it usually has
+        a limit, often $5,000 or $10,000.
+      </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The critical point is that the water backup endorsement is a specific coverage for a
         specific type of event. When carriers apply the endorsement&rsquo;s sub-limit &mdash;
@@ -584,8 +586,10 @@ export default function Content() {
         analysis allows. The California Supreme Court restated the general rule in <em>Julian
         v. Hartford Underwriters Ins. Co.</em> (2005) 35 Cal.4th 747, although on the facts of{' '}
         <em>Julian</em> the Court enforced the carrier&rsquo;s exclusion &mdash; so the
-        manifestation-versus-distinct-peril line matters in any specific application. These are
-        legal questions for an attorney to evaluate on the facts of a specific claim.
+        manifestation-versus-distinct-peril line matters in any specific application. In{' '}
+        <em>Penn-America Insurance Co. v. Mike&rsquo;s Tailoring</em> (2005) 125 Cal.App.4th 884, the court
+        declined to apply the doctrine to a clogged sewer line, finding that the backup was the only cause
+        of the damage. These are legal questions for an attorney to evaluate on the facts of a specific claim.
       </p>
 
       <h3 className="text-xl font-bold text-[#1F3964] mb-3">
@@ -672,6 +676,14 @@ export default function Content() {
         </li>
       </ul>
 
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Florida (<em>Cheetham v. Southern Oak</em>, 2013) and New York (<em>Pichel v. Dryden</em>, 2014) have
+        limited the exclusion to water or blockages from off the property. California went the other way in{' '}
+        <em>Penn-America</em> (2005) and <em>Cardio Diagnostic Imaging v. Farmers</em> (2012), both on
+        commercial policies. See our{' '}
+        <Link href="/resources/blockage-vs-backup" className="text-[#2E74B5] hover:underline">companion article</Link> for details.
+      </p>
+
       <CalloutBox variant="legal" title="Jurisdiction Matters">
         <p>
           The backup vs. blockage distinction is resolved differently in different states.
@@ -694,7 +706,7 @@ export default function Content() {
       </p>
       <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-6">
         <li>
-          <strong>Do not use the word &ldquo;backup&rdquo; when reporting the loss</strong>{' '}
+          <strong>Be careful with the word &ldquo;backup&rdquo; when reporting the loss</strong>{' '}
           &mdash; Describe what happened factually: where the water came from, which fixtures
           were affected, and what you observed. &ldquo;Water overflowed from the first-floor
           shower drain and flooded the hallway&rdquo; is accurate and does not trigger a
@@ -852,8 +864,8 @@ export default function Content() {
         But the larger lesson of this article is that many losses labeled as &ldquo;sewer
         backups&rdquo; by insurance carriers are not sewer backups at all. They are plumbing
         blockages, pipe failures, and internal system malfunctions that cause water to overflow
-        from fixtures &mdash; events that are covered under the base policy as accidental
-        discharge or overflow, without any sub-limit and without any need for the endorsement.
+        from fixtures &mdash; events that have traditionally been adjusted under the base policy as accidental discharge or
+        overflow, without the endorsement&rsquo;s sub-limit.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         When an adjuster labels your loss as a &ldquo;sewer backup,&rdquo; they are making a
