@@ -431,7 +431,7 @@ export default function Content() {
       </CalloutBox>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        Fill Dirt vs. Underground: The Exclusion That Doesn&rsquo;t Apply
+        Fill Dirt vs. Underground: Does the Exclusion Apply?
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
         This is the most important section of this article. Many homeowner&rsquo;s
@@ -502,6 +502,23 @@ export default function Content() {
         <Link href="/diagrams/slab-on-grade.svg" className="text-[#2E74B5] hover:underline">
           slab-on-grade pipe locations
         </Link>.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        A California federal court has ruled for the homeowner on similar wording. In{' '}
+        <a href="https://law.justia.com/cases/federal/district-courts/california/caedce/1:2019cv00617/354883/40/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Varela v. State Farm General Insurance Co.</em></a>{' '}
+        (E.D. Cal. 2021) 555 F.Supp.3d 983, a pipe broke beneath the home&rsquo;s slab, and State Farm relied on its
+        exclusion for &ldquo;water below the surface of the ground.&rdquo; The court found the wording
+        ambiguous and held that the exclusion did not apply, because a homeowner could reasonably read it
+        to mean natural water, not water from a plumbing pipe.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Not every court agrees. In{' '}
+        <a href="https://cdn.ca9.uscourts.gov/datastore/memoranda/2024/07/23/23-35424.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Kaufman v. State Farm Fire &amp; Casualty Co.</em></a>{' '}
+        (9th Cir. 2024, unpublished), applying Washington law, the court read a similar exclusion to include
+        any underground water. That pipe was outside the house, about seven feet from the foundation{' '}
+        (<a href="https://case-law.vlex.com/vid/kaufman-v-state-farm-932124674" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline">trial court order</a>). The
+        wording of your policy matters.
       </p>
 
       <CalloutBox variant="tip" title="How to Prove Pipes Are in Fill Dirt">

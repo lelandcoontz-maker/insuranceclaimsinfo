@@ -232,9 +232,13 @@ export default function Content() {
         <Link href="/resources/blockage-vs-backup" className="text-[#2E74B5] underline">
           backups
         </Link>{' '}
-        may precede a complete blockage by months or years &mdash; and the standard
-        homeowners policy typically offers no coverage because root infiltration is
-        classified as a maintenance issue.
+        may precede a complete blockage by months or years. The standard homeowners policy
+        typically does not pay to repair a pipe damaged by roots, because that is treated as maintenance.
+        Water damage inside the house is a separate question. If the drain was working and then suddenly
+        plugged and overflowed, the water damage may be covered even though the pipe repair is not. See{' '}
+        <Link href="/resources/blockage-vs-backup" className="text-[#2E74B5] underline">
+          blockage and overflow vs. sewer backup
+        </Link>.
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
