@@ -318,20 +318,40 @@ export default function Content() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        California: Neither Document Is Strictly Required
+        California: Do You Have to Submit a Proof of Loss?
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        California policyholders should know that under California law, neither a statement of
-        loss nor a proof of loss is strictly required to pursue an insurance claim. The estimates,
-        invoices, and other documentation you submit during the claims process are generally
-        considered a legally adequate substitute for a formal proof of loss. California courts
-        have consistently held that the insurer cannot deny an otherwise valid claim solely
-        because the policyholder failed to submit a proof of loss.
+        A statement of loss and a proof of loss are two different things. A statement of loss is a
+        traditional accounting document, usually prepared by the adjuster and sometimes by the insured. It
+        shows the lines of coverage, the depreciation, and the deductible. A proof of loss is a sworn form
+        that you sign.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        That said, if your insurer specifically requests a proof of loss, there are practical and
-        strategic reasons why you may want to comply &mdash; even though the law may not strictly
-        require it. For a detailed discussion of those reasons, see our{' '}
+        Many policies require a proof of loss if the insurance company asks for one. But if you have
+        already turned in estimates, invoices, or other documents that show the same information, or the
+        insurance company&apos;s own adjuster has already prepared them, there is a good argument that the
+        missing form should not defeat your claim. In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/2012/b236259.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Henderson v. Farmers Group, Inc.</em></a>{' '}
+        (2012) 210 Cal.App.4th 459, the court held that the insurance company must show it was
+        substantially prejudiced by not getting the proof of loss. In{' '}
+        <a href="https://www.govinfo.gov/content/pkg/USCOURTS-caed-1_13-cv-01095/pdf/USCOURTS-caed-1_13-cv-01095-3.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Her v. State Farm</em></a>{' '}
+        (E.D. Cal. 2015), a federal court let the homeowners&apos; breach of contract claim go
+        forward without a completed proof of loss. State Farm had not shown it was prejudiced, and the
+        homeowners had already provided other forms and receipts. The court did throw out their bad faith
+        claim.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        As a practical matter, it usually makes more sense to send the proof of loss than to fight about
+        it. It is a policy requirement, and even if you could win in court, it&apos;s not a good use of your
+        time or money.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        If you already have the invoices, most of the work is done. You can add them up in a statement of
+        loss and use that to fill out the proof of loss, or put the invoice amounts straight onto the proof
+        of loss. Then attach the invoices as your supporting documents.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        For more on this, see our{' '}
         <Link href="/resources/proof-of-loss" className="text-blue-700 underline hover:text-blue-900">
           guide to the proof of loss
         </Link>{' '}
@@ -341,20 +361,10 @@ export default function Content() {
         </Link>.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        But even if neither document is legally required, the statement of loss remains a valuable
-        exercise. Its purpose is not to satisfy a legal obligation. Its purpose is to help you
+        Even when no one asks for it, the statement of loss is a valuable exercise. Its purpose is not to satisfy a legal obligation. Its purpose is to help you
         understand your own claim. It is a tool for clarity and organization, and those benefits
         exist regardless of whether anyone ever asks you to submit it.
       </p>
-
-      <CalloutBox variant="legal" title="California Law">
-        <p>
-          In California, the documentation you submit during the claims process &mdash; estimates,
-          invoices, receipts &mdash; is generally an adequate substitute for a formal proof of loss.
-          Neither the statement of loss nor the proof of loss is strictly required. However, both
-          documents serve important practical purposes that go beyond legal compliance.
-        </p>
-      </CalloutBox>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
         Practical Benefits at a Glance
