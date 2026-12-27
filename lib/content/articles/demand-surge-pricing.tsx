@@ -205,7 +205,9 @@ export default function Content() {
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        Courts have consistently held that the measure of loss in a property insurance claim is the cost of restoration at the time of repair, not the time of loss. While case law addressing demand surge specifically is still developing, the underlying principle is well established: the insurer bears the risk that costs may increase between the date of loss and the date of repair. That is precisely what the policyholder is paying premiums for &mdash; the transfer of risk. When a catastrophe makes repairs more expensive, that is a risk the carrier assumed when it issued the policy.
+        For replacement cost coverage,{' '}
+        <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&amp;sectionNum=2051.5." target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline">Insurance Code &sect; 2051.5(a)</a>{' '}
+        says that once the property is repaired, rebuilt, or replaced, the insurance company must pay the difference between the actual cash value payment and &ldquo;the full replacement cost reasonably paid to replace the damaged property,&rdquo; up to the policy limits. If prices went up after the disaster, what you reasonably paid includes those higher prices.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
