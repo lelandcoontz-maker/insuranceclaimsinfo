@@ -210,6 +210,10 @@ export default function Content() {
         says that once the property is repaired, rebuilt, or replaced, the insurance company must pay the difference between the actual cash value payment and &ldquo;the full replacement cost reasonably paid to replace the damaged property,&rdquo; up to the policy limits. If prices went up after the disaster, what you reasonably paid includes those higher prices.
       </p>
 
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Check how your policy says replacement cost is calculated. Some policies say &ldquo;as of the time of loss,&rdquo; and courts outside California have enforced that wording. If your policy doesn&apos;t say that, you have a better argument for the actual cost at the time of repair.
+      </p>
+
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
         How Carriers Resist Paying Demand Surge
       </h2>

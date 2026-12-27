@@ -170,32 +170,36 @@ export default function Content() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        You Are Not Required to Read Your Policy
+        What If You Didn&apos;t Read Your Policy?
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        One of the most important principles in California reformation law is this: <strong>the
-        policyholder&apos;s failure to read the policy is not a defense for the insurer</strong>.
-        Insurance companies will almost always argue that you should have read your policy, caught
-        the discrepancy, and raised it before a loss occurred. California courts have repeatedly
-        rejected this argument.
+        Insurance companies often argue that you should have read your policy. It&apos;s always better
+        to read it, but not reading it does not automatically prevent reformation. In{' '}
+        <a href="https://law.justia.com/cases/california/supreme-court/2d/34/20.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>National Automobile &amp; Casualty Insurance Co. v. Industrial Accident Commission</em></a>{' '}
+        (1949) 34 Cal.2d 20, the insured told the agent what coverage was needed, the policy left it out,
+        and the insured never read it. The California Supreme Court still allowed the policy to be
+        corrected.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The reasoning is straightforward. Insurance policies are complex, lengthy, and filled with
-        technical language that most consumers do not understand. Policyholders rely on their agents
-        to explain what the policy covers. When an agent represents that a policy provides specific
-        coverage, the policyholder is entitled to rely on that representation without independently
-        reading and parsing the policy document. Requiring every consumer to read and fully
-        understand a 60-page insurance contract would defeat the purpose of having licensed agents
-        in the first place.
+        The facts matter. In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/2d/58/696.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Taff v. Atlas Assurance Co.</em></a>{' '}
+        (1943) 58 Cal.App.2d 696, the insured lost. The exclusion was in bold type on the front page, the
+        policy said to read it and return it if it was wrong, and the insured had received five of them.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        A claim against the agent is separate. In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/4th/16/39.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Clement v. Smith</em></a>{' '}
+        (1993) 16 Cal.App.4th 39, the court said that, without some notice or warning, an insured should
+        be able to rely on what an agent says about coverage. But in{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/4th/24/1578.html" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Hadland v. NN Investors Life Insurance Co.</em></a>{' '}
+        (1994) 24 Cal.App.4th 1578, the insureds lost because the policy clearly contradicted what they
+        said they were told.
       </p>
 
-      <CalloutBox variant="legal" title="The Duty to Read Is Not What Insurers Claim">
+      <CalloutBox variant="legal" title="If They Say You Should Have Read Your Policy">
         <p>
-          California courts have held that an insured who relies on an agent&apos;s representations
-          about coverage is not required to independently read and understand the policy. The insurer
-          cannot use the policyholder&apos;s reasonable reliance on its own agent as a defense against
-          reformation. This principle is critical because &quot;you should have read your policy&quot;
-          is the single most common argument insurers make against reformation claims.
+          Not reading your policy does not automatically prevent reformation. What the agent told you
+          and how clear the policy was both matter.
         </p>
       </CalloutBox>
 
