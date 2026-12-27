@@ -1146,9 +1146,12 @@ export default function Content() {
           <strong>Arguing that the intentional act exclusion uses &ldquo;an insured&rdquo;
           rather than &ldquo;the insured.&rdquo;</strong> Some policy forms use the phrase
           &ldquo;an insured&rdquo; in the exclusion, which the carrier argues means that any
-          insured&rsquo;s intentional act bars all insureds&rsquo; coverage. California courts
-          have generally rejected this argument when a severability clause is present, holding
-          that the severability clause modifies the exclusion.
+          insured&rsquo;s intentional act bars all insureds&rsquo; coverage. For fire
+          losses, the California Supreme Court rejected this argument in{' '}
+          <a href="https://law.justia.com/cases/california/supreme-court/2011/s179252/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Century-National Insurance Co. v. Garcia</em></a>{' '}
+          (2011) 51 Cal.4th 564. An exclusion for the intentional acts of &ldquo;any insured&rdquo;
+          cannot take away an innocent insured&rsquo;s fire coverage. The decision was limited to
+          fire policies.
         </li>
         <li>
           <strong>Claiming the innocent spouse knew about or participated in the arson.</strong>{' '}
