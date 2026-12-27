@@ -341,6 +341,16 @@ export default function Content() {
         claim.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
+        There are limits to this argument. In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/2010/c059098/" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Abdelhamid v. Fire Insurance Exchange</em></a>{' '}
+        (2010) 182 Cal.App.4th 990, the homeowner sent in a proof of loss on time, but it was missing
+        important information and the supporting documents. The homeowner also did not provide other
+        documents the insurance company asked for and refused to answer important questions under oath. The
+        court ruled for the insurance company. So if you send a proof of loss, fill it out as completely as
+        you can and attach your documents. If you don&apos;t know an amount yet, say so, explain why, and
+        send it when you have it.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
         As a practical matter, it usually makes more sense to send the proof of loss than to fight about
         it. It is a policy requirement, and even if you could win in court, it&apos;s not a good use of your
         time or money.
