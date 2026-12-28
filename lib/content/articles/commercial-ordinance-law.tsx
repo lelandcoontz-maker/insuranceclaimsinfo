@@ -95,16 +95,16 @@ export default function Content() {
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         Coverage B pays the actual expense to demolish the undamaged portion of the building and
-        clear the site. This includes the cost of tearing down the remaining structure, hauling
-        away debris, and &mdash; critically &mdash; the cost of hazardous materials abatement
-        during demolition.
+        clear the site. This includes the cost of tearing down the remaining structure and hauling
+        away debris.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         If the undamaged portion of the building contains asbestos insulation, lead paint, or
         other hazardous materials, the cost of safe removal during demolition can exceed the
-        demolition cost itself. Coverage B is designed to cover these expenses. Without it, the
-        building owner pays for demolition and abatement out of pocket &mdash; a cost that can
-        easily reach six figures for older commercial buildings. For more on how insurance
+        demolition cost itself. Whether Coverage B pays for that removal is often disputed, because the
+        standard endorsement has its own pollution wording (discussed below). Without Coverage B,
+        the building owner pays for the demolition out of pocket too. The total can easily reach
+        six figures for older commercial buildings. For more on how insurance
         policies handle hazardous materials, see our{' '}
         <Link href="/resources/pollution-exclusion-claims" className="text-blue-700 underline hover:text-blue-900">
           pollution exclusion article
@@ -447,9 +447,8 @@ export default function Content() {
         other hazardous materials handling add further cost.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Coverage B covers these demolition-related costs &mdash; but only if purchased. A
-        building owner without Coverage B who faces a mandatory demolition of the undamaged
-        portion pays for both the demolition and the hazardous materials abatement. For a
+        Coverage B pays to demolish the undamaged part of the building, but only if you bought it.
+        Whether it also pays for removing hazardous materials depends on the policy wording. For a
         detailed discussion of how{' '}
         <Link href="/resources/pollution-exclusion-claims" className="text-blue-700 underline hover:text-blue-900">
           pollution exclusions
@@ -460,9 +459,16 @@ export default function Content() {
 
       <CalloutBox variant="warning" title="The Pollution Exclusion Intersection">
         <p>
-          Some insurers have attempted to apply the pollution exclusion to deny Coverage B
-          claims involving asbestos or other hazardous materials during demolition. The argument
-          is that asbestos abatement is a &ldquo;pollution&rdquo; cost excluded by the policy.
+          The standard Ordinance or Law endorsement (CP 04 05) says it won&rsquo;t pay the cost of
+          complying with a law that requires you to &ldquo;test for, monitor, clean up, remove,
+          contain, treat, detoxify or neutralize&rdquo; pollutants. Insurance companies cite that
+          wording to deny asbestos removal under Coverage B. The policyholder&rsquo;s argument is
+          that asbestos that is part of the building isn&rsquo;t a &ldquo;pollutant.&rdquo; We
+          discuss the cases on both sides in our article on{' '}
+          <Link href="/resources/ordinance-law-asbestos-abatement" className="text-blue-700 underline hover:text-blue-900">
+            ordinance or law coverage and asbestos
+          </Link>
+          .
           Courts have reached different conclusions on this issue depending on the specific
           policy language and the jurisdiction. If your Coverage B claim involves hazardous
           materials, be prepared for this argument and consult with an attorney experienced in

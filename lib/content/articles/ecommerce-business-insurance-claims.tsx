@@ -392,9 +392,18 @@ export default function Content() {
         particularly acute. If the manufacturer is in China and has no U.S. presence, the
         injured consumer&rsquo;s attorney will look for a U.S.-based defendant. That defendant
         is you &mdash; the seller whose name appears on the Amazon listing, the Shopify store,
-        or the invoice. California courts have consistently held that online sellers can be
-        treated as &ldquo;retailers&rdquo; or &ldquo;distributors&rdquo; for purposes of strict
-        product liability, regardless of whether they ever physically handled the product.
+        or the invoice. California strict liability law reaches
+        retailers and distributors, not just manufacturers, and it can apply to a business that
+        never physically handled the product.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        In <a href="https://www4.courts.ca.gov/opinions/archive/B297995.PDF" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Loomis v. Amazon.com LLC</em></a>{' '}
+        (2021) 63 Cal.App.5th 466, the Court of Appeal held that Amazon could be strictly liable
+        for a hoverboard sold by a third-party seller, even though Amazon never had the product.
+        The court pointed out that Amazon took the order and the payment and passed the order to
+        the seller. <em>Loomis</em> was about Amazon, not a small online store. But if you take
+        orders and payment for products that ship straight from a supplier, an injured customer
+        can make a similar argument against you. The outcome would depend on the facts.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         Product liability coverage is included in a standard CGL policy (ISO CG 00 01) under

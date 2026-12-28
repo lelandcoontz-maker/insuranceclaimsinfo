@@ -227,10 +227,13 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         <strong>Anti-concurrent causation language doesn&rsquo;t fly in California.</strong> Many
         policies contain anti-concurrent causation (ACC) language that says if a loss involves both
-        covered and excluded causes, the whole loss is excluded. California courts have consistently
-        held that this language is unenforceable when it conflicts with the efficient proximate cause
-        doctrine. The insurance company can put that language in the policy, but it doesn&rsquo;t
-        override California case law.
+        covered and excluded causes, the whole loss is excluded. In <em>Julian v. Hartford
+        Underwriters Insurance Co.</em> (2005) 35 Cal.4th 747, the California Supreme Court said that
+        &ldquo;[p]olicy exclusions are unenforceable to the extent that they conflict with section
+        530 and the efficient proximate cause doctrine.&rdquo; Section 530 is in the Insurance Code.
+        So if the covered cause was the predominant cause of the loss, the ACC language
+        doesn&rsquo;t change that. If the excluded cause was the predominant cause, the loss
+        still isn&rsquo;t covered.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">

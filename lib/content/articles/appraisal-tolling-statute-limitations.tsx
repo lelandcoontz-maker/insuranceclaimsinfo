@@ -4,9 +4,9 @@ import { CalloutBox } from '@/components/content/CalloutBox'
 export const meta = {
   title: "Does Appraisal Toll the Statute of Limitations?",
   description:
-    "Invoking appraisal does not toll California's one-year suit limit. File a protective lawsuit and request a stay pending appraisal to keep the claim alive.",
+    "Don't assume appraisal pauses California's one-year suit limit. File a protective lawsuit and request a stay pending appraisal to keep the claim alive.",
   summary:
-    'In California, the safer assumption is that invoking appraisal does NOT toll the one-year suit limitation. Prudential-LMI tolling stops when the insurer denies the claim; courts have repeatedly refused to extend tolling further. The practical fix: file a protective lawsuit before the deadline and request a stay pending appraisal.',
+    'In California, the safer assumption is that invoking appraisal does NOT toll the one-year suit limitation. No published California decision decides the question, and Prudential-LMI tolling stops when the insurance company denies the claim in writing. The practical fix: file a protective lawsuit before the deadline and request a stay pending appraisal.',
 }
 
 export default function Content() {
@@ -17,9 +17,8 @@ export default function Content() {
           This article is educational commentary by a Licensed California Public Adjuster on
           how California courts have treated the question of whether invoking appraisal tolls
           the one-year suit limitation. It is not legal advice. The California Supreme Court
-          has not issued a decision squarely on point, but the published Court of Appeal
-          authority has consistently declined to extend tolling beyond the
-          notice-to-denial window. Limitations-period questions can be irreversibly costly
+          has not decided it, and we haven&rsquo;t found a published Court of
+          Appeal decision that does either. Limitations-period questions can be irreversibly costly
           if missed. If your deadline is approaching, consult a licensed California attorney
           immediately &mdash; do not rely on this article or any equitable tolling argument
           as your only protection.
@@ -57,14 +56,12 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         The safer answer in California is that invoking appraisal does <strong>not</strong> toll
-        the suit limitation. There is no California Supreme Court decision squarely on point, but
-        the published Court of Appeal authority that does address tolling outside the insurer&apos;s
-        active investigation has consistently <em>refused</em> to extend the doctrine. The pattern
-        from <em>Singh</em>, <em>Marselis</em>, and <em>Doheny Park Terrace</em> is one of courts
-        limiting tolling, not expanding it. Experienced California insurance litigators reflect
+        the suit limitation. We haven&rsquo;t found a published California decision that decides the
+        question either way. But in related situations, <em>Singh</em>, <em>Marselis</em>, and{' '}
+        <em>Doheny Park Terrace</em> all refused to keep the clock paused after the insurance
+        company had denied or paid the claim. Experienced California insurance litigators reflect
         this in practice: they treat appraisal as <em>not</em> tolling, and they protect the
-        deadline by filing a protective lawsuit and requesting a stay. This article explains why
-        the rule comes out that way, the policyholder-side arguments that have nonetheless been
+        deadline by filing a protective lawsuit and requesting a stay. This article explains why that is the safer assumption, the policyholder-side arguments that have nonetheless been
         raised, and the steps every policyholder should take to make sure the suit clock cannot
         quietly run out during a months-long appraisal.
       </p>
@@ -74,8 +71,9 @@ export default function Content() {
           The safer assumption &mdash; and the one experienced insurance litigators operate
           under &mdash; is that invoking appraisal does <strong>not</strong> toll the one-year
           suit limitation in California. <em>Prudential-LMI</em> tolls the clock while the
-          insurer is actively investigating, but that tolling ends when the insurer denies the
-          claim, and California courts have repeatedly declined to extend it further. The
+          insurance company is handling the claim, but that tolling ends when it
+          denies the claim in writing, and no published California decision says appraisal pauses
+          the clock again. The
           practical protection is to <strong>file a protective lawsuit before the deadline and
           request a stay pending appraisal</strong>. A written tolling agreement from the carrier
           is a useful supplement but is not a substitute for filing &mdash; many carriers will
@@ -146,10 +144,9 @@ export default function Content() {
         to institute suit &mdash; is preserved by ending the tolling at denial.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        The published Court of Appeal decisions that have addressed extending <em>Prudential-LMI</em>{' '}
-        beyond the notice-to-denial window have consistently <strong>refused</strong> to extend it.
-        That pattern matters because it is the doctrinal foundation any pro-tolling argument has to
-        get past.
+        None of the cases below involved appraisal. They matter because they show when
+        California courts treat the pause as over, and that is what an attorney would have to deal
+        with in arguing that appraisal pauses the clock.
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
@@ -189,9 +186,9 @@ export default function Content() {
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         <em>Marselis</em> is the published California authority closest to an explicit
-        instruction not to invent new tolling categories. That instruction applies just as
-        much to a proposed &ldquo;tolling during appraisal&rdquo; category as it did to the
-        proposed post-payment category the <em>Marselis</em> court rejected.
+        instruction not to invent new tolling categories. An insurance company would likely cite it against a
+        &ldquo;tolling during appraisal&rdquo; argument, although <em>Marselis</em> wasn&rsquo;t an
+        appraisal case.
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
@@ -238,6 +235,30 @@ export default function Content() {
         against.
       </p>
 
+      <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
+        What If the Insurance Company Never Denied the Claim in Writing?
+      </h3>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Many claims that go to appraisal were never denied. The insurance company agreed there was
+        coverage and paid something, and the disagreement is about how much. In that situation the
+        clock may still be paused, and the reason has nothing to do with appraisal.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        In <a href="https://law.justia.com/cases/california/court-of-appeal/4th/74/138.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Aliberti v. Allstate Insurance Co.</em></a>{' '}
+        (1999) 74 Cal.App.4th 138, Allstate paid the policy limit and refused to pay more. The
+        court held that the one-year period &ldquo;remained equitably tolled because Allstate never
+        formally and unequivocally denied Aliberti&rsquo;s claim in writing.&rdquo;
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Be careful with that argument if the claim was paid or closed. <em>Marselis</em>{' '}
+        held that no closing notice is needed once a claim has been paid and settled. In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/2026/a173097.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Kumar v. Mid-Century Insurance Co.</em></a>{' '}
+        (Cal. Ct. App. July 22, 2026, No. A173097), the insurance company made a partial payment
+        and sent a letter saying it had finished adjusting the loss and was closing the claim. The
+        court held that the letter was an unequivocal denial, that the pause ended then, and that
+        the lawsuit was too late.
+      </p>
+
       <CalloutBox variant="warning" title="Two §2071 Deadlines, Not Just One">
         <p>
           A common mistake when running this analysis is to think of &sect;&nbsp;2071 as a
@@ -271,8 +292,8 @@ export default function Content() {
         The argument runs that if the policyholder should not be penalized for time consumed by
         the insurer&apos;s investigation, the policyholder should also not be penalized for
         time consumed by appraisal &mdash; another policy-authorized process both parties are
-        participating in. The weakness is that <em>Marselis</em> rejected exactly this kind of
-        &ldquo;extension by analogy&rdquo; reasoning, holding that the existing tolling rule
+        participating in. The weakness is that <em>Marselis</em> refused to extend
+        tolling to claims that had already been paid, holding that the existing tolling rule
         already balances the insured&apos;s interests against the limitation provision&apos;s
         twelve-month purpose, and that judicial extension is not justified.
       </p>
@@ -359,8 +380,8 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Both the appraisal provision and the suit-limitation provision are set out in the same
         statutory standard fire policy in &sect;&nbsp;2071. The Legislature could have included
-        express language tolling the suit limitation during appraisal. It did not. California
-        courts have not treated that silence as ambiguity inviting them to read tolling in.
+        express language tolling the suit limitation during appraisal. It did not. We haven&rsquo;t found a published
+        California decision that reads tolling into that silence.
         Contra proferentem does not apply &mdash; the language comes from the statute, not the
         insurer&apos;s drafting.
       </p>
@@ -373,17 +394,15 @@ export default function Content() {
         California Supreme Court in <em>Prudential-LMI</em> defined it narrowly &mdash; from
         notice of claim to denial &mdash; and tied that to a specific rationale (the
         policyholder should not be penalized for time consumed by the insurer&apos;s
-        investigation). Extending the doctrine to appraisal requires expanding both the
-        endpoints and the rationale, which is exactly what <em>Marselis</em> said California
-        courts will not do.
+        investigation). Extending the doctrine to appraisal after a written denial would go
+        beyond that.
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
         The File-and-Stay Procedure Is the Built-In Answer
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        California courts that have addressed the question note that the policyholder is not
-        trapped &mdash; the policyholder can file a protective lawsuit and request a stay
+        The policyholder isn&rsquo;t trapped. The policyholder can file a protective lawsuit and request a stay
         pending appraisal. That option, discussed in detail below, is the established mechanism
         for avoiding the cost and waste of parallel proceedings while preserving the right to
         sue. The availability of file-and-stay weakens any argument that equitable tolling is
@@ -392,11 +411,9 @@ export default function Content() {
 
       <CalloutBox variant="important" title="The Bottom Line">
         <p>
-          California courts have consistently declined to extend equitable tolling beyond the
-          notice-to-denial window <em>Prudential-LMI</em> defined. Treat appraisal as <strong>not</strong>{' '}
-          tolling the suit limitation. Protect the deadline by filing a protective lawsuit and
-          requesting a stay pending appraisal &mdash; the procedure California courts treat as
-          the answer to this problem. Do not rely on equitable tolling as your only protection.
+          No published California decision that we have found says appraisal pauses the clock. Assume
+          it does <strong>not</strong>. Protect the deadline by filing a protective lawsuit and
+          requesting a stay pending appraisal. Do not rely on equitable tolling as your only protection.
         </p>
       </CalloutBox>
 
@@ -406,9 +423,8 @@ export default function Content() {
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
         Several other California cases come up in this analysis, mostly because they define
-        what appraisal is and how it relates to the rest of the claim. They do not change the
-        core rule from <em>Singh / Marselis / Doheny Park</em> &mdash; appraisal does not toll
-        the suit limitation in California &mdash; but they are worth understanding because
+        what appraisal is and how it relates to the rest of the claim. None of
+        them says appraisal tolls the suit limitation, but they are worth understanding because
         attorneys evaluating these claims will reference them.
       </p>
 
@@ -478,10 +494,7 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         Trial courts have addressed the tolling question in individual cases, and outcomes
         have varied with the facts. Because trial-court rulings are not published, they do
-        not create binding precedent. The reliable guidance comes from the published Court of
-        Appeal authority &mdash; which, as discussed above, has been consistent in declining
-        to extend <em>Prudential-LMI</em>&apos;s tolling rule beyond the notice-to-denial
-        window.
+        not create binding precedent. The published decisions discussed above are the better guide.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
@@ -559,9 +572,8 @@ export default function Content() {
         </li>
         <li>
           <strong>&ldquo;Tolling during appraisal&rdquo;</strong> is not an established
-          California rule. Published Court of Appeal authority has gone the other way &mdash;{' '}
-          <em>Singh</em>, <em>Marselis</em>, and <em>Doheny Park Terrace</em> all declined to
-          extend <em>Prudential-LMI</em>&apos;s tolling beyond its notice-to-denial window.
+          California rule. We haven&rsquo;t found a published decision adopting or
+          rejecting it.
           Treating appraisal as tolling is a litigation argument with weak support, not a
           rule an insured can plan around.
         </li>
@@ -576,8 +588,7 @@ export default function Content() {
         The practical takeaway: <em>Prudential-LMI</em> tolling during the insurer&apos;s
         investigation gives more time than the raw twelve months suggests, but that extra time
         ends at the formal written denial. Nothing in current California law guarantees more
-        tolling after that. The protective move is to file a complaint and request a stay
-        &mdash; the procedure California courts treat as the answer.
+        tolling after that. The protective move is to file a complaint and request a stay.
       </p>
 
       {/* ====== FILE AND STAY (PRIMARY RECOMMENDATION) ====== */}
@@ -790,9 +801,8 @@ export default function Content() {
           to bad-faith analysis later.
         </li>
         <li>
-          <strong>Do not rely on equitable tolling to extend through appraisal.</strong> The
-          published California authority is against extending <em>Prudential-LMI</em> tolling
-          beyond the notice-to-denial window. A protective filing is the reliable protection.
+          <strong>Do not rely on equitable tolling to extend through appraisal.</strong> No published
+          California decision that we have found says it does. A protective filing is the reliable protection.
         </li>
         <li>
           <strong>Keep a detailed timeline.</strong> Date of loss, claim filing, denial,
@@ -819,32 +829,28 @@ export default function Content() {
       <div className="bg-[#EFF4FB] border border-blue-100 rounded-xl p-5 mb-6">
         <h3 className="font-bold text-[#1F3964] mb-3">Timeline Example: How the Deadline Can Sneak Up on You</h3>
         <p className="text-gray-700 text-sm leading-relaxed mb-3">
-          <strong>January 10:</strong> Fire damages your home. The one-year suit limitation
-          clock starts running.
+          <strong>January 10:</strong> Fire damages your home. The one-year clock starts running.
         </p>
         <p className="text-gray-700 text-sm leading-relaxed mb-3">
-          <strong>January 15:</strong> You file a claim. The insurer begins investigating.
-          Equitable tolling likely pauses the clock during the investigation.
+          <strong>January 15:</strong> You report the claim. The clock pauses. Five days of the
+          year have been used.
         </p>
         <p className="text-gray-700 text-sm leading-relaxed mb-3">
-          <strong>June 1:</strong> The insurer makes a payment you consider inadequate. You
-          disagree with the insurer&apos;s valuation. The insurer&apos;s active investigation
-          arguably ends here &mdash; equitable tolling may stop.
+          <strong>June 1:</strong> The insurance company pays less than you think is owed and
+          sends a letter saying it has finished adjusting the loss and is closing the claim. Under{' '}
+          <em>Kumar</em>, that is likely enough to start the clock again. If there is no letter
+          denying or closing the claim, <em>Aliberti</em> supports an argument that the clock is
+          still paused, but the insurance company can cite <em>Marselis</em> because it paid. The
+          safe plan is to count from June 1.
         </p>
         <p className="text-gray-700 text-sm leading-relaxed mb-3">
-          <strong>July 1:</strong> You invoke appraisal. Under the published California
-          authority discussed above, the clock does <em>not</em> pause again &mdash; appraisal
-          is not within the <em>Prudential-LMI</em> tolling window, and <em>Singh</em>,
-          <em> Marselis</em>, and <em>Doheny Park</em> have declined to extend tolling further.
-          Plan as if the clock is running.
+          <strong>July 1:</strong> You invoke appraisal. Plan as if the clock keeps running.
         </p>
         <p className="text-gray-700 text-sm leading-relaxed mb-3">
-          <strong>October 15:</strong> The appraisal panel has been selected and is scheduling
-          the inspection. Meanwhile, the raw twelve-month deadline (January 10 of the following
-          year) is approaching. Because tolling stopped on June 1 and did not resume for
-          appraisal, the remaining time is roughly the difference between January 10 and the
-          calendar &mdash; not whatever the appraisal-completion date turns out to be. This is
-          when a protective complaint should already be filed or in preparation.
+          <strong>Late May of the next year:</strong> The deadline to sue. On June 1, there were 360
+          days left, because five days were used before you reported the claim. If the appraisal
+          isn&rsquo;t finished by spring, a protective complaint should already be filed or in
+          preparation.
         </p>
         <p className="text-gray-700 text-sm leading-relaxed italic">
           This example is simplified. The exact tolling calculation depends on the specific
@@ -858,19 +864,14 @@ export default function Content() {
       </h2>
       <ul className="list-disc pl-6 space-y-3 text-gray-700 mb-6">
         <li>
-          <strong>The working rule in California is that invoking appraisal does not toll the
-          one-year suit limitation.</strong> The California Supreme Court has not issued a
-          decision squarely on point, but the published Court of Appeal authority
-          (<em>Singh</em>, <em>Marselis</em>, <em>Doheny Park</em>) has consistently declined
-          to extend <em>Prudential-LMI</em>&apos;s tolling rule beyond the notice-to-denial
-          window. Experienced California insurance litigators operate under the rule that
-          appraisal does not toll.
+          <strong>Assume that invoking appraisal does not toll the one-year suit
+          limitation.</strong> We haven&rsquo;t found a published California decision either
+          way, so the safe approach is to assume the clock is running.
         </li>
         <li>
           <em>Prudential-LMI</em> tolls the suit limitation from timely notice of claim to
-          formal written denial. That window is well-established. Anything beyond it &mdash;
-          tolling for reconsideration requests, tolling for settlement disputes, tolling for
-          appraisal &mdash; has been rejected by published California authority.
+          formal written denial. That window is well-established. A request to reconsider a denial doesn&rsquo;t extend it (<em>Singh</em>).
+          A letter closing the claim can end it (<em>Kumar</em>).
         </li>
         <li>
           For losses related to a Governor-declared state of emergency under Gov. Code
@@ -904,8 +905,7 @@ export default function Content() {
           analysis.
         </li>
         <li>
-          Other states analyze this differently. California&apos;s case law pattern is
-          consistent in declining to extend tolling, but if the claim is in another state,
+          Other states analyze this differently. If the claim is in another state,
           consult counsel familiar with that state&apos;s rules.
         </li>
       </ul>
@@ -954,9 +954,7 @@ export default function Content() {
       <CalloutBox variant="legal" title="Legal Disclaimer">
         <p>
           This article is provided for general educational purposes only and does not
-          constitute legal advice. While the published California Court of Appeal authority is
-          consistent in declining to extend equitable tolling beyond the Prudential-LMI
-          notice-to-denial window, application to any specific claim still depends on the facts,
+          constitute legal advice. How the suit limitation applies to any specific claim depends on the facts,
           the policy language, and the procedural posture. Consult a licensed attorney
           experienced in California insurance litigation for advice about your specific
           situation. If your suit limitation deadline is approaching, seek legal counsel

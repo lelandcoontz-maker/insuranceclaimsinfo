@@ -122,12 +122,14 @@ export default function Content() {
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
         Many policies contain anti-assignment clauses that say the policy cannot be assigned
-        without the carrier&apos;s consent. However, California courts have consistently held
-        that these clauses apply to assignment of the policy itself &mdash; not to assignment
-        of the right to collect proceeds after a loss. Once the damage has occurred and the
-        claim exists, the policyholder&apos;s right to the money is a personal asset that can
-        be transferred like any other. The carrier does not need to consent to a post-loss
-        assignment of benefits, regardless of what the policy says.
+        without the carrier&apos;s consent. That kind of clause doesn&rsquo;t stop you from
+        transferring a claim for a loss that has already happened. In{' '}
+        <a href="https://www4.courts.ca.gov/opinions/archive/S205889.PDF" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Fluor Corp. v. Superior Court</em></a>{' '}
+        (2015) 61 Cal.4th 1175, the California Supreme Court held that under Insurance Code &sect;
+        520, once the loss has happened, the insurance company can&rsquo;t refuse to honor an
+        assignment because it didn&rsquo;t consent. That is true even if the dollar amount
+        hasn&rsquo;t been decided yet. <em>Fluor</em> was a liability insurance case, but the court
+        explained that the same statute applies to property claims right after the damage happens.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         That said, the carrier should be notified of the assignment. While consent is not
