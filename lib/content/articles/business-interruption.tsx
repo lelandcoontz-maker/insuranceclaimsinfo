@@ -35,7 +35,7 @@ export default function Content() {
         &ldquo;Net Income (Net Profit or Loss before income taxes) that would have been earned or incurred; and continuing normal operating expenses incurred, including payroll.&rdquo;
       </blockquote>
       <p className="text-gray-700 leading-relaxed mb-4">
-        In plain language: if your business was making money before the loss, BI coverage replaces that lost profit plus the fixed expenses you are still paying. If your business was breaking even, it covers the fixed expenses. If your business was operating at a loss, the coverage still pays the continuing expenses, though the loss reduces the overall recovery.
+        In plain language: if your business was making money before the loss, BI coverage replaces that lost profit plus the fixed expenses you are still paying. If your business was breaking even, it covers the fixed expenses. If your business was operating at a loss, the coverage can still pay the continuing expenses. In California, under the standard wording, the projected loss doesn&rsquo;t reduce that payment (<a href="https://law.justia.com/cases/california/court-of-appeal/2010/b208654/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Amerigraphics, Inc. v. Mercury Casualty Co.</em></a> (2010) 182 Cal.App.4th 1538). Courts in some other states do subtract it.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">

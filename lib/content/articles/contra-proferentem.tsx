@@ -183,7 +183,7 @@ export default function Content() {
 
       <CalloutBox variant="tip" title="The &ldquo;We Didn&apos;t Write It&rdquo; Defense Rarely Works">
         <p>
-          Insurers sometimes argue that because they used standard ISO forms rather than custom-drafted language, they should not be treated as the &ldquo;drafter&rdquo; for purposes of contra proferentem. California courts have consistently rejected this argument. The insurer chose to adopt the ISO form, filed it with the Department of Insurance, and issued it to the policyholder. The insurer is the drafter regardless of whether it wrote the language from scratch or adopted an industry form.
+          Insurers sometimes argue that because they used standard ISO forms rather than custom-drafted language, they should not be treated as the &ldquo;drafter&rdquo; for purposes of contra proferentem. The California Supreme Court has not accepted that reasoning. In <em>AIU</em>, it construed standard form language against the insurance companies because there was no evidence the wording had been negotiated or jointly drafted. In <em>Yahoo</em>, the disputed wording was standard form language adopted verbatim from insurer-drafted policies, and the Court treated the insurance company as the drafter for purposes of this rule. The exception to watch for is wording the law requires, covered just above.
         </p>
       </CalloutBox>
 

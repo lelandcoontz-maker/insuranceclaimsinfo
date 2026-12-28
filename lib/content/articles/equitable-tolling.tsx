@@ -502,6 +502,12 @@ export default function Content() {
         tolling even without a formal letter labeled &ldquo;denial.&rdquo;
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
+        A payment doesn&rsquo;t always end the pause, either. In <a href="https://law.justia.com/cases/california/court-of-appeal/4th/74/138.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Aliberti v. Allstate Insurance Co.</em></a>{' '}
+        (1999) 74 Cal.App.4th 138, Allstate paid the policy limit and refused to pay more. The
+        court held that the one-year period &ldquo;remained equitably tolled because Allstate never
+        formally and unequivocally denied Aliberti&rsquo;s claim in writing.&rdquo;
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
         The insurer&rsquo;s internal file notes are not a substitute for a written denial.
         In <em>Singh v. Allstate Ins. Co.</em> (1998) 63 Cal.App.4th 135, the court emphasized
         that tolling ends with an &ldquo;unequivocal denial&rdquo; &mdash; and an unequivocal
@@ -518,8 +524,17 @@ export default function Content() {
         suspended forever. And in <em>Doheny Park Terrace Homeowners Assn. v. Truck Ins.
         Exchange</em> (2005) 132 Cal.App.4th 1076, the court held that a written statement that
         the damage was <em>less than the deductible</em> &mdash; even without the word
-        &ldquo;denial&rdquo; &mdash; was an unequivocal denial that ended tolling. The lesson:
-        a clear communication that nothing (more) is owed can stop the clock even if it is not
+        &ldquo;denial&rdquo; &mdash; was an unequivocal denial that ended tolling. </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The newest case is <a href="https://law.justia.com/cases/california/court-of-appeal/2026/a173097.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Kumar v. Mid-Century Insurance Co.</em></a>{' '}
+        (Cal. Ct. App. July 22, 2026, No. A173097). The insurance company made a partial payment
+        and sent a letter saying it had finished adjusting the loss and was closing the claim. The
+        court held that the letter was an unequivocal denial, so the pause ended and the lawsuit
+        was too late. If you get a payment with a letter like that, treat the letter as the date
+        the clock starts running again.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The lesson: a clear communication that nothing (more) is owed can stop the clock even if it is not
         labeled a &ldquo;denial,&rdquo; so the absence of a formal denial letter is not a
         guarantee of unlimited time. Whether tolling continues is fact-specific &mdash; which is
         another reason to put the question to an attorney promptly.
@@ -535,10 +550,11 @@ export default function Content() {
           <Link href="/resources/policyholder-rights" className="text-[#2E74B5] underline">
             Public Adjusters
           </Link>{' '}
-          tell you to keep every piece of correspondence from your insurer. If the insurer
-          never sent you a written denial or closing letter, that fact alone could extend
-          your ability to sue by months or even years. Conversely, if you received a clear
-          written denial and ignored it, your time is running.
+          tell you to keep every piece of correspondence from your insurer. If the insurance
+          company never sent you a written denial or closing letter, you may have more time to sue
+          than you think, but don&rsquo;t count on it, especially if the claim was paid. If you
+          received a written denial, or a letter saying the claim is finished or closed, assume
+          your time is running.
         </p>
       </CalloutBox>
 
@@ -992,6 +1008,22 @@ export default function Content() {
           right to reopen claims indefinitely. Once a claim has been paid and closed, the
           absence of a formal &ldquo;denial&rdquo; letter does not toll the statute
           indefinitely.
+        </li>
+        <li>
+          <strong>
+            <a href="https://law.justia.com/cases/california/court-of-appeal/4th/74/138.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Aliberti v. Allstate Insurance Co.</em></a>{' '}
+            (1999) 74 Cal.App.4th 138
+          </strong>{' '}
+          &mdash; Payment of the policy limit did not end tolling where the insurance company
+          never formally and unequivocally denied the claim in writing.
+        </li>
+        <li>
+          <strong>
+            <a href="https://law.justia.com/cases/california/court-of-appeal/2026/a173097.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Kumar v. Mid-Century Insurance Co.</em></a>{' '}
+            (Cal. Ct. App. July 22, 2026, No. A173097)
+          </strong>{' '}
+          &mdash; A partial payment with a letter saying the adjustment was complete and the claim
+          was closing was an unequivocal denial that ended tolling.
         </li>
         <li>
           <strong>

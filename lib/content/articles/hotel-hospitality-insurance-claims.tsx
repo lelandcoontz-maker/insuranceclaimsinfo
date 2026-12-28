@@ -89,15 +89,13 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The policyholder&rsquo;s argument is that the period of restoration should encompass the
         time necessary to restore the property to the condition where it can operate as a
-        functioning hotel &mdash; not merely the time to complete physical repairs. California
-        courts have been receptive to this broader interpretation. In <em>Amerigraphics, Inc. v.
-        Mercury Casualty Co.</em> (2010) 182 Cal.App.4th 1538, the court held that the period of
-        restoration should include the time reasonably required to resume operations, not merely
-        to complete physical construction. For hotels, this means the period should include the
+        functioning hotel &mdash; not merely the time to complete physical repairs. That
+        argument depends on how the policy defines the period of restoration, so start with the
+        definition in your policy. For hotels, the policyholder&rsquo;s position is that the period should include the
         time needed to: complete all physical repairs; pass all inspections; obtain all regulatory
-        approvals; restore the online booking infrastructure; ramp up staffing; and achieve a
-        reasonable occupancy rate. The argument is strong, but it must be documented and presented
-        correctly.
+        approvals; restore the online booking infrastructure; and hire and train enough staff to
+        open. Under the standard form, the time spent rebuilding occupancy after you reopen is
+        usually handled by the extended business income coverage, discussed next.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">

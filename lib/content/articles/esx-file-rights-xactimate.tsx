@@ -219,11 +219,14 @@ export default function Content() {
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">In Litigation: The ESX File as Discovery</h3>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        For attorneys handling insurance bad faith or breach of contract cases, the ESX file is a discovery item of the highest priority. When cases proceed to litigation, the ESX file is routinely requested in the first set of document demands, and courts have consistently ordered its production.
+        For attorneys handling insurance bad faith or breach of contract cases, the ESX file is a discovery item of the highest priority. When cases proceed to litigation, the ESX file is worth requesting in the first set of document demands. In California, a document demand can specify the form in which electronic information is produced (Code of Civil Procedure &sect; 2031.030(a)(2)). If the demand doesn&rsquo;t say to produce the estimate as an ESX file, the insurance company gets to choose between the form it ordinarily keeps and another &ldquo;reasonably usable&rdquo; form (&sect; 2031.280(d)(1)), and it may argue that a PDF qualifies.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">
-        The ESX file is not privileged. It is not attorney work product. It is not a proprietary trade secret. It is a claim file document that records the carrier&apos;s factual evaluation of the loss. Carriers that resist producing ESX files in discovery generally find themselves on the wrong side of a motion to compel.
+        Judges don&rsquo;t always agree on whether the native file has to be produced. In a Colorado federal case, policyholder attorney Chip Merlin asked for the insurance company&rsquo;s native Xactimate files, and the magistrate judge <a href="https://www.propertyinsurancecoveragelaw.com/blog/xactimate-transparency-in-insurance-claims/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">ordered them produced under a protective order</a>. Other judges have said no, including where the insurance company had already produced the audit and change reports. An attorney asking for the ESX file might consider explaining exactly what it shows that the PDF and those reports don&rsquo;t.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        An estimate the insurance company prepared to adjust the claim is ordinarily a business record of how it valued the loss, not a confidential communication with its attorney. If the insurance company says its pricing or software data is confidential, a protective order can address that.
       </p>
 
       <p className="text-gray-700 leading-relaxed mb-4">

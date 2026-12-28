@@ -6,7 +6,7 @@ export const meta = {
   description:
     "Carriers routinely call their claims manuals trade secrets to block discovery. Here is how California courts have ruled and why these documents matter at trial.",
   summary:
-    'Carriers often claim their claims-handling manuals and training materials are trade secrets to block discovery, but California courts have ordered their production under protective orders. These documents can reveal how the insurer was supposed to handle your claim.',
+    'Carriers often claim their claims-handling manuals and training materials are trade secrets to block discovery, but California courts have ordered insurance companies to produce them, and a protective order can keep them confidential. These documents can reveal how the insurer was supposed to handle your claim.',
 }
 
 export default function Content() {
@@ -219,9 +219,12 @@ export default function Content() {
         The Relevance Standard
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Courts consistently find that claims manuals are relevant and discoverable in cases
-        involving bad faith, breach of the implied covenant of good faith and fair dealing,
-        and unfair claims practices. The reasoning is straightforward: if the policyholder
+        The leading California case is <a href="https://law.justia.com/cases/california/court-of-appeal/4th/53/1113.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Glenfed Development Corp. v. Superior Court</em></a>{' '}
+        (1997) 53 Cal.App.4th 1113. The trial court refused to make the insurance company produce
+        its claims manual, and the Court of Appeal ordered it produced. The court noted that
+        California courts have long recognized that claims manuals are admissible in coverage
+        disputes, and said that if they are admissible, it follows that they are discoverable. The
+        reasoning is straightforward: if the policyholder
         alleges that the carrier mishandled the claim, the manual that told the adjuster how
         to handle the claim is directly relevant to whether the carrier&rsquo;s conduct was
         reasonable.
@@ -259,41 +262,44 @@ export default function Content() {
       </ul>
       <p className="text-gray-700 leading-relaxed mb-4">
         This approach balances the policyholder&rsquo;s need for the evidence against whatever
-        legitimate confidentiality interests the carrier may have. Courts have generally held
-        that a protective order adequately addresses any trade secret concerns, and that a
-        carrier cannot use the trade secret objection to completely block production of
-        relevant evidence.
+        legitimate confidentiality interests the carrier may have. 
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <em>Glenfed</em> did not decide the trade secret question, because the insurance company
+        had waived it. The general California test comes from a product liability case,{' '}
+        <a href="https://www.courtlistener.com/opinion/2279020/bridgestonefirestone-inc-v-superior-court/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Bridgestone/Firestone, Inc. v. Superior Court</em></a>{' '}
+        (1992) 7 Cal.App.4th 1384. The party claiming a trade secret has to prove it is one. If it
+        does, the party asking for it has to make a specific showing that the information is
+        relevant and necessary to prove part of the case. Then the party claiming the secret has
+        to show why a protective order wouldn&rsquo;t be good enough.
       </p>
 
       <h3 className="text-xl font-semibold text-[#1F3964] mb-3">
         Notable Rulings Ordering Production
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Courts have repeatedly rejected the trade secret objection and ordered production
-        of claims manuals. Key rulings include:
+        Besides <em>Glenfed</em>, federal courts in California have ordered insurance companies to
+        produce claims manuals and similar materials:
       </p>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          Courts have found that claims handling manuals are relevant in bad faith actions
-          because they establish the carrier&rsquo;s own standards for reasonable claims
-          conduct &mdash; and a carrier that violates its own guidelines has a difficult time
-          arguing that its conduct was reasonable
+          <a href="https://www.govinfo.gov/content/pkg/USCOURTS-caed-2_19-cv-00899/pdf/USCOURTS-caed-2_19-cv-00899-1.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Hovsepyan v. GEICO General Insurance Co.</em></a>{' '}
+          (E.D. Cal. May 15, 2020, No. 2:19-cv-00899): in an uninsured motorist bad faith case,
+          GEICO had produced a redacted claims manual. The court ordered it to produce the same
+          manual unredacted.
         </li>
         <li>
-          Federal courts in California have ordered production of claims manuals in first-party
-          property cases, finding that the manuals are essential to evaluating whether the
-          carrier conducted a thorough investigation and applied the policy terms correctly
+          <a href="https://docs.justia.com/cases/federal/district-courts/california/candce/3:2009cv05971/222790/70/0.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>Silgan Containers v. National Union Fire Insurance Co.</em></a>{' '}
+          (N.D. Cal. Dec. 21, 2010, No. 09-05971): the court said claims manuals are relevant to
+          coverage claims, not just bad faith claims, and ordered production of any that bore on
+          what the disputed policy terms meant and how they were applied.
         </li>
         <li>
-          Courts have rejected arguments that production of the entire manual is overbroad,
-          holding that limiting production to only the sections &ldquo;relevant&rdquo; to the
-          specific claim would allow the carrier to cherry-pick which portions to disclose
-          and would deprive the policyholder of context
-        </li>
-        <li>
-          Some courts have imposed sanctions on carriers that refused to produce claims
-          manuals despite court orders, recognizing that stonewalling discovery is itself
-          evidence of consciousness of guilt
+          <a href="https://cases.justia.com/federal/district-courts/california/caedce/1:2009cv01173/194267/38/0.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline"><em>GBTI, Inc. v. Insurance Company of the State of Pennsylvania</em></a>{' '}
+          (E.D. Cal. July 22, 2010, No. 1:09-cv-01173): the insurance company agreed to produce its
+          claims handling guidelines under a protective order. When it objected that its
+          underwriting file was proprietary, the court ordered that produced under a protective
+          order too.
         </li>
       </ul>
 
@@ -336,8 +342,8 @@ export default function Content() {
         <li>
           <strong>Cite regulatory obligations.</strong> Emphasize that claims handling in
           California is a regulated activity, that the carrier is required by law to follow
-          specific procedures, and that a manual documenting compliance with these legal
-          requirements cannot be a trade secret.
+          specific procedures, and that the parts of a manual that
+          only restate public legal requirements are not secret.
         </li>
         <li>
           <strong>Request the version in effect at the time of the claim.</strong> Carriers
@@ -399,13 +405,10 @@ export default function Content() {
       </h2>
       <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-6">
         <li>
-          <strong>Shernoff Bidart Echeverria LLP</strong> &mdash; One of the pioneering
-          policyholder bad faith firms in California, Shernoff Bidart Echeverria has
-          litigated claims manual discovery disputes for decades. As the firm has observed
-          in its published commentary, &ldquo;the claims manual is the carrier&rsquo;s own
-          confession of how it handles claims &mdash; which is exactly why they fight so
-          hard to keep it hidden.&rdquo; Search for their publications on insurance bad
-          faith discovery.
+          <strong>Danica Crittenden, Shernoff Bidart Echeverria LLP</strong> &mdash;{' '}
+          <a href="https://www.advocatemagazine.com/issues/2018-october/discovery-the-claims-file-in-bad-faith-cases" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] underline">&ldquo;Discovery: The claims file in bad-faith cases,&rdquo;</a>{' '}
+          <em>Advocate</em> magazine (October 2018), which covers claims manuals and{' '}
+          <em>Glenfed</em>.
         </li>
         <li>
           <strong>Merlin Law Group</strong> &mdash; Policyholder attorneys at Merlin Law
