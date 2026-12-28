@@ -214,6 +214,11 @@ export default function Content() {
         Check how your policy says replacement cost is calculated. Some policies say &ldquo;as of the time of loss,&rdquo; and courts outside California have enforced that wording. If your policy doesn&apos;t say that, you have a better argument for the actual cost at the time of repair.
       </p>
 
+      <p className="text-gray-700 leading-relaxed mb-4">
+        In <a href="https://www.courtlistener.com/opinion/9762956/woodland-creek-manor-homes-association-inc-v-amguard-insurance-company/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Woodland Creek Manor Homes Ass&rsquo;n v. AmGUARD Insurance Co.</em></a>{' '}
+        (D. Minn. 2022) 587 F.Supp.3d 865, a federal court in Minnesota measured replacement cost when the repairs were made, or at the appraisal for work that wasn&apos;t done yet. The court quoted <em>Couch on Insurance</em>, a leading insurance treatise, which says replacement cost &ldquo;almost necessarily requires that the date of loss not serve as the measurement date,&rdquo; and that this leaves &ldquo;the insurer to bear any increases due to rising construction costs.&rdquo; It isn&apos;t a California case, but the reasoning is useful.
+      </p>
+
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
         How Carriers Resist Paying Demand Surge
       </h2>
