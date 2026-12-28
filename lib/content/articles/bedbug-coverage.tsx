@@ -73,14 +73,16 @@ export default function Content() {
         traditionally refers to rats, mice, and similar pests, not insects.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Courts have consistently rejected this argument. Bedbugs are insects by any
-        biological classification, and they fall within the ordinary meaning of both
-        &ldquo;insects&rdquo; and &ldquo;vermin&rdquo; as those terms are used in insurance
-        policies. Dictionary definitions of &ldquo;vermin&rdquo; routinely include insects
-        that are destructive, annoying, or injurious to health. Bedbugs fit that description
-        comfortably. Courts that have addressed this question have held that the exclusion
-        applies to bedbugs, and no generally accepted line of authority supports the argument
-        that bedbugs fall outside the standard pest exclusion.
+        The argument has some support when the policy only says &ldquo;vermin.&rdquo; In{' '}
+        <em>Sincoff v. Liberty Mutual Fire Insurance Co.</em> (1962) 11 N.Y.2d 386, New
+        York&rsquo;s highest court held that &ldquo;vermin&rdquo; was ambiguous, that it could be
+        read to leave out carpet beetles, and that the ambiguity should be resolved in favor of
+        the policyholder.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The argument is much harder when the policy also says &ldquo;insects,&rdquo; because
+        bedbugs are insects. We haven&rsquo;t found a published court decision that decides
+        whether bedbugs fall under either word. Check which words your policy uses.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">

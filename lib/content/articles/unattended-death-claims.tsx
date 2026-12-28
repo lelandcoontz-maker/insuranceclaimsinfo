@@ -348,22 +348,31 @@ export default function Content() {
       <p className="text-gray-700 leading-relaxed mb-4">
         The ISO neglect exclusion applies to the insured&rsquo;s failure to &ldquo;use all
         reasonable means to save and preserve property <em>at and after the time of a
-        loss</em>.&rdquo; Courts have consistently held that this exclusion applies only to
-        <strong> post-loss neglect</strong> &mdash; the failure to mitigate damage after the
-        loss is known &mdash; not to pre-loss neglect. Not checking on an elderly relative is
-        not a failure to mitigate a known loss. The family did not know the death had occurred.
-        The neglect exclusion requires knowledge of the loss and a subsequent failure to act
-        reasonably. It does not impose a duty of surveillance.
+        loss</em>.&rdquo; That wording is about what you
+        do once there has been a loss. In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/4th/44/1607.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Tuchman v. Aetna Casualty &amp; Surety Co.</em></a>{' '}
+        (1996) 44 Cal.App.4th 1607, the California Court of Appeal said it means &ldquo;the
+        insured must act at or after the time of the loss to save and preserve the
+        property.&rdquo; In <a href="https://www.courtlistener.com/opinion/10248153/groves-v-american-family-mutual-insurance-company-si/" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Groves v. American Family Mutual Insurance Co.</em></a>{' '}
+        (E.D. Wis. 2020) 479 F.Supp.3d 796, a federal court explained that you can&rsquo;t neglect
+        to protect property after a loss if you have &ldquo;no reason to believe any loss has
+        occurred.&rdquo; Not checking on an elderly relative isn&rsquo;t the same as ignoring a
+        loss the family knew about.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Some policies add the words &ldquo;or when property is endangered by a peril insured
+        against.&rdquo; <em>Tuchman</em> dealt with that wording too. The court held that the
+        insured must know about &ldquo;a readily identifiable, imminent, and real peril.&rdquo; A
+        family that didn&rsquo;t know about the death has a good argument under that wording as
+        well.
       </p>
 
-      <CalloutBox variant="warning" title="The Neglect Exclusion Requires Knowledge of the Loss">
+      <CalloutBox variant="warning" title="The Neglect Exclusion Is About What Happens After a Loss">
         <p>
-          Courts have repeatedly held that the neglect exclusion in the ISO HO-3 applies only
-          to post-loss neglect &mdash; the insured&rsquo;s failure to protect property after
-          learning of a loss. It does not apply to conduct before the loss was discovered.
-          A carrier that denies an unattended death claim because the family did not discover
-          the body sooner is misapplying the exclusion. The family cannot mitigate a loss they
-          do not know about.
+          The standard neglect exclusion is about protecting the property at and after the time of
+          a loss. If the family didn&rsquo;t know about the death, they had no reason to believe
+          there was a loss to respond to. Once the family does find out, it&rsquo;s important to
+          act quickly to protect the property and to keep records of what was done.
         </p>
       </CalloutBox>
 

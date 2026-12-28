@@ -232,23 +232,23 @@ export default function Content() {
           the carrier&rsquo;s mental impressions, conclusions, and litigation strategy. This
           argument has more traction than the privilege argument but still generally fails in
           California insurance litigation. The reserve is set in the ordinary course of claims
-          handling, typically before litigation commences. Even when the reserve is adjusted
-          after litigation begins, California courts have held that the reserve amount &mdash;
-          as distinct from the analysis underlying it &mdash; is discoverable.
+          handling, typically before litigation commences. Reserves set or changed after
+          litigation begins can be harder to get, because the work product argument is stronger.
         </li>
         <li>
           <strong>Irrelevance.</strong> Carriers argue that the reserve is merely an internal
           accounting figure that does not reflect the actual value of the claim. This argument
           is circular: the carrier maintains that its own internal valuation of the claim is
-          irrelevant to determining what the claim is worth. Courts routinely reject this
-          position.
+          irrelevant to determining what the claim is worth. The Court of Appeal rejected the argument that
+          reserves are never relevant in discovery in <em>Lipton v. Superior Court</em>, discussed
+          below.
         </li>
         <li>
           <strong>Undue prejudice.</strong> Carriers argue that disclosing the reserve will
           prejudice them because the jury will treat the reserve as an admission of value. This
           argument goes to admissibility at trial, not discoverability. Even if a court
-          ultimately limits the use of reserve evidence at trial, the information is discoverable
-          in the pretrial phase.
+          ultimately limits the use of reserve evidence at trial, the information may still be
+          discoverable before trial.
         </li>
       </ul>
 
@@ -256,11 +256,28 @@ export default function Content() {
         Key California Authority on Reserve Discovery
       </h3>
       <p className="text-gray-700 leading-relaxed mb-4">
-        California courts have consistently upheld the discoverability of claim reserves in
-        insurance bad faith litigation. The rationale is straightforward: the reserve reflects
-        the carrier&rsquo;s contemporaneous evaluation of the claim, and that evaluation is
-        directly relevant to whether the carrier acted in good faith in its handling and
-        settlement of the claim. Practitioners seeking reserve discovery should emphasize the
+        The main California case is{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/4th/48/1599.html" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Lipton v. Superior Court</em></a>{' '}
+        (1996) 48 Cal.App.4th 1599. An attorney sued his malpractice insurance company for bad
+        faith and asked for its reserve and reinsurance records. The trial court refused to order
+        any of them produced. The Court of Appeal held that was a mistake. Loss reserve
+        information &ldquo;cannot be deemed, a priori, irrelevant&rdquo; in discovery, because it
+        may lead to admissible evidence in a bad faith case.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <em>Lipton</em> doesn&rsquo;t make every reserve record available. The trial court still
+        decides what is relevant, item by item, and privilege can still apply. The court also
+        said a reserve isn&rsquo;t an admission of what the claim is worth.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <em>Lipton</em> involved a liability policy, but it has been applied to property claims.
+        In <a href="https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_22-cv-07842/pdf/USCOURTS-cand-3_22-cv-07842-1.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2E74B5] hover:underline"><em>Jackson Family Wines, Inc. v. Zurich American Insurance Co.</em></a>{' '}
+        (N.D. Cal. July 8, 2024, No. 22-cv-07842), a federal court relied on <em>Lipton</em> and
+        ordered Zurich to produce its communications with reinsurers about the policyholder&rsquo;s
+        four fire claims.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Practitioners seeking reserve discovery should emphasize the
         connection between the reserve and the bad faith claim &mdash; the reserve is not sought
         to determine policy coverage in the abstract, but to demonstrate whether the carrier&rsquo;s
         settlement conduct was consistent with its own internal assessment of claim value.

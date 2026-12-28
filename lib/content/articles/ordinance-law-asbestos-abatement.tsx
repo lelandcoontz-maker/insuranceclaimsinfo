@@ -190,25 +190,30 @@ export default function Content() {
         .
       </p>
 
-      <CalloutBox variant="warning" title="The Pollution Exclusion Is Not Absolute in California">
+      <CalloutBox variant="warning" title="Read Both Pollution Provisions in Your Policy">
         <p>
-          California courts have repeatedly held that the standard pollution exclusion was
-          designed to address traditional environmental contamination &mdash; industrial
-          discharge, toxic waste, chemical spills &mdash; not incidental consequences of
-          otherwise-covered property losses. When a covered peril (fire) triggers a chain of
-          events that incidentally involves a substance defined as a pollutant (asbestos), the
-          pollution exclusion does not necessarily bar coverage. This is a critical distinction
-          that many carriers ignore when issuing denials.
+          The standard ISO special form (CP 10 30) excludes the release of pollutants
+          &ldquo;unless&rdquo; the release &ldquo;is itself caused by any of the &lsquo;specified
+          causes of loss.&rsquo;&rdquo; Fire is one of those causes. If the fire released the
+          asbestos, that exception supports coverage.
+        </p>
+        <p className="mt-2">
+          The standard Ordinance or Law endorsement (CP 04 05) has its own pollution wording. It
+          says it won&rsquo;t pay the cost of complying with a law that requires you to
+          &ldquo;test for, monitor, clean up, remove, contain, treat, detoxify or
+          neutralize&rdquo; pollutants. If the insurance company relies on that wording, the
+          question becomes whether asbestos that is part of the building is a
+          &ldquo;pollutant.&rdquo;
         </p>
       </CalloutBox>
 
       <h2 className="text-2xl font-bold text-[#1F3964] mb-4">
-        California Case Law: The Pollution Exclusion and ACM
+        Case Law: The Pollution Exclusion and Asbestos
       </h2>
       <p className="text-gray-700 leading-relaxed mb-4">
-        California courts have developed a substantial body of law limiting the pollution
-        exclusion&rsquo;s reach. Several principles from this case law directly support
-        coverage for ACM abatement triggered by a covered loss:
+        We haven&rsquo;t found a California decision on whether a pollution exclusion applies to
+        asbestos removal required because of a covered fire. These are the cases and arguments
+        that matter most:
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         <strong>The &ldquo;traditional environmental contamination&rdquo; limitation.</strong>{' '}
@@ -219,6 +224,24 @@ export default function Content() {
         court recognized that an overbroad reading of the pollution exclusion would eliminate
         coverage for a vast range of common claims that have nothing to do with environmental
         contamination.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <strong>A California case that went against the policyholder.</strong> In{' '}
+        <a href="https://law.justia.com/cases/california/court-of-appeal/2011/a128443/" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Villa Los Alamos Homeowners Ass&rsquo;n v. State Farm General Insurance Co.</em></a>{' '}
+        (2011) 198 Cal.App.4th 522, a contractor scraping popcorn ceilings released asbestos
+        through a condominium building and outside it. The court agreed that <em>MacKinnon</em>{' '}
+        applies to property policies, but it held that this release was environmental pollution
+        and that the cleanup was excluded. No fire or other covered loss caused that
+        release, so the court didn&rsquo;t decide what happens when one does.
+      </p>
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <strong>A New York case that went the policyholder&rsquo;s way after a fire.</strong> In{' '}
+        <a href="https://www.nycourts.gov/reporter//3dseries/2026/2026_01644.htm" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline hover:text-blue-900"><em>Big Moose Operations, LLC v. United Frontier Mutual Insurance Co.</em></a>{' '}
+        (2026) 2026 NY Slip Op 01644, the town ordered a building demolished after a fire, and the
+        debris contained asbestos. The court ruled for the policyholder on
+        the ordinance or law claim, even though that part of the policy had a pollution exclusion. The definition of &ldquo;pollutant&rdquo; didn&rsquo;t mention asbestos, and
+        the policy had a separate asbestos exclusion, so the court found the pollution exclusion
+        ambiguous. It isn&rsquo;t binding in California, but the facts are very close.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
         <strong>The reasonable expectations doctrine.</strong> California applies the reasonable
@@ -260,7 +283,7 @@ export default function Content() {
         covered despite the involvement of excluded perils along the chain.
       </p>
       <p className="text-gray-700 leading-relaxed mb-4">
-        Applied to the ACM abatement scenario, the analysis is clear:
+        Applied to asbestos removal after a fire, the argument goes like this:
       </p>
       <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-6">
         <li>
@@ -463,9 +486,8 @@ export default function Content() {
           <strong>Separate the abatement cost from any contamination cleanup.</strong> If the
           fire itself caused asbestos fiber release (through heat damage to ACM, collapse of
           insulated components, etc.), distinguish between the cost of cleaning up the
-          fire-caused contamination and the cost of removing intact ACM before demolition. The
-          pre-demolition removal of intact ACM is the stronger claim because it is entirely
-          driven by the demolition requirement, not by any release or dispersal of asbestos.
+          fire-caused contamination and the cost of removing intact ACM before demolition. Different policy wording can
+          apply to each one, so keep the invoices separate.
         </li>
       </ul>
 
