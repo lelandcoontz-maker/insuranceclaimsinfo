@@ -255,6 +255,82 @@ export default function Content() {
       </p>
 
       <h3 className="text-xl font-bold text-[#1F3964] mb-3">
+        Who Must Receive the Umpire&apos;s Disclosure?
+      </h3>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The disclosure goes to the parties. Section 1281.9(b) requires the proposed
+        neutral to make the required disclosures &ldquo;to all parties in writing&rdquo;
+        within 10 calendar days of service of notice of the proposed nomination or
+        appointment.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        In an insurance appraisal, the parties are the policyholder and the insurance
+        company. The Arbitration Act defines an &ldquo;agreement&rdquo; to include
+        &ldquo;agreements providing for valuations, appraisals, and similar
+        proceedings&rdquo; (CCP &sect;&nbsp;1280(a)), and a &ldquo;party to the
+        arbitration&rdquo; as &ldquo;a party to the arbitration agreement&rdquo; (CCP
+        &sect;&nbsp;1280(h)). The appraisal agreement is part of the insurance policy. The
+        two appraisers serve on the panel, but they are not parties to the policy.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        In practice, umpire disclosures are often sent only to the two appraisers. The
+        statute&apos;s wording calls for more than that.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The difference matters because the right to object belongs to the parties. Under
+        &sect;&nbsp;1281.91(b)(1), a party entitled to receive the disclosure has 15
+        calendar days after &ldquo;service of the disclosure statement&rdquo; to serve a
+        notice of disqualification. If the disclosure went only to the appraisers, there
+        may be a dispute over whether that period ever began for the policyholder or the
+        insurance company.
+      </p>
+
+      <h4 className="text-lg font-bold text-[#1F3964] mb-3">
+        When the Umpire Does Not Have the Parties&apos; Contact Information
+      </h4>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Umpires are usually chosen by the two appraisers, so a proposed umpire may not
+        know how to reach the policyholder or the insurance company. Sections 1281.9 and
+        1281.91 contain no exception for that situation. The duty to disclose stays with
+        the proposed umpire, and neither section says that giving the disclosure to the
+        appraisers is enough.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        A careful umpire can ask both appraisers in writing for each party&apos;s name and
+        contact information. In the meantime, the umpire can send the disclosure to both
+        appraisers within the 10 days, and ask them to forward it and confirm the date
+        each party received it.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        The umpire can also make his or her own effort to find a correct email or mailing
+        address. For the insurance company, that may be the adjuster or the claims
+        department, with the claim number on the disclosure. For the policyholder, it may
+        be the mailing address on the claim documents or the property address, although a
+        policyholder may not be living at the property after a serious loss. Copying both
+        appraisers, and limiting the message to the disclosure, avoids the appearance of a
+        private communication with one side.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        Once the umpire has the contact information, the umpire can send the disclosure
+        directly to each party and keep a record of the date and the address used. Waiting
+        to begin work until both parties have the disclosure reduces the chance of a
+        dispute later.
+      </p>
+
+      <p className="text-gray-700 leading-relaxed mb-4">
+        <em>This is general information, not legal advice. An attorney can advise on how
+        these rules apply to a particular appraisal.</em>
+      </p>
+
+      <h3 className="text-xl font-bold text-[#1F3964] mb-3">
         The 15-Day Disqualification Mechanism: CCP &sect; 1281.91
       </h3>
 
